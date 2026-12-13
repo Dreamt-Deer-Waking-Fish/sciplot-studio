@@ -1,0 +1,1429 @@
+variant,seed,epoch,val_acc,val_loss
+Full Model (Ours),1,0,0.3419,2.2091
+Full Model (Ours),1,2,0.4078,2.0774
+Full Model (Ours),1,4,0.4405,1.886
+Full Model (Ours),1,6,0.4765,1.7512
+Full Model (Ours),1,8,0.5232,1.6306
+Full Model (Ours),1,10,0.5649,1.5043
+Full Model (Ours),1,12,0.5965,1.4078
+Full Model (Ours),1,14,0.6195,1.2637
+Full Model (Ours),1,16,0.6366,1.1726
+Full Model (Ours),1,18,0.6754,1.0912
+Full Model (Ours),1,20,0.7096,0.999
+Full Model (Ours),1,22,0.7296,0.9243
+Full Model (Ours),1,24,0.7249,0.8753
+Full Model (Ours),1,26,0.7678,0.8219
+Full Model (Ours),1,28,0.7703,0.7737
+Full Model (Ours),1,30,0.8066,0.7057
+Full Model (Ours),1,32,0.7971,0.6328
+Full Model (Ours),1,34,0.8155,0.5964
+Full Model (Ours),1,36,0.8199,0.5621
+Full Model (Ours),1,38,0.8297,0.5198
+Full Model (Ours),1,40,0.8256,0.5296
+Full Model (Ours),1,42,0.8543,0.474
+Full Model (Ours),1,44,0.8457,0.4557
+Full Model (Ours),1,46,0.8713,0.3942
+Full Model (Ours),1,48,0.8603,0.3854
+Full Model (Ours),1,50,0.8686,0.3874
+Full Model (Ours),1,52,0.8672,0.3683
+Full Model (Ours),1,54,0.8909,0.3118
+Full Model (Ours),1,56,0.8769,0.3309
+Full Model (Ours),1,58,0.895,0.2776
+Full Model (Ours),1,60,0.8824,0.2869
+Full Model (Ours),1,62,0.8968,0.253
+Full Model (Ours),1,64,0.9073,0.2415
+Full Model (Ours),1,66,0.8952,0.2551
+Full Model (Ours),1,68,0.8972,0.2502
+Full Model (Ours),1,70,0.8975,0.2209
+Full Model (Ours),1,72,0.9023,0.202
+Full Model (Ours),1,74,0.914,0.1982
+Full Model (Ours),1,76,0.9038,0.2248
+Full Model (Ours),1,78,0.9089,0.2091
+Full Model (Ours),1,80,0.9212,0.2178
+Full Model (Ours),1,82,0.921,0.1952
+Full Model (Ours),1,84,0.9217,0.1707
+Full Model (Ours),1,86,0.9107,0.1767
+Full Model (Ours),1,88,0.9265,0.1693
+Full Model (Ours),1,90,0.9135,0.1522
+Full Model (Ours),1,92,0.9121,0.1661
+Full Model (Ours),1,94,0.9256,0.1607
+Full Model (Ours),1,96,0.926,0.1612
+Full Model (Ours),1,98,0.9186,0.1366
+Full Model (Ours),1,100,0.9275,0.1465
+Full Model (Ours),2,0,0.3263,2.2061
+Full Model (Ours),2,2,0.3596,2.0574
+Full Model (Ours),2,4,0.4094,1.9048
+Full Model (Ours),2,6,0.4683,1.7568
+Full Model (Ours),2,8,0.5199,1.6418
+Full Model (Ours),2,10,0.5269,1.4871
+Full Model (Ours),2,12,0.5643,1.3679
+Full Model (Ours),2,14,0.6139,1.2871
+Full Model (Ours),2,16,0.6327,1.2037
+Full Model (Ours),2,18,0.6563,1.1117
+Full Model (Ours),2,20,0.6903,0.9942
+Full Model (Ours),2,22,0.7068,0.9211
+Full Model (Ours),2,24,0.7243,0.8738
+Full Model (Ours),2,26,0.7475,0.8003
+Full Model (Ours),2,28,0.7581,0.7431
+Full Model (Ours),2,30,0.7798,0.6947
+Full Model (Ours),2,32,0.7618,0.655
+Full Model (Ours),2,34,0.7927,0.591
+Full Model (Ours),2,36,0.8118,0.5923
+Full Model (Ours),2,38,0.8085,0.5305
+Full Model (Ours),2,40,0.8201,0.4973
+Full Model (Ours),2,42,0.8468,0.4764
+Full Model (Ours),2,44,0.8349,0.4281
+Full Model (Ours),2,46,0.846,0.4174
+Full Model (Ours),2,48,0.8361,0.3916
+Full Model (Ours),2,50,0.8529,0.3533
+Full Model (Ours),2,52,0.8498,0.3685
+Full Model (Ours),2,54,0.8594,0.321
+Full Model (Ours),2,56,0.8588,0.2988
+Full Model (Ours),2,58,0.8781,0.3107
+Full Model (Ours),2,60,0.8782,0.2631
+Full Model (Ours),2,62,0.8859,0.2541
+Full Model (Ours),2,64,0.8741,0.2703
+Full Model (Ours),2,66,0.8897,0.2357
+Full Model (Ours),2,68,0.901,0.2339
+Full Model (Ours),2,70,0.8872,0.2247
+Full Model (Ours),2,72,0.8686,0.261
+Full Model (Ours),2,74,0.8917,0.2079
+Full Model (Ours),2,76,0.8879,0.1883
+Full Model (Ours),2,78,0.894,0.185
+Full Model (Ours),2,80,0.8867,0.1982
+Full Model (Ours),2,82,0.8924,0.1863
+Full Model (Ours),2,84,0.9105,0.175
+Full Model (Ours),2,86,0.8994,0.1651
+Full Model (Ours),2,88,0.9006,0.1748
+Full Model (Ours),2,90,0.9047,0.1822
+Full Model (Ours),2,92,0.9028,0.1631
+Full Model (Ours),2,94,0.9027,0.1497
+Full Model (Ours),2,96,0.9039,0.1521
+Full Model (Ours),2,98,0.9053,0.1476
+Full Model (Ours),2,100,0.8973,0.168
+Full Model (Ours),3,0,0.3216,2.2074
+Full Model (Ours),3,2,0.4058,2.0651
+Full Model (Ours),3,4,0.4363,1.8967
+Full Model (Ours),3,6,0.4816,1.7701
+Full Model (Ours),3,8,0.5231,1.6237
+Full Model (Ours),3,10,0.5766,1.4874
+Full Model (Ours),3,12,0.5784,1.3702
+Full Model (Ours),3,14,0.6274,1.2554
+Full Model (Ours),3,16,0.6461,1.1747
+Full Model (Ours),3,18,0.6716,1.0955
+Full Model (Ours),3,20,0.7148,0.9909
+Full Model (Ours),3,22,0.7209,0.9207
+Full Model (Ours),3,24,0.7621,0.8627
+Full Model (Ours),3,26,0.7608,0.8188
+Full Model (Ours),3,28,0.7671,0.7511
+Full Model (Ours),3,30,0.8013,0.6922
+Full Model (Ours),3,32,0.8018,0.6409
+Full Model (Ours),3,34,0.8065,0.5964
+Full Model (Ours),3,36,0.8169,0.5584
+Full Model (Ours),3,38,0.8351,0.5233
+Full Model (Ours),3,40,0.8362,0.5015
+Full Model (Ours),3,42,0.8525,0.4636
+Full Model (Ours),3,44,0.8499,0.4578
+Full Model (Ours),3,46,0.8706,0.4276
+Full Model (Ours),3,48,0.8694,0.392
+Full Model (Ours),3,50,0.8673,0.3605
+Full Model (Ours),3,52,0.8874,0.3296
+Full Model (Ours),3,54,0.8882,0.322
+Full Model (Ours),3,56,0.8806,0.3047
+Full Model (Ours),3,58,0.8875,0.3213
+Full Model (Ours),3,60,0.8972,0.29
+Full Model (Ours),3,62,0.9052,0.2609
+Full Model (Ours),3,64,0.8898,0.246
+Full Model (Ours),3,66,0.9049,0.2359
+Full Model (Ours),3,68,0.8975,0.2284
+Full Model (Ours),3,70,0.9066,0.2113
+Full Model (Ours),3,72,0.8985,0.2546
+Full Model (Ours),3,74,0.9046,0.2156
+Full Model (Ours),3,76,0.9057,0.1867
+Full Model (Ours),3,78,0.9071,0.185
+Full Model (Ours),3,80,0.9137,0.1975
+Full Model (Ours),3,82,0.9073,0.1869
+Full Model (Ours),3,84,0.914,0.1959
+Full Model (Ours),3,86,0.9178,0.1727
+Full Model (Ours),3,88,0.9183,0.1792
+Full Model (Ours),3,90,0.9158,0.162
+Full Model (Ours),3,92,0.9136,0.1819
+Full Model (Ours),3,94,0.9209,0.1516
+Full Model (Ours),3,96,0.9231,0.1434
+Full Model (Ours),3,98,0.924,0.157
+Full Model (Ours),3,100,0.9383,0.1364
+Full Model (Ours),4,0,0.3336,2.2376
+Full Model (Ours),4,2,0.3766,2.0336
+Full Model (Ours),4,4,0.4674,1.9055
+Full Model (Ours),4,6,0.4747,1.7336
+Full Model (Ours),4,8,0.5182,1.618
+Full Model (Ours),4,10,0.5379,1.4909
+Full Model (Ours),4,12,0.6094,1.3912
+Full Model (Ours),4,14,0.6244,1.2624
+Full Model (Ours),4,16,0.6303,1.1931
+Full Model (Ours),4,18,0.6846,1.0861
+Full Model (Ours),4,20,0.6905,0.9973
+Full Model (Ours),4,22,0.7237,0.9183
+Full Model (Ours),4,24,0.7449,0.869
+Full Model (Ours),4,26,0.7544,0.8165
+Full Model (Ours),4,28,0.7725,0.7351
+Full Model (Ours),4,30,0.7773,0.6932
+Full Model (Ours),4,32,0.7844,0.6533
+Full Model (Ours),4,34,0.7833,0.5917
+Full Model (Ours),4,36,0.8052,0.5724
+Full Model (Ours),4,38,0.8078,0.5164
+Full Model (Ours),4,40,0.8249,0.4864
+Full Model (Ours),4,42,0.8261,0.4492
+Full Model (Ours),4,44,0.8578,0.426
+Full Model (Ours),4,46,0.8519,0.3958
+Full Model (Ours),4,48,0.8644,0.3717
+Full Model (Ours),4,50,0.8658,0.3835
+Full Model (Ours),4,52,0.8708,0.3783
+Full Model (Ours),4,54,0.8781,0.3429
+Full Model (Ours),4,56,0.8754,0.2947
+Full Model (Ours),4,58,0.889,0.2769
+Full Model (Ours),4,60,0.8801,0.2788
+Full Model (Ours),4,62,0.8872,0.2653
+Full Model (Ours),4,64,0.8927,0.2699
+Full Model (Ours),4,66,0.886,0.2338
+Full Model (Ours),4,68,0.888,0.2168
+Full Model (Ours),4,70,0.8968,0.2106
+Full Model (Ours),4,72,0.904,0.258
+Full Model (Ours),4,74,0.8904,0.1947
+Full Model (Ours),4,76,0.8975,0.2009
+Full Model (Ours),4,78,0.9074,0.1952
+Full Model (Ours),4,80,0.8956,0.1827
+Full Model (Ours),4,82,0.9041,0.2209
+Full Model (Ours),4,84,0.9012,0.174
+Full Model (Ours),4,86,0.9053,0.1856
+Full Model (Ours),4,88,0.9022,0.1745
+Full Model (Ours),4,90,0.9034,0.1752
+Full Model (Ours),4,92,0.9115,0.1824
+Full Model (Ours),4,94,0.9141,0.1472
+Full Model (Ours),4,96,0.9074,0.1518
+Full Model (Ours),4,98,0.9107,0.1451
+Full Model (Ours),4,100,0.8989,0.1743
+Full Model (Ours),5,0,0.3444,2.2289
+Full Model (Ours),5,2,0.3858,2.0419
+Full Model (Ours),5,4,0.4334,1.8922
+Full Model (Ours),5,6,0.4702,1.7259
+Full Model (Ours),5,8,0.5059,1.603
+Full Model (Ours),5,10,0.547,1.5032
+Full Model (Ours),5,12,0.5826,1.367
+Full Model (Ours),5,14,0.6295,1.2534
+Full Model (Ours),5,16,0.6521,1.1872
+Full Model (Ours),5,18,0.6651,1.0729
+Full Model (Ours),5,20,0.692,1.0021
+Full Model (Ours),5,22,0.7163,0.9378
+Full Model (Ours),5,24,0.7148,0.8526
+Full Model (Ours),5,26,0.7359,0.7925
+Full Model (Ours),5,28,0.7631,0.7342
+Full Model (Ours),5,30,0.7693,0.6943
+Full Model (Ours),5,32,0.7913,0.6435
+Full Model (Ours),5,34,0.7995,0.5902
+Full Model (Ours),5,36,0.8064,0.5625
+Full Model (Ours),5,38,0.804,0.5161
+Full Model (Ours),5,40,0.8292,0.4999
+Full Model (Ours),5,42,0.8316,0.4608
+Full Model (Ours),5,44,0.8458,0.45
+Full Model (Ours),5,46,0.8494,0.4144
+Full Model (Ours),5,48,0.8535,0.3754
+Full Model (Ours),5,50,0.8591,0.3701
+Full Model (Ours),5,52,0.8693,0.3399
+Full Model (Ours),5,54,0.8796,0.32
+Full Model (Ours),5,56,0.8762,0.3018
+Full Model (Ours),5,58,0.8631,0.2873
+Full Model (Ours),5,60,0.8813,0.2954
+Full Model (Ours),5,62,0.8826,0.2659
+Full Model (Ours),5,64,0.899,0.2728
+Full Model (Ours),5,66,0.8882,0.2731
+Full Model (Ours),5,68,0.8829,0.2289
+Full Model (Ours),5,70,0.8921,0.2134
+Full Model (Ours),5,72,0.8907,0.207
+Full Model (Ours),5,74,0.9029,0.2362
+Full Model (Ours),5,76,0.8914,0.1951
+Full Model (Ours),5,78,0.8922,0.1852
+Full Model (Ours),5,80,0.8992,0.1872
+Full Model (Ours),5,82,0.9046,0.1688
+Full Model (Ours),5,84,0.9017,0.1735
+Full Model (Ours),5,86,0.9069,0.1705
+Full Model (Ours),5,88,0.9017,0.1721
+Full Model (Ours),5,90,0.8944,0.1589
+Full Model (Ours),5,92,0.9129,0.1693
+Full Model (Ours),5,94,0.9036,0.1516
+Full Model (Ours),5,96,0.9071,0.1681
+Full Model (Ours),5,98,0.8995,0.1547
+Full Model (Ours),5,100,0.9067,0.1563
+Full Model (Ours),6,0,0.3277,2.2102
+Full Model (Ours),6,2,0.415,2.0343
+Full Model (Ours),6,4,0.4302,1.9033
+Full Model (Ours),6,6,0.4852,1.7453
+Full Model (Ours),6,8,0.5162,1.6055
+Full Model (Ours),6,10,0.5587,1.5299
+Full Model (Ours),6,12,0.5955,1.408
+Full Model (Ours),6,14,0.6452,1.2665
+Full Model (Ours),6,16,0.6687,1.1602
+Full Model (Ours),6,18,0.6756,1.0716
+Full Model (Ours),6,20,0.7038,0.999
+Full Model (Ours),6,22,0.7168,0.9396
+Full Model (Ours),6,24,0.7565,0.8767
+Full Model (Ours),6,26,0.7755,0.7929
+Full Model (Ours),6,28,0.7807,0.7603
+Full Model (Ours),6,30,0.7828,0.6961
+Full Model (Ours),6,32,0.8119,0.6811
+Full Model (Ours),6,34,0.8145,0.6077
+Full Model (Ours),6,36,0.8377,0.549
+Full Model (Ours),6,38,0.8349,0.5214
+Full Model (Ours),6,40,0.8435,0.5019
+Full Model (Ours),6,42,0.8445,0.4667
+Full Model (Ours),6,44,0.8764,0.4361
+Full Model (Ours),6,46,0.8688,0.4219
+Full Model (Ours),6,48,0.8784,0.4084
+Full Model (Ours),6,50,0.8728,0.3662
+Full Model (Ours),6,52,0.8711,0.3312
+Full Model (Ours),6,54,0.8892,0.3224
+Full Model (Ours),6,56,0.8896,0.2938
+Full Model (Ours),6,58,0.8901,0.2879
+Full Model (Ours),6,60,0.8954,0.2674
+Full Model (Ours),6,62,0.8999,0.297
+Full Model (Ours),6,64,0.9141,0.2432
+Full Model (Ours),6,66,0.904,0.2705
+Full Model (Ours),6,68,0.9037,0.2411
+Full Model (Ours),6,70,0.9094,0.2218
+Full Model (Ours),6,72,0.9121,0.2018
+Full Model (Ours),6,74,0.9175,0.2031
+Full Model (Ours),6,76,0.9202,0.1906
+Full Model (Ours),6,78,0.9076,0.181
+Full Model (Ours),6,80,0.9114,0.1719
+Full Model (Ours),6,82,0.92,0.1844
+Full Model (Ours),6,84,0.9167,0.1631
+Full Model (Ours),6,86,0.9222,0.2178
+Full Model (Ours),6,88,0.9209,0.1566
+Full Model (Ours),6,90,0.9199,0.1525
+Full Model (Ours),6,92,0.9242,0.1867
+Full Model (Ours),6,94,0.9198,0.1677
+Full Model (Ours),6,96,0.9277,0.186
+Full Model (Ours),6,98,0.9268,0.1384
+Full Model (Ours),6,100,0.9264,0.1792
+Full Model (Ours),7,0,0.3329,2.2183
+Full Model (Ours),7,2,0.4011,2.0356
+Full Model (Ours),7,4,0.431,1.8778
+Full Model (Ours),7,6,0.4809,1.7321
+Full Model (Ours),7,8,0.5366,1.5986
+Full Model (Ours),7,10,0.5849,1.511
+Full Model (Ours),7,12,0.5889,1.3895
+Full Model (Ours),7,14,0.6431,1.2551
+Full Model (Ours),7,16,0.6493,1.1572
+Full Model (Ours),7,18,0.6745,1.0883
+Full Model (Ours),7,20,0.692,1.0187
+Full Model (Ours),7,22,0.7283,0.9238
+Full Model (Ours),7,24,0.7383,0.8512
+Full Model (Ours),7,26,0.7481,0.7946
+Full Model (Ours),7,28,0.779,0.7332
+Full Model (Ours),7,30,0.8107,0.7068
+Full Model (Ours),7,32,0.7905,0.6352
+Full Model (Ours),7,34,0.818,0.6355
+Full Model (Ours),7,36,0.8245,0.5791
+Full Model (Ours),7,38,0.85,0.5198
+Full Model (Ours),7,40,0.8368,0.512
+Full Model (Ours),7,42,0.8408,0.4666
+Full Model (Ours),7,44,0.8515,0.453
+Full Model (Ours),7,46,0.8625,0.4079
+Full Model (Ours),7,48,0.8664,0.3989
+Full Model (Ours),7,50,0.8758,0.3821
+Full Model (Ours),7,52,0.8885,0.3527
+Full Model (Ours),7,54,0.8753,0.3503
+Full Model (Ours),7,56,0.8943,0.3243
+Full Model (Ours),7,58,0.8946,0.314
+Full Model (Ours),7,60,0.9022,0.294
+Full Model (Ours),7,62,0.8944,0.2575
+Full Model (Ours),7,64,0.8975,0.2861
+Full Model (Ours),7,66,0.9111,0.2406
+Full Model (Ours),7,68,0.8976,0.25
+Full Model (Ours),7,70,0.9066,0.234
+Full Model (Ours),7,72,0.9028,0.2066
+Full Model (Ours),7,74,0.909,0.1953
+Full Model (Ours),7,76,0.9187,0.2132
+Full Model (Ours),7,78,0.9169,0.2145
+Full Model (Ours),7,80,0.9102,0.2204
+Full Model (Ours),7,82,0.9142,0.1815
+Full Model (Ours),7,84,0.9097,0.163
+Full Model (Ours),7,86,0.9211,0.1908
+Full Model (Ours),7,88,0.9157,0.1796
+Full Model (Ours),7,90,0.9222,0.1705
+Full Model (Ours),7,92,0.9224,0.1689
+Full Model (Ours),7,94,0.9213,0.1746
+Full Model (Ours),7,96,0.9218,0.1742
+Full Model (Ours),7,98,0.9226,0.1698
+Full Model (Ours),7,100,0.92,0.1421
+w/o Contrastive Loss,1,0,0.3498,2.2817
+w/o Contrastive Loss,1,2,0.4028,2.1253
+w/o Contrastive Loss,1,4,0.4145,2.0084
+w/o Contrastive Loss,1,6,0.4723,1.8487
+w/o Contrastive Loss,1,8,0.4946,1.7357
+w/o Contrastive Loss,1,10,0.5244,1.6134
+w/o Contrastive Loss,1,12,0.5704,1.5228
+w/o Contrastive Loss,1,14,0.595,1.4178
+w/o Contrastive Loss,1,16,0.6253,1.3181
+w/o Contrastive Loss,1,18,0.627,1.2672
+w/o Contrastive Loss,1,20,0.656,1.1707
+w/o Contrastive Loss,1,22,0.6617,1.0981
+w/o Contrastive Loss,1,24,0.6787,1.0336
+w/o Contrastive Loss,1,26,0.6883,0.9625
+w/o Contrastive Loss,1,28,0.6962,0.9371
+w/o Contrastive Loss,1,30,0.7293,0.8543
+w/o Contrastive Loss,1,32,0.7257,0.8197
+w/o Contrastive Loss,1,34,0.7583,0.8055
+w/o Contrastive Loss,1,36,0.7653,0.7437
+w/o Contrastive Loss,1,38,0.7835,0.6859
+w/o Contrastive Loss,1,40,0.7819,0.6505
+w/o Contrastive Loss,1,42,0.7886,0.6019
+w/o Contrastive Loss,1,44,0.7852,0.5773
+w/o Contrastive Loss,1,46,0.7923,0.5409
+w/o Contrastive Loss,1,48,0.801,0.5172
+w/o Contrastive Loss,1,50,0.835,0.5048
+w/o Contrastive Loss,1,52,0.8416,0.4672
+w/o Contrastive Loss,1,54,0.8432,0.4905
+w/o Contrastive Loss,1,56,0.8531,0.4486
+w/o Contrastive Loss,1,58,0.8417,0.4244
+w/o Contrastive Loss,1,60,0.845,0.4044
+w/o Contrastive Loss,1,62,0.8362,0.3966
+w/o Contrastive Loss,1,64,0.8306,0.3697
+w/o Contrastive Loss,1,66,0.8474,0.3563
+w/o Contrastive Loss,1,68,0.8505,0.3553
+w/o Contrastive Loss,1,70,0.8565,0.3232
+w/o Contrastive Loss,1,72,0.8559,0.3504
+w/o Contrastive Loss,1,74,0.8514,0.3343
+w/o Contrastive Loss,1,76,0.8626,0.3088
+w/o Contrastive Loss,1,78,0.8578,0.3062
+w/o Contrastive Loss,1,80,0.88,0.2808
+w/o Contrastive Loss,1,82,0.865,0.2994
+w/o Contrastive Loss,1,84,0.87,0.2686
+w/o Contrastive Loss,1,86,0.8649,0.2691
+w/o Contrastive Loss,1,88,0.8706,0.2524
+w/o Contrastive Loss,1,90,0.8765,0.2684
+w/o Contrastive Loss,1,92,0.8692,0.236
+w/o Contrastive Loss,1,94,0.8784,0.2376
+w/o Contrastive Loss,1,96,0.8642,0.2375
+w/o Contrastive Loss,1,98,0.8765,0.2322
+w/o Contrastive Loss,1,100,0.8726,0.2188
+w/o Contrastive Loss,2,0,0.3607,2.2888
+w/o Contrastive Loss,2,2,0.4017,2.1227
+w/o Contrastive Loss,2,4,0.4414,2.0215
+w/o Contrastive Loss,2,6,0.4289,1.8798
+w/o Contrastive Loss,2,8,0.4758,1.7538
+w/o Contrastive Loss,2,10,0.5327,1.6195
+w/o Contrastive Loss,2,12,0.561,1.5312
+w/o Contrastive Loss,2,14,0.5794,1.4165
+w/o Contrastive Loss,2,16,0.6161,1.3214
+w/o Contrastive Loss,2,18,0.6156,1.2632
+w/o Contrastive Loss,2,20,0.6396,1.182
+w/o Contrastive Loss,2,22,0.6958,1.1195
+w/o Contrastive Loss,2,24,0.6863,1.0273
+w/o Contrastive Loss,2,26,0.708,0.9736
+w/o Contrastive Loss,2,28,0.6998,0.9317
+w/o Contrastive Loss,2,30,0.7205,0.8749
+w/o Contrastive Loss,2,32,0.7375,0.8228
+w/o Contrastive Loss,2,34,0.749,0.774
+w/o Contrastive Loss,2,36,0.7598,0.7256
+w/o Contrastive Loss,2,38,0.7697,0.6915
+w/o Contrastive Loss,2,40,0.7716,0.6466
+w/o Contrastive Loss,2,42,0.7675,0.6146
+w/o Contrastive Loss,2,44,0.7988,0.5762
+w/o Contrastive Loss,2,46,0.8153,0.5904
+w/o Contrastive Loss,2,48,0.8066,0.5394
+w/o Contrastive Loss,2,50,0.8047,0.4904
+w/o Contrastive Loss,2,52,0.824,0.4708
+w/o Contrastive Loss,2,54,0.8354,0.4829
+w/o Contrastive Loss,2,56,0.8225,0.4521
+w/o Contrastive Loss,2,58,0.8312,0.4335
+w/o Contrastive Loss,2,60,0.8222,0.3887
+w/o Contrastive Loss,2,62,0.8338,0.3972
+w/o Contrastive Loss,2,64,0.8534,0.364
+w/o Contrastive Loss,2,66,0.8384,0.363
+w/o Contrastive Loss,2,68,0.8539,0.3331
+w/o Contrastive Loss,2,70,0.8409,0.3212
+w/o Contrastive Loss,2,72,0.8483,0.3457
+w/o Contrastive Loss,2,74,0.8501,0.3054
+w/o Contrastive Loss,2,76,0.8569,0.3467
+w/o Contrastive Loss,2,78,0.8666,0.3026
+w/o Contrastive Loss,2,80,0.8624,0.3226
+w/o Contrastive Loss,2,82,0.8646,0.2881
+w/o Contrastive Loss,2,84,0.8679,0.272
+w/o Contrastive Loss,2,86,0.8583,0.2646
+w/o Contrastive Loss,2,88,0.8782,0.2726
+w/o Contrastive Loss,2,90,0.8578,0.2694
+w/o Contrastive Loss,2,92,0.869,0.2369
+w/o Contrastive Loss,2,94,0.8668,0.2388
+w/o Contrastive Loss,2,96,0.8658,0.2548
+w/o Contrastive Loss,2,98,0.8611,0.2584
+w/o Contrastive Loss,2,100,0.8591,0.2225
+w/o Contrastive Loss,3,0,0.3716,2.2934
+w/o Contrastive Loss,3,2,0.3808,2.1293
+w/o Contrastive Loss,3,4,0.444,1.9904
+w/o Contrastive Loss,3,6,0.4499,1.8671
+w/o Contrastive Loss,3,8,0.517,1.7553
+w/o Contrastive Loss,3,10,0.537,1.6226
+w/o Contrastive Loss,3,12,0.5506,1.5201
+w/o Contrastive Loss,3,14,0.5839,1.4315
+w/o Contrastive Loss,3,16,0.6031,1.3691
+w/o Contrastive Loss,3,18,0.6258,1.2459
+w/o Contrastive Loss,3,20,0.6567,1.1681
+w/o Contrastive Loss,3,22,0.6485,1.1089
+w/o Contrastive Loss,3,24,0.6662,1.0222
+w/o Contrastive Loss,3,26,0.7187,0.9734
+w/o Contrastive Loss,3,28,0.7196,0.9202
+w/o Contrastive Loss,3,30,0.7229,0.8793
+w/o Contrastive Loss,3,32,0.7435,0.822
+w/o Contrastive Loss,3,34,0.7403,0.7576
+w/o Contrastive Loss,3,36,0.7508,0.7258
+w/o Contrastive Loss,3,38,0.7649,0.6711
+w/o Contrastive Loss,3,40,0.8078,0.6658
+w/o Contrastive Loss,3,42,0.7947,0.6008
+w/o Contrastive Loss,3,44,0.7923,0.5788
+w/o Contrastive Loss,3,46,0.7986,0.5416
+w/o Contrastive Loss,3,48,0.8129,0.5258
+w/o Contrastive Loss,3,50,0.8317,0.51
+w/o Contrastive Loss,3,52,0.8149,0.4703
+w/o Contrastive Loss,3,54,0.8153,0.4737
+w/o Contrastive Loss,3,56,0.8129,0.4265
+w/o Contrastive Loss,3,58,0.821,0.4369
+w/o Contrastive Loss,3,60,0.8331,0.4105
+w/o Contrastive Loss,3,62,0.8534,0.4238
+w/o Contrastive Loss,3,64,0.8446,0.3645
+w/o Contrastive Loss,3,66,0.8366,0.4029
+w/o Contrastive Loss,3,68,0.8415,0.3414
+w/o Contrastive Loss,3,70,0.8496,0.3683
+w/o Contrastive Loss,3,72,0.8488,0.3109
+w/o Contrastive Loss,3,74,0.8623,0.3523
+w/o Contrastive Loss,3,76,0.854,0.2985
+w/o Contrastive Loss,3,78,0.8614,0.2861
+w/o Contrastive Loss,3,80,0.8544,0.2753
+w/o Contrastive Loss,3,82,0.853,0.2963
+w/o Contrastive Loss,3,84,0.863,0.276
+w/o Contrastive Loss,3,86,0.8747,0.2751
+w/o Contrastive Loss,3,88,0.8782,0.2662
+w/o Contrastive Loss,3,90,0.8741,0.2454
+w/o Contrastive Loss,3,92,0.8748,0.2452
+w/o Contrastive Loss,3,94,0.8742,0.244
+w/o Contrastive Loss,3,96,0.8755,0.2406
+w/o Contrastive Loss,3,98,0.8758,0.2531
+w/o Contrastive Loss,3,100,0.883,0.2284
+w/o Contrastive Loss,4,0,0.3306,2.3053
+w/o Contrastive Loss,4,2,0.3812,2.1435
+w/o Contrastive Loss,4,4,0.4057,2.016
+w/o Contrastive Loss,4,6,0.4301,1.8455
+w/o Contrastive Loss,4,8,0.5241,1.7768
+w/o Contrastive Loss,4,10,0.5221,1.6099
+w/o Contrastive Loss,4,12,0.5434,1.5267
+w/o Contrastive Loss,4,14,0.5783,1.4225
+w/o Contrastive Loss,4,16,0.5952,1.3386
+w/o Contrastive Loss,4,18,0.6065,1.2363
+w/o Contrastive Loss,4,20,0.6328,1.1894
+w/o Contrastive Loss,4,22,0.6533,1.1094
+w/o Contrastive Loss,4,24,0.6726,1.0342
+w/o Contrastive Loss,4,26,0.6668,0.9667
+w/o Contrastive Loss,4,28,0.7153,0.9521
+w/o Contrastive Loss,4,30,0.7121,0.8886
+w/o Contrastive Loss,4,32,0.7456,0.7995
+w/o Contrastive Loss,4,34,0.7247,0.7674
+w/o Contrastive Loss,4,36,0.7544,0.7361
+w/o Contrastive Loss,4,38,0.7405,0.6768
+w/o Contrastive Loss,4,40,0.7597,0.6584
+w/o Contrastive Loss,4,42,0.7766,0.6461
+w/o Contrastive Loss,4,44,0.7855,0.581
+w/o Contrastive Loss,4,46,0.8073,0.551
+w/o Contrastive Loss,4,48,0.7824,0.5572
+w/o Contrastive Loss,4,50,0.8046,0.5013
+w/o Contrastive Loss,4,52,0.8159,0.497
+w/o Contrastive Loss,4,54,0.8105,0.475
+w/o Contrastive Loss,4,56,0.8176,0.4494
+w/o Contrastive Loss,4,58,0.8368,0.4187
+w/o Contrastive Loss,4,60,0.8209,0.3933
+w/o Contrastive Loss,4,62,0.8294,0.3826
+w/o Contrastive Loss,4,64,0.8374,0.3665
+w/o Contrastive Loss,4,66,0.8517,0.3518
+w/o Contrastive Loss,4,68,0.817,0.3343
+w/o Contrastive Loss,4,70,0.8375,0.3503
+w/o Contrastive Loss,4,72,0.8387,0.3365
+w/o Contrastive Loss,4,74,0.8517,0.3217
+w/o Contrastive Loss,4,76,0.8461,0.3079
+w/o Contrastive Loss,4,78,0.8422,0.2895
+w/o Contrastive Loss,4,80,0.8456,0.2905
+w/o Contrastive Loss,4,82,0.8551,0.3321
+w/o Contrastive Loss,4,84,0.8657,0.2787
+w/o Contrastive Loss,4,86,0.8473,0.2697
+w/o Contrastive Loss,4,88,0.8571,0.274
+w/o Contrastive Loss,4,90,0.8549,0.2554
+w/o Contrastive Loss,4,92,0.8651,0.273
+w/o Contrastive Loss,4,94,0.8529,0.2346
+w/o Contrastive Loss,4,96,0.8637,0.237
+w/o Contrastive Loss,4,98,0.8634,0.2549
+w/o Contrastive Loss,4,100,0.8595,0.269
+w/o Contrastive Loss,5,0,0.3585,2.3173
+w/o Contrastive Loss,5,2,0.3624,2.143
+w/o Contrastive Loss,5,4,0.4348,1.9897
+w/o Contrastive Loss,5,6,0.4631,1.8587
+w/o Contrastive Loss,5,8,0.5207,1.7346
+w/o Contrastive Loss,5,10,0.5298,1.6106
+w/o Contrastive Loss,5,12,0.5458,1.5242
+w/o Contrastive Loss,5,14,0.5959,1.4512
+w/o Contrastive Loss,5,16,0.6141,1.3318
+w/o Contrastive Loss,5,18,0.6323,1.2348
+w/o Contrastive Loss,5,20,0.6492,1.1612
+w/o Contrastive Loss,5,22,0.6649,1.0898
+w/o Contrastive Loss,5,24,0.6641,1.0595
+w/o Contrastive Loss,5,26,0.6997,0.9952
+w/o Contrastive Loss,5,28,0.6958,0.9273
+w/o Contrastive Loss,5,30,0.7309,0.8636
+w/o Contrastive Loss,5,32,0.7432,0.8248
+w/o Contrastive Loss,5,34,0.7428,0.7551
+w/o Contrastive Loss,5,36,0.7866,0.7234
+w/o Contrastive Loss,5,38,0.7736,0.6885
+w/o Contrastive Loss,5,40,0.7758,0.6451
+w/o Contrastive Loss,5,42,0.805,0.6232
+w/o Contrastive Loss,5,44,0.7932,0.5745
+w/o Contrastive Loss,5,46,0.8026,0.5558
+w/o Contrastive Loss,5,48,0.8045,0.5264
+w/o Contrastive Loss,5,50,0.8162,0.5212
+w/o Contrastive Loss,5,52,0.8249,0.4888
+w/o Contrastive Loss,5,54,0.8204,0.4556
+w/o Contrastive Loss,5,56,0.831,0.4425
+w/o Contrastive Loss,5,58,0.8218,0.4167
+w/o Contrastive Loss,5,60,0.839,0.4092
+w/o Contrastive Loss,5,62,0.8498,0.3955
+w/o Contrastive Loss,5,64,0.8384,0.3624
+w/o Contrastive Loss,5,66,0.8557,0.3484
+w/o Contrastive Loss,5,68,0.839,0.3397
+w/o Contrastive Loss,5,70,0.8708,0.3214
+w/o Contrastive Loss,5,72,0.8451,0.3287
+w/o Contrastive Loss,5,74,0.8467,0.3089
+w/o Contrastive Loss,5,76,0.8575,0.2979
+w/o Contrastive Loss,5,78,0.8567,0.3074
+w/o Contrastive Loss,5,80,0.8578,0.3025
+w/o Contrastive Loss,5,82,0.8526,0.295
+w/o Contrastive Loss,5,84,0.8772,0.2857
+w/o Contrastive Loss,5,86,0.8682,0.2535
+w/o Contrastive Loss,5,88,0.8703,0.2566
+w/o Contrastive Loss,5,90,0.8671,0.245
+w/o Contrastive Loss,5,92,0.8647,0.2465
+w/o Contrastive Loss,5,94,0.8792,0.2464
+w/o Contrastive Loss,5,96,0.8665,0.2522
+w/o Contrastive Loss,5,98,0.8787,0.265
+w/o Contrastive Loss,5,100,0.8737,0.2418
+w/o Contrastive Loss,6,0,0.364,2.275
+w/o Contrastive Loss,6,2,0.3804,2.1499
+w/o Contrastive Loss,6,4,0.4195,1.9916
+w/o Contrastive Loss,6,6,0.4664,1.875
+w/o Contrastive Loss,6,8,0.5224,1.7364
+w/o Contrastive Loss,6,10,0.5514,1.6257
+w/o Contrastive Loss,6,12,0.5427,1.5181
+w/o Contrastive Loss,6,14,0.6084,1.4298
+w/o Contrastive Loss,6,16,0.6088,1.3274
+w/o Contrastive Loss,6,18,0.6079,1.2589
+w/o Contrastive Loss,6,20,0.6522,1.1839
+w/o Contrastive Loss,6,22,0.6734,1.0949
+w/o Contrastive Loss,6,24,0.6661,1.0607
+w/o Contrastive Loss,6,26,0.7055,0.9766
+w/o Contrastive Loss,6,28,0.7198,0.9212
+w/o Contrastive Loss,6,30,0.7286,0.8998
+w/o Contrastive Loss,6,32,0.7577,0.8241
+w/o Contrastive Loss,6,34,0.7665,0.7635
+w/o Contrastive Loss,6,36,0.751,0.7257
+w/o Contrastive Loss,6,38,0.7852,0.685
+w/o Contrastive Loss,6,40,0.793,0.6408
+w/o Contrastive Loss,6,42,0.7878,0.626
+w/o Contrastive Loss,6,44,0.8063,0.6033
+w/o Contrastive Loss,6,46,0.8022,0.5459
+w/o Contrastive Loss,6,48,0.8069,0.5196
+w/o Contrastive Loss,6,50,0.814,0.5077
+w/o Contrastive Loss,6,52,0.8315,0.4912
+w/o Contrastive Loss,6,54,0.8296,0.463
+w/o Contrastive Loss,6,56,0.8374,0.4394
+w/o Contrastive Loss,6,58,0.8244,0.4138
+w/o Contrastive Loss,6,60,0.833,0.4107
+w/o Contrastive Loss,6,62,0.853,0.4204
+w/o Contrastive Loss,6,64,0.8523,0.3599
+w/o Contrastive Loss,6,66,0.8473,0.3547
+w/o Contrastive Loss,6,68,0.861,0.3377
+w/o Contrastive Loss,6,70,0.8656,0.3595
+w/o Contrastive Loss,6,72,0.8526,0.3192
+w/o Contrastive Loss,6,74,0.8656,0.3259
+w/o Contrastive Loss,6,76,0.8508,0.2961
+w/o Contrastive Loss,6,78,0.8686,0.3111
+w/o Contrastive Loss,6,80,0.8819,0.3213
+w/o Contrastive Loss,6,82,0.8673,0.2964
+w/o Contrastive Loss,6,84,0.8607,0.259
+w/o Contrastive Loss,6,86,0.8667,0.2528
+w/o Contrastive Loss,6,88,0.8544,0.2567
+w/o Contrastive Loss,6,90,0.8708,0.2414
+w/o Contrastive Loss,6,92,0.8788,0.2535
+w/o Contrastive Loss,6,94,0.8539,0.2649
+w/o Contrastive Loss,6,96,0.8715,0.2365
+w/o Contrastive Loss,6,98,0.8679,0.2813
+w/o Contrastive Loss,6,100,0.8735,0.2413
+w/o Contrastive Loss,7,0,0.3036,2.2869
+w/o Contrastive Loss,7,2,0.3663,2.1274
+w/o Contrastive Loss,7,4,0.4123,1.9835
+w/o Contrastive Loss,7,6,0.4278,1.8903
+w/o Contrastive Loss,7,8,0.4721,1.7682
+w/o Contrastive Loss,7,10,0.5225,1.6127
+w/o Contrastive Loss,7,12,0.5516,1.5513
+w/o Contrastive Loss,7,14,0.5486,1.4414
+w/o Contrastive Loss,7,16,0.5774,1.3237
+w/o Contrastive Loss,7,18,0.6218,1.247
+w/o Contrastive Loss,7,20,0.6382,1.1637
+w/o Contrastive Loss,7,22,0.6615,1.1095
+w/o Contrastive Loss,7,24,0.6681,1.0227
+w/o Contrastive Loss,7,26,0.6952,0.9946
+w/o Contrastive Loss,7,28,0.6822,0.9652
+w/o Contrastive Loss,7,30,0.7115,0.869
+w/o Contrastive Loss,7,32,0.7184,0.8326
+w/o Contrastive Loss,7,34,0.7349,0.7609
+w/o Contrastive Loss,7,36,0.7523,0.735
+w/o Contrastive Loss,7,38,0.7451,0.6712
+w/o Contrastive Loss,7,40,0.7604,0.6692
+w/o Contrastive Loss,7,42,0.7719,0.6482
+w/o Contrastive Loss,7,44,0.7717,0.6197
+w/o Contrastive Loss,7,46,0.7868,0.5466
+w/o Contrastive Loss,7,48,0.7801,0.5443
+w/o Contrastive Loss,7,50,0.7993,0.496
+w/o Contrastive Loss,7,52,0.7973,0.4943
+w/o Contrastive Loss,7,54,0.8099,0.4693
+w/o Contrastive Loss,7,56,0.7954,0.4373
+w/o Contrastive Loss,7,58,0.8144,0.43
+w/o Contrastive Loss,7,60,0.8204,0.398
+w/o Contrastive Loss,7,62,0.8226,0.4046
+w/o Contrastive Loss,7,64,0.8197,0.3845
+w/o Contrastive Loss,7,66,0.8295,0.3502
+w/o Contrastive Loss,7,68,0.8322,0.3474
+w/o Contrastive Loss,7,70,0.8262,0.3207
+w/o Contrastive Loss,7,72,0.839,0.3426
+w/o Contrastive Loss,7,74,0.8354,0.3001
+w/o Contrastive Loss,7,76,0.8326,0.3309
+w/o Contrastive Loss,7,78,0.8409,0.2811
+w/o Contrastive Loss,7,80,0.8467,0.28
+w/o Contrastive Loss,7,82,0.8317,0.2745
+w/o Contrastive Loss,7,84,0.8562,0.2717
+w/o Contrastive Loss,7,86,0.8398,0.278
+w/o Contrastive Loss,7,88,0.8472,0.2749
+w/o Contrastive Loss,7,90,0.8476,0.2568
+w/o Contrastive Loss,7,92,0.8552,0.2497
+w/o Contrastive Loss,7,94,0.8477,0.2698
+w/o Contrastive Loss,7,96,0.8439,0.248
+w/o Contrastive Loss,7,98,0.8545,0.2314
+w/o Contrastive Loss,7,100,0.8412,0.2487
+w/o Curriculum,1,0,0.3194,2.336
+w/o Curriculum,1,2,0.343,2.2012
+w/o Curriculum,1,4,0.3974,2.0738
+w/o Curriculum,1,6,0.433,1.9591
+w/o Curriculum,1,8,0.4588,1.8649
+w/o Curriculum,1,10,0.4925,1.7497
+w/o Curriculum,1,12,0.5066,1.6347
+w/o Curriculum,1,14,0.5495,1.5504
+w/o Curriculum,1,16,0.533,1.47
+w/o Curriculum,1,18,0.602,1.3994
+w/o Curriculum,1,20,0.5993,1.3164
+w/o Curriculum,1,22,0.6013,1.2407
+w/o Curriculum,1,24,0.6281,1.2111
+w/o Curriculum,1,26,0.6448,1.1149
+w/o Curriculum,1,28,0.6638,1.0922
+w/o Curriculum,1,30,0.6823,1.0146
+w/o Curriculum,1,32,0.6702,0.9832
+w/o Curriculum,1,34,0.691,0.9251
+w/o Curriculum,1,36,0.7132,0.8677
+w/o Curriculum,1,38,0.7315,0.8246
+w/o Curriculum,1,40,0.7182,0.7903
+w/o Curriculum,1,42,0.7309,0.7637
+w/o Curriculum,1,44,0.7254,0.7432
+w/o Curriculum,1,46,0.7322,0.7217
+w/o Curriculum,1,48,0.7616,0.683
+w/o Curriculum,1,50,0.7662,0.6348
+w/o Curriculum,1,52,0.793,0.6018
+w/o Curriculum,1,54,0.7763,0.5992
+w/o Curriculum,1,56,0.7827,0.5685
+w/o Curriculum,1,58,0.7861,0.5285
+w/o Curriculum,1,60,0.7836,0.5374
+w/o Curriculum,1,62,0.7763,0.4895
+w/o Curriculum,1,64,0.7943,0.4801
+w/o Curriculum,1,66,0.7872,0.4617
+w/o Curriculum,1,68,0.8166,0.4551
+w/o Curriculum,1,70,0.7905,0.4341
+w/o Curriculum,1,72,0.7946,0.4619
+w/o Curriculum,1,74,0.8175,0.4021
+w/o Curriculum,1,76,0.8226,0.3871
+w/o Curriculum,1,78,0.8166,0.3967
+w/o Curriculum,1,80,0.8164,0.371
+w/o Curriculum,1,82,0.8083,0.3947
+w/o Curriculum,1,84,0.829,0.3471
+w/o Curriculum,1,86,0.8258,0.3414
+w/o Curriculum,1,88,0.8434,0.3418
+w/o Curriculum,1,90,0.8371,0.3489
+w/o Curriculum,1,92,0.825,0.3456
+w/o Curriculum,1,94,0.8252,0.312
+w/o Curriculum,1,96,0.823,0.3077
+w/o Curriculum,1,98,0.8286,0.313
+w/o Curriculum,1,100,0.8344,0.2979
+w/o Curriculum,2,0,0.3117,2.3135
+w/o Curriculum,2,2,0.3802,2.1847
+w/o Curriculum,2,4,0.4278,2.0863
+w/o Curriculum,2,6,0.4291,1.9537
+w/o Curriculum,2,8,0.4601,1.8549
+w/o Curriculum,2,10,0.4773,1.7939
+w/o Curriculum,2,12,0.5338,1.6788
+w/o Curriculum,2,14,0.5204,1.5657
+w/o Curriculum,2,16,0.5804,1.4612
+w/o Curriculum,2,18,0.5845,1.3836
+w/o Curriculum,2,20,0.5896,1.3069
+w/o Curriculum,2,22,0.5977,1.2475
+w/o Curriculum,2,24,0.6697,1.1863
+w/o Curriculum,2,26,0.6408,1.165
+w/o Curriculum,2,28,0.6674,1.0637
+w/o Curriculum,2,30,0.6896,1.0246
+w/o Curriculum,2,32,0.7091,0.9778
+w/o Curriculum,2,34,0.7186,0.9471
+w/o Curriculum,2,36,0.6918,0.8893
+w/o Curriculum,2,38,0.6889,0.8361
+w/o Curriculum,2,40,0.7251,0.7937
+w/o Curriculum,2,42,0.7423,0.8062
+w/o Curriculum,2,44,0.7511,0.765
+w/o Curriculum,2,46,0.7553,0.6987
+w/o Curriculum,2,48,0.769,0.6771
+w/o Curriculum,2,50,0.7684,0.644
+w/o Curriculum,2,52,0.7785,0.6612
+w/o Curriculum,2,54,0.7677,0.5932
+w/o Curriculum,2,56,0.7814,0.5969
+w/o Curriculum,2,58,0.7877,0.5558
+w/o Curriculum,2,60,0.8036,0.5233
+w/o Curriculum,2,62,0.7997,0.5222
+w/o Curriculum,2,64,0.795,0.4854
+w/o Curriculum,2,66,0.8196,0.478
+w/o Curriculum,2,68,0.8183,0.4476
+w/o Curriculum,2,70,0.8269,0.4669
+w/o Curriculum,2,72,0.8263,0.4492
+w/o Curriculum,2,74,0.811,0.4002
+w/o Curriculum,2,76,0.8155,0.4074
+w/o Curriculum,2,78,0.8255,0.4331
+w/o Curriculum,2,80,0.8245,0.3671
+w/o Curriculum,2,82,0.822,0.3715
+w/o Curriculum,2,84,0.828,0.3626
+w/o Curriculum,2,86,0.8377,0.3559
+w/o Curriculum,2,88,0.8187,0.3457
+w/o Curriculum,2,90,0.8413,0.3266
+w/o Curriculum,2,92,0.8501,0.3164
+w/o Curriculum,2,94,0.8445,0.3176
+w/o Curriculum,2,96,0.8478,0.3241
+w/o Curriculum,2,98,0.8402,0.305
+w/o Curriculum,2,100,0.844,0.3666
+w/o Curriculum,3,0,0.3219,2.3312
+w/o Curriculum,3,2,0.3381,2.1843
+w/o Curriculum,3,4,0.4016,2.0804
+w/o Curriculum,3,6,0.449,1.9658
+w/o Curriculum,3,8,0.4552,1.8292
+w/o Curriculum,3,10,0.4548,1.7426
+w/o Curriculum,3,12,0.5137,1.6421
+w/o Curriculum,3,14,0.53,1.544
+w/o Curriculum,3,16,0.5542,1.4709
+w/o Curriculum,3,18,0.568,1.4091
+w/o Curriculum,3,20,0.5936,1.3459
+w/o Curriculum,3,22,0.5954,1.2671
+w/o Curriculum,3,24,0.6213,1.1775
+w/o Curriculum,3,26,0.6529,1.134
+w/o Curriculum,3,28,0.6593,1.0694
+w/o Curriculum,3,30,0.6527,1.0254
+w/o Curriculum,3,32,0.6619,0.9916
+w/o Curriculum,3,34,0.6933,0.9134
+w/o Curriculum,3,36,0.6938,0.8801
+w/o Curriculum,3,38,0.707,0.8468
+w/o Curriculum,3,40,0.7073,0.8234
+w/o Curriculum,3,42,0.7313,0.7616
+w/o Curriculum,3,44,0.7279,0.7225
+w/o Curriculum,3,46,0.7271,0.6854
+w/o Curriculum,3,48,0.7631,0.6524
+w/o Curriculum,3,50,0.765,0.6518
+w/o Curriculum,3,52,0.752,0.6125
+w/o Curriculum,3,54,0.7693,0.605
+w/o Curriculum,3,56,0.7833,0.5557
+w/o Curriculum,3,58,0.781,0.5471
+w/o Curriculum,3,60,0.779,0.5407
+w/o Curriculum,3,62,0.789,0.4909
+w/o Curriculum,3,64,0.7936,0.487
+w/o Curriculum,3,66,0.7841,0.4738
+w/o Curriculum,3,68,0.7931,0.4768
+w/o Curriculum,3,70,0.8013,0.4546
+w/o Curriculum,3,72,0.798,0.4444
+w/o Curriculum,3,74,0.8072,0.3996
+w/o Curriculum,3,76,0.8192,0.4016
+w/o Curriculum,3,78,0.8038,0.3797
+w/o Curriculum,3,80,0.8266,0.3759
+w/o Curriculum,3,82,0.8143,0.3787
+w/o Curriculum,3,84,0.8239,0.3943
+w/o Curriculum,3,86,0.8191,0.3673
+w/o Curriculum,3,88,0.8284,0.3833
+w/o Curriculum,3,90,0.8367,0.334
+w/o Curriculum,3,92,0.8296,0.3225
+w/o Curriculum,3,94,0.8202,0.3481
+w/o Curriculum,3,96,0.8257,0.3382
+w/o Curriculum,3,98,0.8376,0.3154
+w/o Curriculum,3,100,0.8329,0.3402
+w/o Curriculum,4,0,0.3193,2.31
+w/o Curriculum,4,2,0.3609,2.2111
+w/o Curriculum,4,4,0.4051,2.0618
+w/o Curriculum,4,6,0.4121,1.937
+w/o Curriculum,4,8,0.4531,1.8491
+w/o Curriculum,4,10,0.502,1.7741
+w/o Curriculum,4,12,0.5162,1.6544
+w/o Curriculum,4,14,0.5181,1.5637
+w/o Curriculum,4,16,0.5809,1.4707
+w/o Curriculum,4,18,0.5945,1.414
+w/o Curriculum,4,20,0.599,1.3249
+w/o Curriculum,4,22,0.64,1.2373
+w/o Curriculum,4,24,0.641,1.2074
+w/o Curriculum,4,26,0.6623,1.1246
+w/o Curriculum,4,28,0.6502,1.0559
+w/o Curriculum,4,30,0.6715,1.0194
+w/o Curriculum,4,32,0.706,0.9654
+w/o Curriculum,4,34,0.701,0.9081
+w/o Curriculum,4,36,0.7111,0.8691
+w/o Curriculum,4,38,0.7382,0.8333
+w/o Curriculum,4,40,0.7337,0.799
+w/o Curriculum,4,42,0.733,0.7986
+w/o Curriculum,4,44,0.7477,0.723
+w/o Curriculum,4,46,0.7609,0.6863
+w/o Curriculum,4,48,0.7524,0.657
+w/o Curriculum,4,50,0.7658,0.6286
+w/o Curriculum,4,52,0.7657,0.609
+w/o Curriculum,4,54,0.7811,0.5774
+w/o Curriculum,4,56,0.7685,0.5506
+w/o Curriculum,4,58,0.7945,0.5653
+w/o Curriculum,4,60,0.8105,0.548
+w/o Curriculum,4,62,0.8066,0.5114
+w/o Curriculum,4,64,0.8307,0.4739
+w/o Curriculum,4,66,0.8377,0.4564
+w/o Curriculum,4,68,0.8119,0.4975
+w/o Curriculum,4,70,0.8076,0.4257
+w/o Curriculum,4,72,0.8175,0.4538
+w/o Curriculum,4,74,0.8281,0.4059
+w/o Curriculum,4,76,0.8337,0.4063
+w/o Curriculum,4,78,0.8446,0.3903
+w/o Curriculum,4,80,0.8496,0.3764
+w/o Curriculum,4,82,0.8444,0.3883
+w/o Curriculum,4,84,0.8471,0.3668
+w/o Curriculum,4,86,0.8422,0.3788
+w/o Curriculum,4,88,0.8406,0.3407
+w/o Curriculum,4,90,0.8498,0.3366
+w/o Curriculum,4,92,0.8414,0.3226
+w/o Curriculum,4,94,0.8398,0.344
+w/o Curriculum,4,96,0.837,0.3219
+w/o Curriculum,4,98,0.8394,0.3138
+w/o Curriculum,4,100,0.8502,0.3037
+w/o Curriculum,5,0,0.3447,2.3264
+w/o Curriculum,5,2,0.3885,2.2043
+w/o Curriculum,5,4,0.3989,2.0805
+w/o Curriculum,5,6,0.4325,1.9519
+w/o Curriculum,5,8,0.4867,1.8775
+w/o Curriculum,5,10,0.4909,1.7277
+w/o Curriculum,5,12,0.4928,1.6464
+w/o Curriculum,5,14,0.5499,1.5564
+w/o Curriculum,5,16,0.5914,1.4731
+w/o Curriculum,5,18,0.5709,1.3865
+w/o Curriculum,5,20,0.6088,1.3499
+w/o Curriculum,5,22,0.6143,1.2838
+w/o Curriculum,5,24,0.6461,1.1839
+w/o Curriculum,5,26,0.6688,1.1183
+w/o Curriculum,5,28,0.6769,1.0792
+w/o Curriculum,5,30,0.6937,1.0116
+w/o Curriculum,5,32,0.6822,0.9769
+w/o Curriculum,5,34,0.7161,0.9326
+w/o Curriculum,5,36,0.7029,0.8808
+w/o Curriculum,5,38,0.7555,0.8331
+w/o Curriculum,5,40,0.7446,0.7927
+w/o Curriculum,5,42,0.7404,0.7654
+w/o Curriculum,5,44,0.7482,0.7259
+w/o Curriculum,5,46,0.751,0.6818
+w/o Curriculum,5,48,0.751,0.6863
+w/o Curriculum,5,50,0.782,0.6371
+w/o Curriculum,5,52,0.7827,0.6252
+w/o Curriculum,5,54,0.7786,0.5768
+w/o Curriculum,5,56,0.8069,0.5538
+w/o Curriculum,5,58,0.7911,0.5281
+w/o Curriculum,5,60,0.785,0.5188
+w/o Curriculum,5,62,0.8097,0.5248
+w/o Curriculum,5,64,0.7908,0.534
+w/o Curriculum,5,66,0.8268,0.481
+w/o Curriculum,5,68,0.8148,0.4765
+w/o Curriculum,5,70,0.8148,0.4448
+w/o Curriculum,5,72,0.8182,0.4218
+w/o Curriculum,5,74,0.8216,0.4252
+w/o Curriculum,5,76,0.8223,0.4089
+w/o Curriculum,5,78,0.8224,0.4022
+w/o Curriculum,5,80,0.8312,0.4001
+w/o Curriculum,5,82,0.8436,0.3835
+w/o Curriculum,5,84,0.8351,0.3497
+w/o Curriculum,5,86,0.8223,0.3565
+w/o Curriculum,5,88,0.8413,0.3478
+w/o Curriculum,5,90,0.8404,0.3518
+w/o Curriculum,5,92,0.8408,0.3388
+w/o Curriculum,5,94,0.8435,0.3243
+w/o Curriculum,5,96,0.8508,0.3053
+w/o Curriculum,5,98,0.8488,0.3158
+w/o Curriculum,5,100,0.8442,0.3104
+w/o Curriculum,6,0,0.3227,2.3226
+w/o Curriculum,6,2,0.3712,2.1826
+w/o Curriculum,6,4,0.4427,2.0654
+w/o Curriculum,6,6,0.4315,1.9406
+w/o Curriculum,6,8,0.4737,1.8641
+w/o Curriculum,6,10,0.4927,1.7618
+w/o Curriculum,6,12,0.5351,1.6838
+w/o Curriculum,6,14,0.5476,1.5697
+w/o Curriculum,6,16,0.5733,1.4934
+w/o Curriculum,6,18,0.5679,1.3891
+w/o Curriculum,6,20,0.5836,1.306
+w/o Curriculum,6,22,0.6108,1.2507
+w/o Curriculum,6,24,0.676,1.1825
+w/o Curriculum,6,26,0.6504,1.1534
+w/o Curriculum,6,28,0.6524,1.055
+w/o Curriculum,6,30,0.7008,1.0023
+w/o Curriculum,6,32,0.6962,0.9783
+w/o Curriculum,6,34,0.6987,0.9358
+w/o Curriculum,6,36,0.7085,0.8859
+w/o Curriculum,6,38,0.71,0.8325
+w/o Curriculum,6,40,0.7266,0.7995
+w/o Curriculum,6,42,0.7407,0.7721
+w/o Curriculum,6,44,0.7381,0.7295
+w/o Curriculum,6,46,0.7615,0.6982
+w/o Curriculum,6,48,0.7643,0.6608
+w/o Curriculum,6,50,0.789,0.6325
+w/o Curriculum,6,52,0.7669,0.6024
+w/o Curriculum,6,54,0.7742,0.6064
+w/o Curriculum,6,56,0.7795,0.5807
+w/o Curriculum,6,58,0.7933,0.5347
+w/o Curriculum,6,60,0.7986,0.5124
+w/o Curriculum,6,62,0.8124,0.5067
+w/o Curriculum,6,64,0.8125,0.5047
+w/o Curriculum,6,66,0.7991,0.4673
+w/o Curriculum,6,68,0.8123,0.4618
+w/o Curriculum,6,70,0.8273,0.4349
+w/o Curriculum,6,72,0.8197,0.4723
+w/o Curriculum,6,74,0.8351,0.41
+w/o Curriculum,6,76,0.822,0.3968
+w/o Curriculum,6,78,0.8392,0.3863
+w/o Curriculum,6,80,0.8216,0.3767
+w/o Curriculum,6,82,0.8351,0.4046
+w/o Curriculum,6,84,0.8355,0.3455
+w/o Curriculum,6,86,0.8262,0.3413
+w/o Curriculum,6,88,0.83,0.342
+w/o Curriculum,6,90,0.8386,0.3525
+w/o Curriculum,6,92,0.8393,0.3237
+w/o Curriculum,6,94,0.8422,0.3172
+w/o Curriculum,6,96,0.8511,0.3233
+w/o Curriculum,6,98,0.8353,0.3085
+w/o Curriculum,6,100,0.8418,0.2988
+w/o Curriculum,7,0,0.3496,2.3163
+w/o Curriculum,7,2,0.3879,2.1863
+w/o Curriculum,7,4,0.4316,2.0637
+w/o Curriculum,7,6,0.45,1.9774
+w/o Curriculum,7,8,0.4646,1.8771
+w/o Curriculum,7,10,0.472,1.7348
+w/o Curriculum,7,12,0.5412,1.6521
+w/o Curriculum,7,14,0.5654,1.5598
+w/o Curriculum,7,16,0.5772,1.4994
+w/o Curriculum,7,18,0.6098,1.3908
+w/o Curriculum,7,20,0.6064,1.344
+w/o Curriculum,7,22,0.6368,1.2955
+w/o Curriculum,7,24,0.6444,1.1961
+w/o Curriculum,7,26,0.6475,1.1155
+w/o Curriculum,7,28,0.6608,1.0556
+w/o Curriculum,7,30,0.7002,1.0336
+w/o Curriculum,7,32,0.6944,0.9553
+w/o Curriculum,7,34,0.745,0.9087
+w/o Curriculum,7,36,0.7164,0.8971
+w/o Curriculum,7,38,0.725,0.8231
+w/o Curriculum,7,40,0.7189,0.8175
+w/o Curriculum,7,42,0.7532,0.7467
+w/o Curriculum,7,44,0.7426,0.7257
+w/o Curriculum,7,46,0.765,0.6907
+w/o Curriculum,7,48,0.7983,0.6744
+w/o Curriculum,7,50,0.7943,0.6441
+w/o Curriculum,7,52,0.8048,0.5976
+w/o Curriculum,7,54,0.7779,0.5859
+w/o Curriculum,7,56,0.7964,0.5627
+w/o Curriculum,7,58,0.8017,0.5364
+w/o Curriculum,7,60,0.796,0.533
+w/o Curriculum,7,62,0.8126,0.5564
+w/o Curriculum,7,64,0.8345,0.4912
+w/o Curriculum,7,66,0.8145,0.4763
+w/o Curriculum,7,68,0.7947,0.4417
+w/o Curriculum,7,70,0.8197,0.4393
+w/o Curriculum,7,72,0.8243,0.4339
+w/o Curriculum,7,74,0.8335,0.4221
+w/o Curriculum,7,76,0.8275,0.4025
+w/o Curriculum,7,78,0.8405,0.4044
+w/o Curriculum,7,80,0.8503,0.3945
+w/o Curriculum,7,82,0.8423,0.4131
+w/o Curriculum,7,84,0.8449,0.3592
+w/o Curriculum,7,86,0.8404,0.3385
+w/o Curriculum,7,88,0.8396,0.352
+w/o Curriculum,7,90,0.8537,0.3386
+w/o Curriculum,7,92,0.8572,0.3221
+w/o Curriculum,7,94,0.8563,0.3488
+w/o Curriculum,7,96,0.8335,0.3015
+w/o Curriculum,7,98,0.8443,0.3297
+w/o Curriculum,7,100,0.8549,0.3182
+Vanilla Transformer,1,0,0.2878,2.3757
+Vanilla Transformer,1,2,0.3112,2.2523
+Vanilla Transformer,1,4,0.3957,2.1285
+Vanilla Transformer,1,6,0.427,2.0343
+Vanilla Transformer,1,8,0.4257,1.9517
+Vanilla Transformer,1,10,0.4911,1.8271
+Vanilla Transformer,1,12,0.4795,1.7405
+Vanilla Transformer,1,14,0.5058,1.6464
+Vanilla Transformer,1,16,0.5126,1.5714
+Vanilla Transformer,1,18,0.5532,1.5283
+Vanilla Transformer,1,20,0.5667,1.4677
+Vanilla Transformer,1,22,0.5929,1.3568
+Vanilla Transformer,1,24,0.6021,1.3255
+Vanilla Transformer,1,26,0.6189,1.2604
+Vanilla Transformer,1,28,0.6024,1.1779
+Vanilla Transformer,1,30,0.6572,1.1345
+Vanilla Transformer,1,32,0.6543,1.0916
+Vanilla Transformer,1,34,0.6675,1.053
+Vanilla Transformer,1,36,0.6564,1.0198
+Vanilla Transformer,1,38,0.7111,0.9394
+Vanilla Transformer,1,40,0.6697,0.9039
+Vanilla Transformer,1,42,0.7036,0.8887
+Vanilla Transformer,1,44,0.7285,0.8371
+Vanilla Transformer,1,46,0.6973,0.8068
+Vanilla Transformer,1,48,0.7495,0.7853
+Vanilla Transformer,1,50,0.7111,0.7501
+Vanilla Transformer,1,52,0.7264,0.7187
+Vanilla Transformer,1,54,0.7505,0.6977
+Vanilla Transformer,1,56,0.7433,0.6634
+Vanilla Transformer,1,58,0.7636,0.6536
+Vanilla Transformer,1,60,0.7407,0.6308
+Vanilla Transformer,1,62,0.7702,0.5982
+Vanilla Transformer,1,64,0.7563,0.5994
+Vanilla Transformer,1,66,0.7494,0.5593
+Vanilla Transformer,1,68,0.7748,0.552
+Vanilla Transformer,1,70,0.7856,0.5364
+Vanilla Transformer,1,72,0.772,0.5316
+Vanilla Transformer,1,74,0.7746,0.5052
+Vanilla Transformer,1,76,0.7934,0.5072
+Vanilla Transformer,1,78,0.7921,0.5004
+Vanilla Transformer,1,80,0.7717,0.4554
+Vanilla Transformer,1,82,0.7839,0.4749
+Vanilla Transformer,1,84,0.7908,0.4395
+Vanilla Transformer,1,86,0.7868,0.4223
+Vanilla Transformer,1,88,0.7894,0.4199
+Vanilla Transformer,1,90,0.7812,0.4277
+Vanilla Transformer,1,92,0.7964,0.4139
+Vanilla Transformer,1,94,0.8004,0.4083
+Vanilla Transformer,1,96,0.8031,0.3901
+Vanilla Transformer,1,98,0.7998,0.4012
+Vanilla Transformer,1,100,0.7841,0.3975
+Vanilla Transformer,2,0,0.3328,2.3677
+Vanilla Transformer,2,2,0.345,2.2416
+Vanilla Transformer,2,4,0.38,2.1505
+Vanilla Transformer,2,6,0.4383,2.0598
+Vanilla Transformer,2,8,0.4454,1.947
+Vanilla Transformer,2,10,0.4596,1.881
+Vanilla Transformer,2,12,0.4777,1.7367
+Vanilla Transformer,2,14,0.4953,1.6753
+Vanilla Transformer,2,16,0.5497,1.5772
+Vanilla Transformer,2,18,0.5372,1.4946
+Vanilla Transformer,2,20,0.5797,1.4435
+Vanilla Transformer,2,22,0.5851,1.3687
+Vanilla Transformer,2,24,0.6109,1.295
+Vanilla Transformer,2,26,0.5884,1.2436
+Vanilla Transformer,2,28,0.6606,1.207
+Vanilla Transformer,2,30,0.6356,1.1509
+Vanilla Transformer,2,32,0.665,1.103
+Vanilla Transformer,2,34,0.6887,1.0445
+Vanilla Transformer,2,36,0.6758,1.0123
+Vanilla Transformer,2,38,0.6668,0.9684
+Vanilla Transformer,2,40,0.6905,0.9057
+Vanilla Transformer,2,42,0.7044,0.8784
+Vanilla Transformer,2,44,0.7153,0.8523
+Vanilla Transformer,2,46,0.7118,0.8017
+Vanilla Transformer,2,48,0.7225,0.7713
+Vanilla Transformer,2,50,0.7379,0.7829
+Vanilla Transformer,2,52,0.741,0.7465
+Vanilla Transformer,2,54,0.7386,0.6885
+Vanilla Transformer,2,56,0.737,0.6644
+Vanilla Transformer,2,58,0.756,0.6969
+Vanilla Transformer,2,60,0.7627,0.6202
+Vanilla Transformer,2,62,0.7589,0.6293
+Vanilla Transformer,2,64,0.7479,0.5996
+Vanilla Transformer,2,66,0.7757,0.5707
+Vanilla Transformer,2,68,0.7754,0.6027
+Vanilla Transformer,2,70,0.7767,0.5782
+Vanilla Transformer,2,72,0.7929,0.5512
+Vanilla Transformer,2,74,0.7878,0.4992
+Vanilla Transformer,2,76,0.7906,0.5234
+Vanilla Transformer,2,78,0.7956,0.4707
+Vanilla Transformer,2,80,0.7854,0.4572
+Vanilla Transformer,2,82,0.7956,0.4546
+Vanilla Transformer,2,84,0.793,0.4357
+Vanilla Transformer,2,86,0.8042,0.4507
+Vanilla Transformer,2,88,0.7897,0.4231
+Vanilla Transformer,2,90,0.7917,0.4422
+Vanilla Transformer,2,92,0.7927,0.4231
+Vanilla Transformer,2,94,0.8176,0.4218
+Vanilla Transformer,2,96,0.8146,0.4049
+Vanilla Transformer,2,98,0.8177,0.3907
+Vanilla Transformer,2,100,0.8024,0.3708
+Vanilla Transformer,3,0,0.2876,2.4265
+Vanilla Transformer,3,2,0.3835,2.2444
+Vanilla Transformer,3,4,0.387,2.1823
+Vanilla Transformer,3,6,0.3832,2.0192
+Vanilla Transformer,3,8,0.4106,1.9423
+Vanilla Transformer,3,10,0.4526,1.8361
+Vanilla Transformer,3,12,0.4983,1.739
+Vanilla Transformer,3,14,0.4938,1.6744
+Vanilla Transformer,3,16,0.5368,1.5788
+Vanilla Transformer,3,18,0.5256,1.4943
+Vanilla Transformer,3,20,0.5325,1.4251
+Vanilla Transformer,3,22,0.5562,1.3828
+Vanilla Transformer,3,24,0.6013,1.3062
+Vanilla Transformer,3,26,0.5999,1.2579
+Vanilla Transformer,3,28,0.6178,1.184
+Vanilla Transformer,3,30,0.6246,1.1582
+Vanilla Transformer,3,32,0.6472,1.0953
+Vanilla Transformer,3,34,0.6658,1.0247
+Vanilla Transformer,3,36,0.6597,0.9903
+Vanilla Transformer,3,38,0.6801,0.9435
+Vanilla Transformer,3,40,0.6744,0.9185
+Vanilla Transformer,3,42,0.6827,0.8632
+Vanilla Transformer,3,44,0.7146,0.8276
+Vanilla Transformer,3,46,0.7015,0.8067
+Vanilla Transformer,3,48,0.7232,0.7772
+Vanilla Transformer,3,50,0.7179,0.7438
+Vanilla Transformer,3,52,0.7234,0.73
+Vanilla Transformer,3,54,0.7232,0.7354
+Vanilla Transformer,3,56,0.7333,0.6869
+Vanilla Transformer,3,58,0.7415,0.6597
+Vanilla Transformer,3,60,0.7441,0.6167
+Vanilla Transformer,3,62,0.7588,0.6193
+Vanilla Transformer,3,64,0.769,0.584
+Vanilla Transformer,3,66,0.7717,0.5728
+Vanilla Transformer,3,68,0.7565,0.5758
+Vanilla Transformer,3,70,0.7691,0.5292
+Vanilla Transformer,3,72,0.7609,0.5548
+Vanilla Transformer,3,74,0.7642,0.5257
+Vanilla Transformer,3,76,0.7843,0.4873
+Vanilla Transformer,3,78,0.7736,0.485
+Vanilla Transformer,3,80,0.7767,0.4656
+Vanilla Transformer,3,82,0.7805,0.4454
+Vanilla Transformer,3,84,0.7975,0.4423
+Vanilla Transformer,3,86,0.7809,0.423
+Vanilla Transformer,3,88,0.8007,0.4572
+Vanilla Transformer,3,90,0.7869,0.4465
+Vanilla Transformer,3,92,0.7898,0.407
+Vanilla Transformer,3,94,0.7837,0.4224
+Vanilla Transformer,3,96,0.7894,0.3956
+Vanilla Transformer,3,98,0.7982,0.3912
+Vanilla Transformer,3,100,0.7779,0.3716
+Vanilla Transformer,4,0,0.319,2.3776
+Vanilla Transformer,4,2,0.3645,2.2531
+Vanilla Transformer,4,4,0.4054,2.1531
+Vanilla Transformer,4,6,0.3961,2.0206
+Vanilla Transformer,4,8,0.4195,1.9393
+Vanilla Transformer,4,10,0.4548,1.8732
+Vanilla Transformer,4,12,0.4806,1.7407
+Vanilla Transformer,4,14,0.5092,1.6502
+Vanilla Transformer,4,16,0.5174,1.575
+Vanilla Transformer,4,18,0.5439,1.4975
+Vanilla Transformer,4,20,0.5659,1.4328
+Vanilla Transformer,4,22,0.5506,1.3673
+Vanilla Transformer,4,24,0.5658,1.2955
+Vanilla Transformer,4,26,0.5912,1.237
+Vanilla Transformer,4,28,0.6152,1.1879
+Vanilla Transformer,4,30,0.6366,1.1348
+Vanilla Transformer,4,32,0.62,1.0934
+Vanilla Transformer,4,34,0.6292,1.0331
+Vanilla Transformer,4,36,0.6528,0.9939
+Vanilla Transformer,4,38,0.6681,0.9584
+Vanilla Transformer,4,40,0.6723,0.9214
+Vanilla Transformer,4,42,0.6836,0.8755
+Vanilla Transformer,4,44,0.6955,0.8463
+Vanilla Transformer,4,46,0.7143,0.8275
+Vanilla Transformer,4,48,0.7009,0.771
+Vanilla Transformer,4,50,0.7081,0.7641
+Vanilla Transformer,4,52,0.7173,0.7157
+Vanilla Transformer,4,54,0.7404,0.69
+Vanilla Transformer,4,56,0.7153,0.6962
+Vanilla Transformer,4,58,0.7395,0.6681
+Vanilla Transformer,4,60,0.7462,0.6331
+Vanilla Transformer,4,62,0.7471,0.6251
+Vanilla Transformer,4,64,0.7507,0.5957
+Vanilla Transformer,4,66,0.7723,0.581
+Vanilla Transformer,4,68,0.7532,0.5697
+Vanilla Transformer,4,70,0.7731,0.5433
+Vanilla Transformer,4,72,0.7696,0.5327
+Vanilla Transformer,4,74,0.7588,0.4953
+Vanilla Transformer,4,76,0.7652,0.5073
+Vanilla Transformer,4,78,0.7806,0.4998
+Vanilla Transformer,4,80,0.7516,0.4639
+Vanilla Transformer,4,82,0.7703,0.465
+Vanilla Transformer,4,84,0.7879,0.4438
+Vanilla Transformer,4,86,0.7786,0.4416
+Vanilla Transformer,4,88,0.7925,0.4339
+Vanilla Transformer,4,90,0.7805,0.4158
+Vanilla Transformer,4,92,0.7975,0.4171
+Vanilla Transformer,4,94,0.7985,0.4361
+Vanilla Transformer,4,96,0.7833,0.3999
+Vanilla Transformer,4,98,0.797,0.3872
+Vanilla Transformer,4,100,0.8017,0.3729
+Vanilla Transformer,5,0,0.3146,2.3658
+Vanilla Transformer,5,2,0.3407,2.2519
+Vanilla Transformer,5,4,0.3949,2.1528
+Vanilla Transformer,5,6,0.3949,2.0382
+Vanilla Transformer,5,8,0.4246,1.9189
+Vanilla Transformer,5,10,0.443,1.8222
+Vanilla Transformer,5,12,0.4753,1.7594
+Vanilla Transformer,5,14,0.5218,1.6536
+Vanilla Transformer,5,16,0.4946,1.5664
+Vanilla Transformer,5,18,0.545,1.5218
+Vanilla Transformer,5,20,0.5644,1.4271
+Vanilla Transformer,5,22,0.5728,1.357
+Vanilla Transformer,5,24,0.5726,1.2899
+Vanilla Transformer,5,26,0.5927,1.2458
+Vanilla Transformer,5,28,0.6045,1.2151
+Vanilla Transformer,5,30,0.612,1.1347
+Vanilla Transformer,5,32,0.6191,1.0924
+Vanilla Transformer,5,34,0.6427,1.0737
+Vanilla Transformer,5,36,0.6167,0.9852
+Vanilla Transformer,5,38,0.6714,0.947
+Vanilla Transformer,5,40,0.67,0.9222
+Vanilla Transformer,5,42,0.6813,0.9078
+Vanilla Transformer,5,44,0.7064,0.8292
+Vanilla Transformer,5,46,0.6965,0.8348
+Vanilla Transformer,5,48,0.7094,0.7915
+Vanilla Transformer,5,50,0.7333,0.7577
+Vanilla Transformer,5,52,0.7035,0.7293
+Vanilla Transformer,5,54,0.7185,0.7016
+Vanilla Transformer,5,56,0.74,0.6665
+Vanilla Transformer,5,58,0.7405,0.6768
+Vanilla Transformer,5,60,0.7206,0.6252
+Vanilla Transformer,5,62,0.7336,0.6137
+Vanilla Transformer,5,64,0.7464,0.5907
+Vanilla Transformer,5,66,0.734,0.5746
+Vanilla Transformer,5,68,0.768,0.5411
+Vanilla Transformer,5,70,0.7521,0.5622
+Vanilla Transformer,5,72,0.7627,0.5119
+Vanilla Transformer,5,74,0.7552,0.5436
+Vanilla Transformer,5,76,0.7401,0.4937
+Vanilla Transformer,5,78,0.7628,0.4828
+Vanilla Transformer,5,80,0.7747,0.4555
+Vanilla Transformer,5,82,0.7714,0.492
+Vanilla Transformer,5,84,0.7799,0.4524
+Vanilla Transformer,5,86,0.7861,0.4327
+Vanilla Transformer,5,88,0.7821,0.4447
+Vanilla Transformer,5,90,0.7764,0.4523
+Vanilla Transformer,5,92,0.776,0.4168
+Vanilla Transformer,5,94,0.7796,0.4086
+Vanilla Transformer,5,96,0.7852,0.3972
+Vanilla Transformer,5,98,0.778,0.3736
+Vanilla Transformer,5,100,0.7791,0.4024
+Vanilla Transformer,6,0,0.3373,2.3912
+Vanilla Transformer,6,2,0.3587,2.2685
+Vanilla Transformer,6,4,0.3868,2.1301
+Vanilla Transformer,6,6,0.3894,2.044
+Vanilla Transformer,6,8,0.4502,1.9648
+Vanilla Transformer,6,10,0.4452,1.8516
+Vanilla Transformer,6,12,0.4634,1.7593
+Vanilla Transformer,6,14,0.5075,1.6629
+Vanilla Transformer,6,16,0.5302,1.5918
+Vanilla Transformer,6,18,0.5431,1.5262
+Vanilla Transformer,6,20,0.5377,1.4236
+Vanilla Transformer,6,22,0.5652,1.3563
+Vanilla Transformer,6,24,0.5678,1.3087
+Vanilla Transformer,6,26,0.6006,1.2298
+Vanilla Transformer,6,28,0.6119,1.1859
+Vanilla Transformer,6,30,0.6414,1.1457
+Vanilla Transformer,6,32,0.6526,1.1134
+Vanilla Transformer,6,34,0.6649,1.0445
+Vanilla Transformer,6,36,0.6616,1.0126
+Vanilla Transformer,6,38,0.6729,0.9467
+Vanilla Transformer,6,40,0.7,0.9175
+Vanilla Transformer,6,42,0.6902,0.8895
+Vanilla Transformer,6,44,0.7015,0.8399
+Vanilla Transformer,6,46,0.7262,0.7999
+Vanilla Transformer,6,48,0.7133,0.778
+Vanilla Transformer,6,50,0.7161,0.7608
+Vanilla Transformer,6,52,0.7391,0.7145
+Vanilla Transformer,6,54,0.712,0.6975
+Vanilla Transformer,6,56,0.7291,0.664
+Vanilla Transformer,6,58,0.7329,0.6476
+Vanilla Transformer,6,60,0.7493,0.6205
+Vanilla Transformer,6,62,0.7372,0.6178
+Vanilla Transformer,6,64,0.7465,0.589
+Vanilla Transformer,6,66,0.7644,0.571
+Vanilla Transformer,6,68,0.7704,0.5378
+Vanilla Transformer,6,70,0.7577,0.5404
+Vanilla Transformer,6,72,0.7443,0.5197
+Vanilla Transformer,6,74,0.7702,0.5294
+Vanilla Transformer,6,76,0.7696,0.4877
+Vanilla Transformer,6,78,0.7724,0.497
+Vanilla Transformer,6,80,0.774,0.4564
+Vanilla Transformer,6,82,0.7904,0.4568
+Vanilla Transformer,6,84,0.7923,0.4589
+Vanilla Transformer,6,86,0.7867,0.4475
+Vanilla Transformer,6,88,0.7759,0.4568
+Vanilla Transformer,6,90,0.7876,0.4127
+Vanilla Transformer,6,92,0.8026,0.4164
+Vanilla Transformer,6,94,0.8002,0.4162
+Vanilla Transformer,6,96,0.7896,0.4517
+Vanilla Transformer,6,98,0.7908,0.4316
+Vanilla Transformer,6,100,0.8045,0.3719
+Vanilla Transformer,7,0,0.3147,2.3716
+Vanilla Transformer,7,2,0.322,2.2529
+Vanilla Transformer,7,4,0.3795,2.1395
+Vanilla Transformer,7,6,0.413,2.0434
+Vanilla Transformer,7,8,0.425,1.9197
+Vanilla Transformer,7,10,0.4825,1.8241
+Vanilla Transformer,7,12,0.4542,1.7324
+Vanilla Transformer,7,14,0.5021,1.6548
+Vanilla Transformer,7,16,0.5092,1.5838
+Vanilla Transformer,7,18,0.5465,1.5126
+Vanilla Transformer,7,20,0.5295,1.4949
+Vanilla Transformer,7,22,0.5952,1.3676
+Vanilla Transformer,7,24,0.6122,1.2914
+Vanilla Transformer,7,26,0.6173,1.2395
+Vanilla Transformer,7,28,0.6119,1.1789
+Vanilla Transformer,7,30,0.6289,1.1313
+Vanilla Transformer,7,32,0.6384,1.0959
+Vanilla Transformer,7,34,0.6475,1.0548
+Vanilla Transformer,7,36,0.6611,0.9862
+Vanilla Transformer,7,38,0.6706,0.9586
+Vanilla Transformer,7,40,0.6608,0.9269
+Vanilla Transformer,7,42,0.6982,0.8879
+Vanilla Transformer,7,44,0.7159,0.8623
+Vanilla Transformer,7,46,0.7198,0.8163
+Vanilla Transformer,7,48,0.7378,0.7734
+Vanilla Transformer,7,50,0.7035,0.7504
+Vanilla Transformer,7,52,0.7314,0.7459
+Vanilla Transformer,7,54,0.7358,0.7063
+Vanilla Transformer,7,56,0.7391,0.6612
+Vanilla Transformer,7,58,0.7394,0.6389
+Vanilla Transformer,7,60,0.757,0.6585
+Vanilla Transformer,7,62,0.7512,0.6278
+Vanilla Transformer,7,64,0.7724,0.5901
+Vanilla Transformer,7,66,0.7649,0.5681
+Vanilla Transformer,7,68,0.7588,0.5541
+Vanilla Transformer,7,70,0.7676,0.541
+Vanilla Transformer,7,72,0.7796,0.5118
+Vanilla Transformer,7,74,0.7738,0.5283
+Vanilla Transformer,7,76,0.7781,0.4849
+Vanilla Transformer,7,78,0.7836,0.4674
+Vanilla Transformer,7,80,0.7903,0.4613
+Vanilla Transformer,7,82,0.7759,0.4521
+Vanilla Transformer,7,84,0.801,0.4686
+Vanilla Transformer,7,86,0.795,0.491
+Vanilla Transformer,7,88,0.7919,0.4365
+Vanilla Transformer,7,90,0.8029,0.4222
+Vanilla Transformer,7,92,0.7858,0.4071
+Vanilla Transformer,7,94,0.7953,0.3908
+Vanilla Transformer,7,96,0.7944,0.3808
+Vanilla Transformer,7,98,0.7962,0.3998
+Vanilla Transformer,7,100,0.817,0.4094

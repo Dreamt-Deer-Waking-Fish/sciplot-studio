@@ -1,0 +1,55 @@
+# Nature Portfolio (NPG) Publication Style — SciPlot Studio Pro
+# Column widths: single = 89 mm (3.50 in), double = 183 mm (7.20 in)
+figure.figsize: 3.50, 2.65
+figure.dpi: 300
+figure.facecolor: white
+savefig.dpi: 600
+savefig.facecolor: white
+savefig.bbox: tight
+savefig.pad_inches: 0.04
+
+# Editable TrueType vector fonts for Adobe Illustrator / Inkscape
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans, Microsoft YaHei, Noto Sans SC
+font.size: 8.0
+axes.titlesize: 9.0
+axes.titleweight: bold
+axes.titlepad: 6.0
+axes.labelsize: 8.5
+axes.labelpad: 4.0
+axes.labelcolor: 1A1A1A
+xtick.labelsize: 7.5
+ytick.labelsize: 7.5
+legend.fontsize: 7.2
+legend.title_fontsize: 7.5
+legend.frameon: False
+legend.borderpad: 0.3
+legend.handlelength: 1.5
+
+axes.facecolor: white
+axes.edgecolor: 222222
+axes.linewidth: 0.85
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+axes.axisbelow: True
+axes.unicode_minus: False
+axes.prop_cycle: cycler('color', ['E64B35', '4DBBD5', '00A087', '3C5488', 'F39B7F', '8491B4', '91D1C2', 'DC0000', '7E6148'])
+
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 3.2
+ytick.major.size: 3.2
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.color: 222222
+ytick.color: 222222
+
+lines.linewidth: 1.5
+lines.markersize: 4.5
+patch.linewidth: 0.75
+mathtext.fontset: dejavusans

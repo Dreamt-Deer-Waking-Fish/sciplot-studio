@@ -1,0 +1,9 @@
+# Exclude paid bundles and local build helpers from public GitHub repo
+pro_pack/
+redraw_service/
+build_scripts/
+__pycache__/
+*.pyc
+*.tmp.html
+.DS_Store
+Thumbs.db

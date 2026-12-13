@@ -1,0 +1,51 @@
+# The Lancet Clinical & Biostatistics Style — SciPlot Studio Pro
+# Column widths: single = 85 mm (3.35 in), double = 175 mm (6.89 in)
+figure.figsize: 4.20, 3.00
+figure.dpi: 300
+figure.facecolor: white
+savefig.dpi: 600
+savefig.facecolor: white
+savefig.bbox: tight
+savefig.pad_inches: 0.04
+
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans, Microsoft YaHei, Noto Sans SC
+font.size: 8.2
+axes.titlesize: 9.2
+axes.titleweight: bold
+axes.titlepad: 6.5
+axes.labelsize: 8.5
+axes.labelpad: 4.5
+axes.labelcolor: 0F172A
+xtick.labelsize: 7.6
+ytick.labelsize: 7.6
+legend.fontsize: 7.4
+legend.frameon: False
+
+axes.facecolor: white
+axes.edgecolor: 1E293B
+axes.linewidth: 0.85
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.grid.axis: y
+grid.color: E5E7EB
+grid.linestyle: -
+grid.linewidth: 0.6
+axes.axisbelow: True
+axes.unicode_minus: False
+axes.prop_cycle: cycler('color', ['00468B', 'ED0000', '42B540', '0099B4', '925E9F', 'FDAF91', 'AD002A', 'ADB6B6'])
+
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 3.2
+ytick.major.size: 3.2
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+lines.linewidth: 1.7
+lines.markersize: 4.6
+mathtext.fontset: dejavusans

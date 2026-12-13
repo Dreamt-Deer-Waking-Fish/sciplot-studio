@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SciPlot Studio — 顶刊科研绘图配色、中英宋体混排与 600 DPI Python 代码生成器</title>
+<meta name="description" content="Free interactive Nature / Science / Cell / IEEE / NeurIPS / Lancet Matplotlib & Seaborn palette, SimSun + Times New Roman mixed font, and 600 DPI vector PDF/SVG code generator.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SciPlot Studio — Top-Journal Matplotlib & Seaborn Generator (Nature / Science / IEEE / NeurIPS)">
+<meta property="og:description" content="Interactive top-journal palettes, SimSun + Times New Roman mixed CJK typography fix, 600 DPI vector PDF/SVG code generator & 45 verified publication templates.">
+<meta property="og:url" content="https://dreamt-deer-waking-fish.github.io/sciplot-studio/">
+<meta property="og:image" content="https://dreamt-deer-waking-fish.github.io/sciplot-studio/assets/cover_pro.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --bg: #0B1120;
+    --surface: #111827;
+    --card: #1E293B;
+    --border: #334155;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+    --accent: #38BDF8;
+    --accent2: #2563EB;
+    --gold: #FBBF24;
+    --green: #10B981;
+    --coral: #E64B35;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1260px; margin: 0 auto; padding: 0 20px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(11, 17, 32, 0.92); backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(51, 65, 85, 0.7);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 62px; gap: 14px;
+  }
+  .brand { font-weight: 900; font-size: 18px; letter-spacing: -.3px; display: flex; align-items: center; gap: 10px; color: #fff; }
+  .brand-dot { width: 12px; height: 12px; border-radius: 3px; background: linear-gradient(135deg, #E64B35, #38BDF8); display: inline-block; }
+  .nav-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .nav-links a { font-size: 13.5px; color: #CBD5E1; font-weight: 500; }
+  .nav-links a:hover { color: #fff; text-decoration: none; }
+  .lang-btn {
+    background: #1E293B; color: #F8FAFC; border: 1px solid #475569;
+    padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-cta-sm {
+    background: linear-gradient(135deg, #2563EB, #0EA5E9); color: #fff !important;
+    padding: 7px 14px; border-radius: 8px; font-weight: 700; font-size: 13px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 46px 0 32px;
+    background: radial-gradient(circle at 20% 0%, rgba(37, 99, 235, 0.22), transparent 55%),
+                radial-gradient(circle at 85% 20%, rgba(230, 75, 53, 0.14), transparent 50%);
+    border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+  }
+  .hero-badge {
+    display: inline-block; background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.4);
+    color: #7DD3FC; font-size: 12.5px; font-weight: 700; padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .hero h1 { font-size: clamp(26px, 4vw, 42px); font-weight: 900; line-height: 1.18; letter-spacing: -.5px; max-width: 920px; }
+  .hero h1 span { color: var(--accent); }
+  .hero p.lead { color: #CBD5E1; font-size: 15.5px; max-width: 820px; margin-top: 12px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 10px;
+    font-weight: 700; font-size: 14px; cursor: pointer; border: none; transition: transform .12s, opacity .12s;
+  }
+  .btn:hover { transform: translateY(-1px); text-decoration: none; }
+  .btn-primary { background: linear-gradient(135deg, #2563EB, #0284C7); color: #fff; }
+  .btn-gold { background: linear-gradient(135deg, #F59E0B, #EA580C); color: #fff; }
+  .btn-outline { background: rgba(30, 41, 59, 0.8); color: #E2E8F0; border: 1px solid #475569; }
+  .hero-stats { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 22px; font-size: 13px; color: var(--muted); }
+  .hero-stats b { color: #F8FAFC; }
+
+  /* Workbench */
+  section { padding: 42px 0; }
+  .sec-title { font-size: 24px; font-weight: 800; margin-bottom: 6px; }
+  .sec-sub { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+  .studio-grid { display: grid; grid-template-columns: 320px 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 940px) { .studio-grid { grid-template-columns: 1fr; } }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+  }
+  .ctrl-group { margin-bottom: 16px; }
+  .ctrl-label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin-bottom: 8px; }
+  .chip-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; }
+  .chip {
+    background: #1E293B; color: #E2E8F0; border: 1px solid #334155; border-radius: 8px;
+    padding: 8px 10px; font-size: 12.5px; font-weight: 600; cursor: pointer; text-align: left;
+  }
+  .chip.active { background: rgba(37, 99, 235, 0.25); border-color: #38BDF8; color: #fff; }
+  .chart-list { display: grid; grid-template-columns: 1fr; gap: 6px; }
+  .swatch-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .swatch {
+    width: 28px; height: 22px; border-radius: 5px; border: 1px solid rgba(255,255,255,.25);
+    cursor: pointer; position: relative;
+  }
+  .swatch:hover::after {
+    content: attr(data-hex); position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%);
+    background: #0F172A; color: #fff; font-size: 10px; padding: 2px 5px; border-radius: 4px; white-space: nowrap;
+  }
+  select, input[type="text"] {
+    width: 100%; background: #1E293B; color: #F8FAFC; border: 1px solid #334155;
+    border-radius: 8px; padding: 8px 10px; font-size: 13px;
+  }
+  .toggle-row { display: flex; flex-direction: column; gap: 7px; font-size: 13px; color: #CBD5E1; }
+  .toggle-row label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+
+  .preview-stack { display: flex; flex-direction: column; gap: 16px; }
+  .canvas-box {
+    background: #FFFFFF; border-radius: 12px; padding: 18px; border: 1px solid #CBD5E1;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .28); color: #0F172A;
+  }
+  .canvas-meta {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 10px; font-size: 12px; color: #475569; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px;
+  }
+  .canvas-meta b { color: #0F172A; }
+  #svgPreview { width: 100%; height: auto; display: block; max-height: 390px; }
+
+  .code-panel { background: #0D1322; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .code-header {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    padding: 10px 14px; background: #162033; border-bottom: 1px solid var(--border);
+  }
+  .code-tabs { display: flex; gap: 8px; }
+  .tab-btn {
+    background: transparent; color: #94A3B8; border: 1px solid transparent; padding: 4px 10px;
+    border-radius: 6px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .tab-btn.active { background: #2563EB; color: #fff; }
+  .code-actions { display: flex; gap: 8px; }
+  .mini-btn {
+    background: #1E293B; color: #E2E8F0; border: 1px solid #475569; padding: 5px 11px;
+    border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .mini-btn:hover { border-color: var(--accent); color: #fff; }
+  pre {
+    padding: 16px; overflow-x: auto; max-height: 360px; font-family: Consolas, "JetBrains Mono", monospace;
+    font-size: 12.2px; line-height: 1.55; color: #E2E8F0;
+  }
+
+  /* Showcase & Comparison */
+  .img-frame {
+    background: #fff; border-radius: 14px; padding: 12px; border: 1px solid var(--border);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
+  }
+  .img-frame img { width: 100%; height: auto; border-radius: 8px; display: block; cursor: zoom-in; }
+  .img-caption { font-size: 13px; color: var(--muted); margin-top: 10px; text-align: center; }
+
+  /* Pricing Grid */
+  .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 900px) { .pricing-grid { grid-template-columns: 1fr; } }
+  .price-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+    display: flex; flex-direction: column; justify-content: space-between; position: relative;
+  }
+  .price-card.featured { border: 2px solid var(--accent); background: linear-gradient(180deg, #13213C 0%, #111827 100%); }
+  .price-card.vip { border: 2px solid var(--gold); background: linear-gradient(180deg, #1F1B3A 0%, #111827 100%); }
+  .pill-tag {
+    position: absolute; top: -12px; right: 18px; font-size: 11.5px; font-weight: 800; padding: 3px 10px;
+    border-radius: 999px; background: var(--accent2); color: #fff;
+  }
+  .vip .pill-tag { background: #D97706; }
+  .price-card h3 { font-size: 19px; font-weight: 800; }
+  .price-num { font-size: 36px; font-weight: 900; margin: 10px 0 4px; color: #fff; }
+  .price-num small { font-size: 14px; color: var(--muted); font-weight: 500; }
+  .price-card ul { list-style: none; margin: 14px 0 18px; }
+  .price-card li { font-size: 13.5px; color: #CBD5E1; margin: 7px 0; padding-left: 20px; position: relative; }
+  .price-card li::before { content: "✓"; color: var(--green); font-weight: 900; position: absolute; left: 0; }
+  .stripe-note {
+    margin-top: 10px; font-size: 11.8px; color: #94A3B8; background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(71, 85, 105, 0.5); border-radius: 8px; padding: 8px 10px; line-height: 1.45;
+  }
+
+  /* Userscript Banner */
+  .banner {
+    background: linear-gradient(135deg, #132A2E 0%, #111827 100%); border: 1px solid #0F766E;
+    border-radius: 16px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 18px;
+  }
+  footer { border-top: 1px solid var(--border); padding: 26px 0 38px; color: var(--muted); font-size: 13px; }
+  .foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  #lightbox {
+    display: none; position: fixed; inset: 0; background: rgba(2, 6, 23, 0.92); z-index: 999;
+    align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;
+  }
+  #lightbox img { max-width: 95vw; max-height: 92vh; border-radius: 10px; background: #fff; }
+  .toast {
+    position: fixed; bottom: 24px; right: 24px; background: #10B981; color: #052E16; font-weight: 800;
+    padding: 10px 18px; border-radius: 10px; font-size: 13.5px; display: none; z-index: 1000;
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <div class="brand"><span class="brand-dot"></span> SciPlot Studio</div>
+    <div class="nav-links">
+      <a href="#workbench" data-i18n="nav_studio">在线生成器</a>
+      <a href="#contact-sheet" data-i18n="nav_gallery">45套实拍图库</a>
+      <a href="#pricing" data-i18n="nav_pricing">Pro 模板与精修</a>
+      <a href="#userscript" data-i18n="nav_script">油猴学术助手</a>
+      <a href="https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio" target="_blank" rel="noopener">GitHub</a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">EN / 中文</button>
+      <a class="btn-cta-sm" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="nav_buy">获取 45 套 Pro</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-badge" data-i18n="hero_badge">100% 免费在线使用 · 零数据上传 · 600 DPI 矢量 PDF/SVG 规范</div>
+    <h1 data-i18n="hero_h1">告别默认丑蓝橙！<span>顶刊科研绘图</span>配色、中英宋体混排与 Python 代码生成器</h1>
+    <p class="lead" data-i18n="hero_lead">
+      内置 6 大顶刊规范（Nature / Science / Cell / IEEE / NeurIPS / Lancet），一键生成无报错 Matplotlib / Seaborn 源码，根治 Windows/Mac 中英文「宋体 SimSun + Times New Roman」混排乱码、负号方块与 Illustrator 矢量字体炸裂。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#workbench" data-i18n="hero_btn1">⚡ 立即在线生成代码（8 类免费）</a>
+      <a class="btn btn-gold" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="hero_btn2">📦 45 套工业级 Pro 全集 (¥29.90)</a>
+      <a class="btn btn-outline" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="hero_btn3">🎨 24h 论文配图加急精修 (¥99)</a>
+    </div>
+    <div class="hero-stats">
+      <span>✅ <b>6</b> <span data-i18n="st_j">顶刊 .mplstyle 规范</span></span>
+      <span>✅ <b>45/45</b> <span data-i18n="st_t">实测零报错 Python 模板</span></span>
+      <span>✅ <b>600 DPI</b> <span data-i18n="st_v">TrueType 可编辑 PDF/SVG</span></span>
+      <span>✅ <b>100%</b> <span data-i18n="st_ai">符合 Nature/IEEE AI 配图诚信规范</span></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Interactive Workbench -->
+  <section id="workbench">
+    <div class="wrap">
+      <h2 class="sec-title" data-i18n="wb_title">交互式顶刊绘图工作台（免费 8 大核心图型）</h2>
+      <p class="sec-sub" data-i18n="wb_sub">切换期刊配色、字体混排模式、栏宽与图表类型，实时预览效果并一键复制可直接运行的 Python 源码或 .mplstyle。</p>
+
+      <div class="studio-grid">
+        <div class="panel">
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="lbl_journal">1. 顶刊规范 / Journal Style</span>
+            <div class="chip-grid" id="journalChips"></div>
+            <div class="swatch-row" id="swatchRow" title="Click any swatch to copy hex"></div>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="lbl_chart">2. 核心图型 / Free Chart Type (8)</span>
+            <div class="chart-list" id="chartList"></div>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="lbl_font">3. 中英字体混排方案 / Typography</span>
+            <select id="fontMode" onchange="renderAll()">
+              <option value="sans">Sans-Serif (Arial / Helvetica — Nature/Cell)</option>
+              <option value="serif">Serif (Times New Roman — IEEE Trans)</option>
+              <option value="cjk_thesis">中英混排 (宋体 SimSun + Times New Roman 零乱码)</option>
+            </select>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="lbl_width">4. 物理栏宽 / Column Width</span>
+            <select id="colWidth" onchange="renderAll()">
+              <option value="single">Single Column — 89 mm (3.50 in)</option>
+              <option value="mid" selected>1.5 Column — 127 mm (5.00 in)</option>
+              <option value="double">Double Column — 183 mm (7.20 in)</option>
+            </select>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label" data-i18n="lbl_opts">5. 出版细节 / Publication Options</span>
+            <div class="toggle-row">
+              <label><input type="checkbox" id="optDespine" checked onchange="renderAll()"> <span data-i18n="opt_despine">隐藏顶部与右侧边框 (Despine)</span></label>
+              <label><input type="checkbox" id="optGrid" checked onchange="renderAll()"> <span data-i18n="opt_grid">柔和横向参考网格 (Subtle Grid)</span></label>
+              <label><input type="checkbox" id="optVector" checked onchange="renderAll()"> <span data-i18n="opt_vec">同时导出 600 DPI 矢量 PDF + SVG</span></label>
+              <label><input type="checkbox" id="optCnLabels" onchange="renderAll()"> <span data-i18n="opt_cn">使用中文坐标轴标签预览</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-stack">
+          <div class="canvas-box">
+            <div class="canvas-meta">
+              <span id="metaJournal"><b>Nature Portfolio (NPG)</b> · 127 mm · 600 DPI Vector</span>
+              <span id="metaFont">Font: Arial / Helvetica · pdf.fonttype=42</span>
+            </div>
+            <div id="svgContainer"></div>
+          </div>
+
+          <div class="code-panel">
+            <div class="code-header">
+              <div class="code-tabs">
+                <button class="tab-btn active" id="tabPy" onclick="switchTab('py')">Runnable Python (.py)</button>
+                <button class="tab-btn" id="tabStyle" onclick="switchTab('style')">Journal .mplstyle</button>
+              </div>
+              <div class="code-actions">
+                <button class="mini-btn" onclick="copyCode()" data-i18n="btn_copy">📋 复制代码</button>
+                <button class="mini-btn" onclick="downloadCode()" data-i18n="btn_dl">⬇ 下载文件</button>
+              </div>
+            </div>
+            <pre><code id="codeOutput"></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before / After -->
+  <section style="background:#0F172A; border-top:1px solid #1E293B; border-bottom:1px solid #1E293B;">
+    <div class="wrap">
+      <h2 class="sec-title" data-i18n="ba_title">一秒看懂差距：默认 Matplotlib vs. SciPlot 顶刊级重绘</h2>
+      <p class="sec-sub" data-i18n="ba_sub">实测 Python 脚本直接输出对比——同样一组实验数据，更换顶刊规范样式后审稿人第一眼观感截然不同。</p>
+      <div class="img-frame">
+        <img src="assets/before_after_comparison.png" alt="Before vs After SciPlot Studio Nature Style" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+  </section>
+
+  <!-- 45-Chart Real Contact Sheet -->
+  <section id="contact-sheet">
+    <div class="wrap">
+      <h2 class="sec-title" data-i18n="cs_title">全部 45 套 Pro 模板实拍成图全景图（45/45 本机实测通过）</h2>
+      <p class="sec-sub" data-i18n="cs_sub">拒绝虚假效果图！下方全部 45 张缩略图均由 SciPlot Studio Pro 内置的 45 个真实 Python 脚本逐一运行渲染生成（点击放大预览）。</p>
+      <div class="img-frame">
+        <img src="assets/contact_sheet_45_web.jpg" alt="45 Verified SciPlot Studio Pro Publication Charts" onclick="openLightbox('assets/contact_sheet_45.png')">
+      </div>
+      <p class="img-caption" data-i18n="cs_cap">覆盖：统计显著性柱状/云雨/小提琴/哑铃/山峦图 · AI 消融/ROC/PR/Pareto/SHAP/注意力热图 · 生信火山/Kaplan-Meier 风险表/聚类热图/森林图/UpSet/曼哈顿 · 桑基/弦图/泰勒图 · 工科 Bode/3D 曲面/DiD 经管/中英宋体混排/Nature 四联主图。</p>
+
+      <div style="margin-top:28px;">
+        <h3 style="font-size:19px; font-weight:800; margin-bottom:8px;" data-i18n="dg_title">附赠 10 套非实证概念架构图矢量素材包（100% 符合顶刊 AI 配图规范）</h3>
+        <p class="sec-sub" data-i18n="dg_sub">全部提供可编辑 SVG + 300 DPI PNG，直接拖入 PowerPoint / Illustrator / Draw.io 改字即用。仅用于概念方法框图与流程图，绝不涉足任何实证数据造假。</p>
+        <div class="img-frame">
+          <img src="assets/diagram_pack_preview.png" alt="10 Editable Non-Empirical Scientific Diagram Packs" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing & Conversion -->
+  <section id="pricing" style="background:#0F172A; border-top:1px solid #1E293B; border-bottom:1px solid #1E293B;">
+    <div class="wrap">
+      <h2 class="sec-title" data-i18n="pr_title">选择适合你的版本（免费开源 · 工业模板全集 · 24h 专属精修）</h2>
+      <p class="sec-sub" data-i18n="pr_sub">支持国内微信支付 / 支付宝，国际买家点击商品页右上角 EN 支持 Stripe 银行卡免注册游客秒付。</p>
+
+      <div class="pricing-grid">
+        <!-- Free -->
+        <div class="price-card">
+          <div>
+            <h3 data-i18n="p1_name">开源免费体验版</h3>
+            <div class="price-num">¥0 <small>/ Free MIT</small></div>
+            <ul>
+              <li data-i18n="p1_f1">在线交互式 6 大顶刊配色与 8 类核心代码生成</li>
+              <li data-i18n="p1_f2">GitHub 开源 6 个可跑基础 Python 模板 + 3 套样式</li>
+              <li data-i18n="p1_f3">中英宋体 SimSun + Times 混排核心配置片段</li>
+              <li data-i18n="p1_f4">免费附带 Scholar &amp; arXiv 油猴学术效率脚本</li>
+            </ul>
+          </div>
+          <div>
+            <a class="btn btn-outline" style="width:100%; justify-content:center;" href="https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio" target="_blank" rel="noopener" data-i18n="p1_btn">打开 GitHub 开源仓库 →</a>
+          </div>
+        </div>
+
+        <!-- Pro -->
+        <div class="price-card featured">
+          <span class="pill-tag" data-i18n="p2_tag">🔥 硕博生首选 · 一次买断</span>
+          <div>
+            <h3 data-i18n="p2_name">SciPlot Studio Pro 工业全集</h3>
+            <div class="price-num">¥29.90 <small>≈ $4.50 USD</small></div>
+            <ul>
+              <li data-i18n="p2_f1"><b>45 套独立可跑顶刊 Python 源码</b>（45/45 实测通过）</li>
+              <li data-i18n="p2_f2"><b>6 套完整 .mplstyle</b>（Nature/Science/Cell/IEEE/NeurIPS/Lancet）</li>
+              <li data-i18n="p2_f3">跨平台中英宋体+Times 混排与 600 DPI 导出引擎</li>
+              <li data-i18n="p2_f4">9 份样例 CSV + 45 张实拍成图 + 零 CDN 离线画廊</li>
+              <li data-i18n="p2_f5"><b>附赠 10 套可编辑矢量架构图素材包</b> (SVG + PNG)</li>
+            </ul>
+          </div>
+          <div>
+            <a class="btn btn-primary" style="width:100%; justify-content:center;" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="p2_btn">立即获取 Pro 全集（小星火秒发）→</a>
+            <div class="stripe-note">
+              🌍 <b>International Buyers:</b> Click <code>EN</code> (top-right) on the checkout page to pay via <b>Stripe Credit/Debit Card</b> (guest checkout, no account required).
+            </div>
+          </div>
+        </div>
+
+        <!-- Redraw Service -->
+        <div class="price-card vip">
+          <span class="pill-tag" data-i18n="p3_tag">⚡ 截稿救星 · 先验图后付款</span>
+          <div>
+            <h3 data-i18n="p3_name">24h 顶刊科研配图加急精修</h3>
+            <div class="price-num">¥99.00 <small>≈ $14.80 USD</small></div>
+            <ul>
+              <li data-i18n="p3_f1"><b>2 张专属论文数据图/架构图</b> 12–24h 极速 600 DPI 重绘</li>
+              <li data-i18n="p3_f2"><b>零风险流程</b>：先发 CSV/草图至邮箱 → 看高清带水印预览图 → 满意再付款</li>
+              <li data-i18n="p3_f3">交付无水印 PDF(fonttype=42) / SVG / TIFF + <b>可复现 Python 源码</b></li>
+              <li data-i18n="p3_f4"><b>免费获赠价值 ¥29.90 的全套 45 个 Pro 模板库！</b></li>
+              <li data-i18n="p3_f5">含 2 轮免费审稿意见/配色细节微调</li>
+            </ul>
+          </div>
+          <div>
+            <a class="btn btn-gold" style="width:100%; justify-content:center;" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="p3_btn">预约 24h 精修服务（含全套 Pro）→</a>
+            <div class="stripe-note">
+              ✉️ Preview-first email: <code>novadev.works@tutamail.com</code> · International buyers: click <code>EN</code> (top-right) at checkout for <b>Stripe Card</b>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free Userscript Hook -->
+  <section id="userscript">
+    <div class="wrap">
+      <div class="banner">
+        <div style="max-width:740px;">
+          <span style="display:inline-block; background:rgba(16,185,129,.18); color:#6EE7B7; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:8px;">100% Free Open-Source Userscript (MIT)</span>
+          <h3 style="font-size:20px; font-weight:800;" data-i18n="us_title">配套免费插件：Scholar &amp; arXiv 科研文献与表格一键助手</h3>
+          <p style="color:#CBD5E1; font-size:14px; margin-top:6px;" data-i18n="us_desc">
+            纯开源无混淆 Tampermonkey / Violentmonkey 脚本：在 arXiv / Google Scholar 页面一键生成规范 <b>GB/T 7714 中文国标引用</b> &amp; <b>BibTeX</b>，并一键将网页论文实验指标表格导出为干净 CSV 直接送入 SciPlot 绘图！
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="https://raw.githubusercontent.com/Dreamt-Deer-Waking-Fish/sciplot-studio/main/userscript/scholar-arxiv-helper.user.js" target="_blank" rel="noopener" data-i18n="us_btn1">⚡ 一键安装 .user.js</a>
+          <a class="btn btn-outline" href="https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio/blob/main/userscript/scholar-arxiv-helper.user.js" target="_blank" rel="noopener" data-i18n="us_btn2">查看全部源码</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <div><b>SciPlot Studio</b> · Built by NovaDev Works · 100% Deterministic Scientific Visualization</div>
+    <div>Contact / Custom Redraw: <a href="mailto:novadev.works@tutamail.com">novadev.works@tutamail.com</a> · <a href="https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio" target="_blank" rel="noopener">GitHub Repo (MIT)</a></div>
+  </div>
+</footer>
+
+<div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src="" alt="Preview"></div>
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+const JOURNALS = {
+  nature:  { name: "Nature (NPG)", full: "Nature Portfolio (NPG)", colors: ["#E64B35","#4DBBD5","#00A087","#3C5488","#F39B7F","#8491B4"], font: "Arial, Helvetica, sans-serif", boxed: false, bg: "#FFFFFF" },
+  science: { name: "Science (AAAS)", full: "Science (AAAS)", colors: ["#3B4992","#EE0000","#008B45","#631879","#008280","#BB0021"], font: "Arial, Helvetica, sans-serif", boxed: false, bg: "#FFFFFF" },
+  cell:    { name: "Cell (Okabe-Ito)", full: "Cell Press (Colorblind-Safe)", colors: ["#0072B2","#D55E00","#009E73","#CC79A7","#E69F00","#56B4E9"], font: "Arial, Helvetica, sans-serif", boxed: false, bg: "#FFFFFF" },
+  ieee:    { name: "IEEE Trans", full: "IEEE Transactions (Serif)", colors: ["#004488","#DDAA33","#BB5566","#228833","#66CCEE","#AA3377"], font: "'Times New Roman', SimSun, serif", boxed: true, bg: "#FFFFFF" },
+  neurips: { name: "NeurIPS / ICML", full: "NeurIPS / ICML Conference", colors: ["#2563EB","#EA580C","#059669","#DC2626","#7C3AED","#0891B2"], font: "Arial, Helvetica, sans-serif", boxed: false, bg: "#FAFBFD" },
+  lancet:  { name: "The Lancet", full: "The Lancet Clinical", colors: ["#00468B","#ED0000","#42B540","#0099B4","#925E9F","#FDAF91"], font: "Arial, Helvetica, sans-serif", boxed: false, bg: "#FFFFFF" }
+};
+
+const CHARTS = [
+  { id: "bar", cn: "01. 分组误差柱状图 + 显著性星号", en: "01. Grouped Bar + Sig Brackets" },
+  { id: "ablation", cn: "02. 消融实验折线 + 95% 置信带", en: "02. Ablation Line + 95% CI Band" },
+  { id: "heatmap", cn: "03. 相关性热力图矩阵", en: "03. Correlation Heatmap Matrix" },
+  { id: "violin", cn: "04. 小提琴 + 散点分布图", en: "04. Violin + Jitter Distribution" },
+  { id: "roc", cn: "05. 多模型 ROC 曲线 + AUC", en: "05. Multi-Model ROC + AUC" },
+  { id: "cm", cn: "06. 双标注归一化混淆矩阵", en: "06. Normalized Confusion Matrix" },
+  { id: "volcano", cn: "07. RNA-seq 差异表达火山图", en: "07. RNA-Seq Volcano Plot" },
+  { id: "multipanel", cn: "08. Nature 多子图 (a)(b)(c) 拼版", en: "08. Multi-Panel (a)(b)(c) Layout" }
+];
+
+const I18N = {
+  zh: {
+    nav_studio: "在线生成器", nav_gallery: "45套实拍图库", nav_pricing: "Pro 模板与精修", nav_script: "油猴学术助手", nav_buy: "获取 45 套 Pro",
+    hero_badge: "100% 免费在线使用 · 零数据上传 · 600 DPI 矢量 PDF/SVG 规范",
+    hero_h1: "告别默认丑蓝橙！<span>顶刊科研绘图</span>配色、中英宋体混排与 Python 代码生成器",
+    hero_lead: "内置 6 大顶刊规范（Nature / Science / Cell / IEEE / NeurIPS / Lancet），一键生成无报错 Matplotlib / Seaborn 源码，根治 Windows/Mac 中英文「宋体 SimSun + Times New Roman」混排乱码、负号方块与 Illustrator 矢量字体炸裂。",
+    hero_btn1: "⚡ 立即在线生成代码（8 类免费）", hero_btn2: "📦 45 套工业级 Pro 全集 (¥29.90)", hero_btn3: "🎨 24h 论文配图加急精修 (¥99)",
+    st_j: "顶刊 .mplstyle 规范", st_t: "实测零报错 Python 模板", st_v: "TrueType 可编辑 PDF/SVG", st_ai: "符合 Nature/IEEE AI 配图诚信规范",
+    wb_title: "交互式顶刊绘图工作台（免费 8 大核心图型）",
+    wb_sub: "切换期刊配色、字体混排模式、栏宽与图表类型，实时预览效果并一键复制可直接运行的 Python 源码或 .mplstyle。",
+    lbl_journal: "1. 顶刊规范 / Journal Style", lbl_chart: "2. 核心图型 / Free Chart Type (8)", lbl_font: "3. 中英字体混排方案 / Typography",
+    lbl_width: "4. 物理栏宽 / Column Width", lbl_opts: "5. 出版细节 / Publication Options",
+    opt_despine: "隐藏顶部与右侧边框 (Despine)", opt_grid: "柔和横向参考网格 (Subtle Grid)", opt_vec: "同时导出 600 DPI 矢量 PDF + SVG", opt_cn: "使用中文坐标轴标签预览",
+    btn_copy: "📋 复制代码", btn_dl: "⬇ 下载文件",
+    ba_title: "一秒看懂差距：默认 Matplotlib vs. SciPlot 顶刊级重绘",
+    ba_sub: "实测 Python 脚本直接输出对比——同样一组实验数据，更换顶刊规范样式后审稿人第一眼观感截然不同。",
+    cs_title: "全部 45 套 Pro 模板实拍成图全景图（45/45 本机实测通过）",
+    cs_sub: "拒绝虚假效果图！下方全部 45 张缩略图均由 SciPlot Studio Pro 内置的 45 个真实 Python 脚本逐一运行渲染生成（点击放大预览）。",
+    cs_cap: "覆盖：统计显著性柱状/云雨/小提琴/哑铃/山峦图 · AI 消融/ROC/PR/Pareto/SHAP/注意力热图 · 生信火山/Kaplan-Meier 风险表/聚类热图/森林图/UpSet/曼哈顿 · 桑基/弦图/泰勒图 · 工科 Bode/3D 曲面/DiD 经管/中英宋体混排/Nature 四联主图。",
+    dg_title: "附赠 10 套非实证概念架构图矢量素材包（100% 符合顶刊 AI 配图规范）",
+    dg_sub: "全部提供可编辑 SVG + 300 DPI PNG，直接拖入 PowerPoint / Illustrator / Draw.io 改字即用。仅用于概念方法框图与流程图，绝不涉足任何实证数据造假。",
+    pr_title: "选择适合你的版本（免费开源 · 工业模板全集 · 24h 专属精修）",
+    pr_sub: "支持国内微信支付 / 支付宝，国际买家点击商品页右上角 EN 支持 Stripe 银行卡免注册游客秒付。",
+    p1_name: "开源免费体验版", p1_f1: "在线交互式 6 大顶刊配色与 8 类核心代码生成", p1_f2: "GitHub 开源 6 个可跑基础 Python 模板 + 3 套样式", p1_f3: "中英宋体 SimSun + Times 混排核心配置片段", p1_f4: "免费附带 Scholar & arXiv 油猴学术效率脚本", p1_btn: "打开 GitHub 开源仓库 →",
+    p2_tag: "🔥 硕博生首选 · 一次买断", p2_name: "SciPlot Studio Pro 工业全集", p2_f1: "45 套独立可跑顶刊 Python 源码（45/45 实测通过）", p2_f2: "6 套完整 .mplstyle（Nature/Science/Cell/IEEE/NeurIPS/Lancet）", p2_f3: "跨平台中英宋体+Times 混排与 600 DPI 导出引擎", p2_f4: "9 份样例 CSV + 45 张实拍成图 + 零 CDN 离线画廊", p2_f5: "附赠 10 套可编辑矢量架构图素材包 (SVG + PNG)", p2_btn: "立即获取 Pro 全集（小星火秒发）→",
+    p3_tag: "⚡ 截稿救星 · 先验图后付款", p3_name: "24h 顶刊科研配图加急精修", p3_f1: "2 张专属论文数据图/架构图 12–24h 极速 600 DPI 重绘", p3_f2: "零风险流程：先发 CSV/草图至邮箱 → 看高清带水印预览图 → 满意再付款", p3_f3: "交付无水印 PDF(fonttype=42) / SVG / TIFF + 可复现 Python 源码", p3_f4: "免费获赠价值 ¥29.90 的全套 45 个 Pro 模板库！", p3_f5: "含 2 轮免费审稿意见/配色细节微调", p3_btn: "预约 24h 精修服务（含全套 Pro）→",
+    us_title: "配套免费插件：Scholar & arXiv 科研文献与表格一键助手",
+    us_desc: "纯开源无混淆 Tampermonkey / Violentmonkey 脚本：在 arXiv / Google Scholar 页面一键生成规范 GB/T 7714 中文国标引用 & BibTeX，并一键将网页论文实验指标表格导出为干净 CSV 直接送入 SciPlot 绘图！",
+    us_btn1: "⚡ 一键安装 .user.js", us_btn2: "查看全部源码"
+  },
+  en: {
+    nav_studio: "Live Generator", nav_gallery: "45-Chart Gallery", nav_pricing: "Pro Pack & Redraw", nav_script: "Userscript", nav_buy: "Get 45 Pro Templates",
+    hero_badge: "100% Free Interactive Tool · Zero Data Upload · 600 DPI Editable Vector PDF/SVG",
+    hero_h1: "Stop Submitting Default Matplotlib Plots! <span>Top-Journal</span> Palette, Font & Code Studio",
+    hero_lead: "Built-in presets for Nature, Science, Cell, IEEE, NeurIPS, and The Lancet. Generate clean, syntax-verified Matplotlib/Seaborn code with solved CJK SimSun + Times New Roman mixed typography, minus-sign fixes, and Illustrator-ready 600 DPI vector export.",
+    hero_btn1: "⚡ Open Live Generator (8 Free Charts)", hero_btn2: "📦 45-Template Pro Pack (¥29.90 / ~$4.50)", hero_btn3: "🎨 24h Urgent Figure Redraw (¥99 / ~$14.80)",
+    st_j: "Journal .mplstyle Presets", st_t: "Verified Runnable Python Scripts", st_v: "Editable TrueType PDF / SVG", st_ai: "Nature/IEEE AI-Policy Compliant",
+    wb_title: "Interactive Publication Workbench (8 Free Core Charts)",
+    wb_sub: "Switch journal palettes, typography, column width, and chart types — preview live and copy/download ready-to-run Python or .mplstyle.",
+    lbl_journal: "1. Journal Style Preset", lbl_chart: "2. Free Chart Type (8)", lbl_font: "3. Typography & CJK Mixed Font",
+    lbl_width: "4. Physical Column Width", lbl_opts: "5. Publication Options",
+    opt_despine: "Remove Top & Right Spines", opt_grid: "Subtle Horizontal Gridlines", opt_vec: "Export 600 DPI Vector PDF + SVG", opt_cn: "Preview Bilingual Chinese Axis Labels",
+    btn_copy: "📋 Copy Code", btn_dl: "⬇ Download File",
+    ba_title: "Instant Proof: Default Matplotlib vs. SciPlot Nature-Grade Output",
+    ba_sub: "Exact same experimental dataset — switching to calibrated NPG palette, raw data overlays, and clean hierarchy transforms reviewer first impressions.",
+    cs_title: "All 45 Verified Pro Templates — Real Rendered Contact Sheet (45/45 Passing)",
+    cs_sub: "Zero mockups! Every single thumbnail below was genuinely executed and rendered by our 45 Python scripts (click to zoom full resolution).",
+    cs_cap: "Covers: Stats (Bar+Sig, Raincloud, Violin, Lollipop, Dumbbell, Slope, Ridgeline) · AI/ML (Ablation CI, ROC, PR, Pareto, Radar, Attention, SHAP, Calibration, Scaling) · Bio/Clinical (Volcano, Kaplan-Meier + Risk Table, Clustered Heatmap, Forest, Bland-Altman, GWAS, UpSet, 4PL) · Flows/Eng (Sankey, Chord, Taylor, Bode, 3D Surface, DiD, Ternary, CJK Mixed Font, 4-Panel Nature Master).",
+    dg_title: "Bonus: 10 Editable Non-Empirical Architecture & System Diagram Packs (SVG + 300 DPI PNG)",
+    dg_sub: "Strictly conceptual schematics for Method Figures & Graphical Abstracts (edit directly in PowerPoint / Illustrator / Draw.io). 100% compliant with Nature/Science/IEEE AI figure policies.",
+    pr_title: "Choose Your Tier (Free Open Source · 45-Template Pro Pack · 24h Redraw Service)",
+    pr_sub: "Instant delivery via Xiaostarfire Global (WeChat Pay, Alipay, or Stripe Credit/Debit Card via top-right EN toggle — no account needed).",
+    p1_name: "Free Open-Source Starter", p1_f1: "Interactive 6-journal palette & 8-chart Python code generator", p1_f2: "6 runnable starter Python scripts + 3 .mplstyle sheets on GitHub", p1_f3: "SimSun + Times New Roman per-glyph mixed font snippet", p1_f4: "Free Scholar & arXiv BibTeX/GB7714 + CSV userscript", p1_btn: "Open GitHub Repository →",
+    p2_tag: "🔥 Best Value · One-Time Purchase", p2_name: "SciPlot Studio Pro Pack", p2_f1: "45 verified runnable publication Python templates (45/45 passing)", p2_f2: "All 6 .mplstyle files (Nature, Science, Cell, IEEE, NeurIPS, Lancet)", p2_f3: "Cross-platform CJK/Times font helper & 600 DPI PDF/SVG saver", p2_f4: "9 synthetic CSVs + 45 rendered PNGs + zero-CDN offline gallery viewer", p2_f5: "Bonus 10 editable vector architecture diagram packs (SVG + PNG)", p2_btn: "Get 45-Template Pro Pack →",
+    p3_tag: "⚡ Deadline Rescue · Preview First", p3_name: "24h Urgent Figure Redraw Service", p3_f1: "2 custom data plots or architecture figures redrawn at 600 DPI in 12–24h", p3_f2: "Zero-risk workflow: email CSV/sketch → inspect watermarked preview → pay on approval", p3_f3: "Deliverables: editable PDF (fonttype=42), SVG, TIFF + reproducible Python code", p3_f4: "Includes the entire 45-template Pro Pack (¥29.90 value) FREE!", p3_f5: "2 free revision rounds for reviewer comments & color tweaks", p3_btn: "Order 24h Redraw Service →",
+    us_title: "Free Companion Userscript: Scholar & arXiv Academic Helper",
+    us_desc: "100% free, un-obfuscated Tampermonkey/Violentmonkey userscript: 1-click BibTeX & GB/T 7714 citation formatter + 1-click HTML paper table CSV exporter on arXiv and Google Scholar.",
+    us_btn1: "⚡ 1-Click Install .user.js", us_btn2: "Inspect Source Code"
+  }
+};
+
+let state = { lang: "zh", journal: "nature", chart: "bar", tab: "py" };
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.style.display = "block";
+  clearTimeout(window._t);
+  window._t = setTimeout(() => t.style.display = "none", 2000);
+}
+
+function openLightbox(src) {
+  document.getElementById("lbImg").src = src;
+  document.getElementById("lightbox").style.display = "flex";
+}
+
+function toggleLang() {
+  state.lang = state.lang === "zh" ? "en" : "zh";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.getAttribute("data-i18n");
+    if (I18N[state.lang][k]) el.innerHTML = I18N[state.lang][k];
+  });
+  buildSelectors();
+  renderAll();
+}
+
+function buildSelectors() {
+  const jc = document.getElementById("journalChips");
+  jc.innerHTML = Object.entries(JOURNALS).map(([k, j]) =>
+    `<button class="chip ${state.journal === k ? 'active' : ''}" onclick="setJournal('${k}')">
+      <span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${j.colors[0]};margin-right:5px;"></span>${j.name}
+    </button>`
+  ).join("");
+
+  const cl = document.getElementById("chartList");
+  cl.innerHTML = CHARTS.map(c =>
+    `<button class="chip ${state.chart === c.id ? 'active' : ''}" onclick="setChart('${c.id}')">${state.lang === 'zh' ? c.cn : c.en}</button>`
+  ).join("");
+}
+
+function setJournal(j) {
+  state.journal = j;
+  document.getElementById("optDespine").checked = !JOURNALS[j].boxed;
+  if (j === "ieee" && document.getElementById("fontMode").value === "sans") {
+    document.getElementById("fontMode").value = "serif";
+  }
+  buildSelectors();
+  renderAll();
+}
+
+function setChart(c) {
+  state.chart = c;
+  buildSelectors();
+  renderAll();
+}
+
+function switchTab(t) {
+  state.tab = t;
+  document.getElementById("tabPy").classList.toggle("active", t === "py");
+  document.getElementById("tabStyle").classList.toggle("active", t === "style");
+  renderCode();
+}
+
+function renderSVG() {
+  const j = JOURNALS[state.journal];
+  const c = j.colors;
+  const fMode = document.getElementById("fontMode").value;
+  const despine = document.getElementById("optDespine").checked;
+  const grid = document.getElementById("optGrid").checked;
+  const cn = document.getElementById("optCnLabels").checked;
+  const fontFam = fMode === "sans" ? "Arial, Helvetica, Microsoft YaHei, sans-serif" : "'Times New Roman', SimSun, STSong, serif";
+
+  const w = 680, h = 360, px = 72, py = 46, pw = 568, ph = 250;
+  let body = `<rect width="${w}" height="${h}" fill="#FFFFFF"/>`;
+  body += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" fill="${j.bg}"/>`;
+
+  const gridLines = grid ? [0.25, 0.5, 0.75, 1.0].map(f => {
+    const yy = py + ph * (1 - f);
+    return `<line x1="${px}" y1="${yy}" x2="${px + pw}" y2="${yy}" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 3"/>`;
+  }).join("") : "";
+
+  const axes = `
+    <line x1="${px}" y1="${py + ph}" x2="${px + pw}" y2="${py + ph}" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="${px}" y1="${py}" x2="${px}" y2="${py + ph}" stroke="#1E293B" stroke-width="1.5"/>
+    ${!despine ? `<line x1="${px}" y1="${py}" x2="${px + pw}" y2="${py}" stroke="#1E293B" stroke-width="1.2"/>
+                  <line x1="${px + pw}" y1="${py}" x2="${px + pw}" y2="${py + ph}" stroke="#1E293B" stroke-width="1.2"/>` : ""}
+  `;
+
+  let title = "", xlabel = "", ylabel = "", plot = "";
+  const ch = state.chart;
+
+  if (ch === "bar") {
+    title = cn ? "多工况基准模型准确率对比 (均值 ± 标准差)" : "Cross-Regime Benchmark Performance (Mean ± SD)";
+    xlabel = cn ? "对比模型方法 (Model Architecture)" : "Model Architecture";
+    ylabel = cn ? "识别准确率 Accuracy (%)" : "Top-1 Accuracy (%)";
+    const grps = ["Baseline", "ResNet-50", "ViT-B/16", "ConvNeXt", "Ours"];
+    const d1 = [74, 80, 83, 85, 91], d2 = [62, 68, 70, 74, 83];
+    const slot = pw / grps.length;
+    plot += gridLines;
+    grps.forEach((g, i) => {
+      const cx = px + slot * (i + 0.5);
+      const h1 = (d1[i] - 50) / 52 * ph, h2 = (d2[i] - 50) / 52 * ph;
+      plot += `<rect x="${cx - 26}" y="${py + ph - h1}" width="24" height="${h1}" fill="${c[0]}" stroke="#1E293B" stroke-width="0.9"/>`;
+      plot += `<rect x="${cx + 2}" y="${py + ph - h2}" width="24" height="${h2}" fill="${c[1]}" stroke="#1E293B" stroke-width="0.9"/>`;
+      plot += `<line x1="${cx - 14}" y1="${py + ph - h1 - 12}" x2="${cx - 14}" y2="${py + ph - h1 + 12}" stroke="#111" stroke-width="1.3"/>`;
+      plot += `<line x1="${cx + 14}" y1="${py + ph - h2 - 14}" x2="${cx + 14}" y2="${py + ph - h2 + 14}" stroke="#111" stroke-width="1.3"/>`;
+      plot += `<text x="${cx}" y="${py + ph + 18}" text-anchor="middle" font-size="11.5" fill="#1E293B">${g}</text>`;
+    });
+    // Significance bracket
+    const bx1 = px + slot * 3.5 - 14, bx2 = px + slot * 4.5 - 14, by = py + 24;
+    plot += `<path d="M ${bx1} ${by + 10} L ${bx1} ${by} L ${bx2} ${by} L ${bx2} ${by + 10}" fill="none" stroke="#111" stroke-width="1.2"/>`;
+    plot += `<text x="${(bx1 + bx2) / 2}" y="${by - 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#111">*** p &lt; 0.001</text>`;
+    plot += `<rect x="${px + 14}" y="${py + 10}" width="12" height="10" fill="${c[0]}"/><text x="${px + 30}" y="${py + 19}" font-size="11" fill="#1E293B">In-Distribution</text>`;
+    plot += `<rect x="${px + 122}" y="${py + 10}" width="12" height="10" fill="${c[1]}"/><text x="${px + 138}" y="${py + 19}" font-size="11" fill="#1E293B">Noisy-OOD</text>`;
+  } else if (ch === "ablation") {
+    title = cn ? "消融实验训练收敛曲线 (7 个随机种子 ± 95% CI)" : "Ablation Convergence Curves (Mean ± 95% CI, 7 Seeds)";
+    xlabel = cn ? "训练轮次 Training Epoch" : "Training Epoch";
+    ylabel = cn ? "验证集准确率 (%)" : "Validation Accuracy (%)";
+    plot += gridLines;
+    const curves = [
+      { lbl: "Full Model (Ours)", col: c[0], k: 0.055, asym: 92 },
+      { lbl: "w/o Contrastive", col: c[1], k: 0.045, asym: 87 },
+      { lbl: "Vanilla Baseline", col: c[2], k: 0.036, asym: 81 }
+    ];
+    curves.forEach(cv => {
+      let pts = [], hi = [], lo = [];
+      for (let e = 0; e <= 100; e += 4) {
+        const x = px + (e / 100) * pw;
+        const v = 35 + (cv.asym - 35) * (1 - Math.exp(-cv.k * e));
+        const y = py + ph - ((v - 30) / 70) * ph;
+        const band = 12 * Math.exp(-e / 75) + 4;
+        pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+        hi.push(`${x.toFixed(1)},${(y - band).toFixed(1)}`);
+        lo.unshift(`${x.toFixed(1)},${(y + band).toFixed(1)}`);
+      }
+      plot += `<polygon points="${hi.join(' ')} ${lo.join(' ')}" fill="${cv.col}" fill-opacity="0.16"/>`;
+      plot += `<polyline points="${pts.join(' ')}" fill="none" stroke="${cv.col}" stroke-width="2.4"/>`;
+    });
+    curves.forEach((cv, idx) => {
+      const ly = py + ph - 58 + idx * 18;
+      plot += `<line x1="${px + pw - 148}" y1="${ly}" x2="${px + pw - 126}" y2="${ly}" stroke="${cv.col}" stroke-width="2.4"/>`;
+      plot += `<text x="${px + pw - 120}" y="${ly + 4}" font-size="11" fill="#1E293B">${cv.lbl}</text>`;
+    });
+  } else if (ch === "heatmap") {
+    title = cn ? "多生物标志物皮尔逊相关热力图 (Pearson r)" : "Biomarker Pearson Correlation Matrix";
+    xlabel = cn ? "特征指标 Feature" : "Biomarker Feature";
+    ylabel = cn ? "特征指标 Feature" : "Biomarker Feature";
+    const names = ["CRP", "IL-6", "TNFα", "LDH", "Albumin", "Lymph"];
+    const mat = [[1,.86,.74,.58,-.72,-.54],[.86,1,.71,.52,-.68,-.48],[.74,.71,1,.44,-.59,-.42],[.58,.52,.44,1,-.45,-.31],[-.72,-.68,-.59,-.45,1,.64],[-.54,-.48,-.42,-.31,.64,1]];
+    const cell = 38, sx = px + 140, sy = py + 10;
+    for (let i = 0; i < 6; i++) {
+      plot += `<text x="${sx - 8}" y="${sy + i * cell + 23}" text-anchor="end" font-size="11" fill="#1E293B">${names[i]}</text>`;
+      plot += `<text x="${sx + i * cell + 19}" y="${sy + 6 * cell + 16}" text-anchor="middle" font-size="11" fill="#1E293B">${names[i]}</text>`;
+      for (let k = 0; k < 6; k++) {
+        const v = mat[i][k];
+        const col = v >= 0 ? c[0] : c[3];
+        const op = Math.max(0.12, Math.abs(v) * 0.88);
+        plot += `<rect x="${sx + k * cell}" y="${sy + i * cell}" width="${cell - 2}" height="${cell - 2}" fill="${col}" fill-opacity="${op.toFixed(2)}" rx="3"/>`;
+        plot += `<text x="${sx + k * cell + 18}" y="${sy + i * cell + 23}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${Math.abs(v) > 0.55 ? '#fff' : '#0F172A'}">${v.toFixed(2)}</text>`;
+      }
+    }
+  } else if (ch === "violin") {
+    title = cn ? "多种子小提琴与散点分布对比 (Violin + Jitter)" : "Multi-Seed Violin + Strip Distribution";
+    xlabel = cn ? "实验分组 Experimental Group" : "Experimental Cohort";
+    ylabel = cn ? "目标指标 Score (%)" : "Benchmark Score (%)";
+    plot += gridLines;
+    const gs = ["Control", "Model A", "Model B", "Ours"];
+    const mids = [66, 74, 81, 90];
+    const slot = pw / 4;
+    gs.forEach((g, i) => {
+      const cx = px + slot * (i + 0.5);
+      const cy = py + ph - ((mids[i] - 50) / 50) * ph;
+      const rx = 28, ry = 46 - i * 4;
+      plot += `<path d="M ${cx} ${cy - ry} C ${cx + rx} ${cy - ry * 0.4}, ${cx + rx} ${cy + ry * 0.4}, ${cx} ${cy + ry} C ${cx - rx} ${cy + ry * 0.4}, ${cx - rx} ${cy - ry * 0.4}, ${cx} ${cy - ry} Z" fill="${c[i % c.length]}" fill-opacity="0.38" stroke="${c[i % c.length]}" stroke-width="1.6"/>`;
+      plot += `<rect x="${cx - 4}" y="${cy - 16}" width="8" height="32" fill="#fff" stroke="#1E293B" stroke-width="1.2"/>`;
+      plot += `<line x1="${cx - 4}" y1="${cy}" x2="${cx + 4}" y2="${cy}" stroke="#111" stroke-width="2"/>`;
+      [-18,-9,-3,4,11,17,-13,8].forEach((d, k) => {
+        const jx = ((k * 17) % 15) - 7;
+        plot += `<circle cx="${cx + jx}" cy="${cy + d}" r="2.7" fill="#0F172A" opacity="0.65"/>`;
+      });
+      plot += `<text x="${cx}" y="${py + ph + 18}" text-anchor="middle" font-size="11.5" fill="#1E293B">${g}</text>`;
+    });
+  } else if (ch === "roc") {
+    title = cn ? "多模型 ROC 诊断曲线与 AUC 对比" : "Multi-Model ROC Curves & AUC Comparison";
+    xlabel = cn ? "假阳性率 False Positive Rate" : "False Positive Rate (1 − Specificity)";
+    ylabel = cn ? "真阳性率 True Positive Rate" : "True Positive Rate (Sensitivity)";
+    plot += gridLines;
+    plot += `<line x1="${px}" y1="${py + ph}" x2="${px + pw}" y2="${py}" stroke="#94A3B8" stroke-dasharray="5 4" stroke-width="1.2"/>`;
+    const curves = [
+      { lbl: "SciFormer (AUC=0.962)", col: c[0], p: 0.14 },
+      { lbl: "XGBoost (AUC=0.914)", col: c[1], p: 0.28 },
+      { lbl: "Random Forest (AUC=0.865)", col: c[2], p: 0.45 }
+    ];
+    curves.forEach((cv, idx) => {
+      let pts = [];
+      for (let i = 0; i <= 40; i++) {
+        const fpr = i / 40;
+        const tpr = Math.pow(fpr, cv.p);
+        pts.push(`${(px + fpr * pw).toFixed(1)},${(py + ph - tpr * ph).toFixed(1)}`);
+      }
+      plot += `<polyline points="${pts.join(' ')}" fill="none" stroke="${cv.col}" stroke-width="${idx === 0 ? 2.6 : 1.9}"/>`;
+      const ly = py + ph - 60 + idx * 18;
+      plot += `<line x1="${px + pw - 175}" y1="${ly}" x2="${px + pw - 153}" y2="${ly}" stroke="${cv.col}" stroke-width="2.4"/>`;
+      plot += `<text x="${px + pw - 147}" y="${ly + 4}" font-size="11" fill="#1E293B">${cv.lbl}</text>`;
+    });
+  } else if (ch === "cm") {
+    title = cn ? "四分类行归一化混淆矩阵 (占比 + 样本数)" : "Row-Normalized Confusion Matrix (% & Counts)";
+    xlabel = cn ? "预测类别 Predicted Class" : "Predicted Class";
+    ylabel = cn ? "真实类别 True Class" : "Ground-Truth Class";
+    const cls = ["Normal", "Benign", "In-Situ", "Invasive"];
+    const cm = [[93.4,4.2,1.6,0.8],[3.5,89.1,5.6,1.8],[1.1,5.2,87.5,6.2],[0.0,1.4,4.8,93.8]];
+    const cell = 52, sx = px + 150, sy = py + 12;
+    for (let i = 0; i < 4; i++) {
+      plot += `<text x="${sx - 10}" y="${sy + i * cell + 30}" text-anchor="end" font-size="11.5" fill="#1E293B">${cls[i]}</text>`;
+      plot += `<text x="${sx + i * cell + 26}" y="${sy + 4 * cell + 18}" text-anchor="middle" font-size="11.5" fill="#1E293B">${cls[i]}</text>`;
+      for (let k = 0; k < 4; k++) {
+        const v = cm[i][k];
+        const op = Math.max(0.08, v / 100);
+        plot += `<rect x="${sx + k * cell}" y="${sy + i * cell}" width="${cell - 2}" height="${cell - 2}" fill="${c[0]}" fill-opacity="${op.toFixed(2)}" rx="4"/>`;
+        plot += `<text x="${sx + k * cell + 25}" y="${sy + i * cell + 30}" text-anchor="middle" font-size="11.5" font-weight="700" fill="${v > 50 ? '#fff' : '#0F172A'}">${v.toFixed(1)}%</text>`;
+      }
+    }
+  } else if (ch === "volcano") {
+    title = cn ? "RNA-seq 差异表达火山图 (Volcano Plot)" : "Differential Gene Expression Volcano Plot";
+    xlabel = cn ? "log2 差异倍数 (Fold Change)" : "log2 Fold Change (Treated / Control)";
+    ylabel = cn ? "-log10(调整后 p 值)" : "-log10(Adjusted p-value)";
+    plot += gridLines;
+    const mx = px + pw / 2;
+    plot += `<line x1="${mx - 65}" y1="${py}" x2="${mx - 65}" y2="${py + ph}" stroke="#64748B" stroke-dasharray="4 4"/>`;
+    plot += `<line x1="${mx + 65}" y1="${py}" x2="${mx + 65}" y2="${py + ph}" stroke="#64748B" stroke-dasharray="4 4"/>`;
+    plot += `<line x1="${px}" y1="${py + ph - 45}" x2="${px + pw}" y2="${py + ph - 45}" stroke="#64748B" stroke-dasharray="4 4"/>`;
+    for (let i = 0; i < 140; i++) {
+      const s = Math.sin(i * 12.9898) * 43758.5453; const r1 = s - Math.floor(s);
+      const s2 = Math.sin(i * 78.233) * 43758.5453; const r2 = s2 - Math.floor(s2);
+      const fc = (r1 - 0.5) * 8.2;
+      const lp = Math.abs(fc) * (1.2 + r2 * 1.4) + r2 * 1.5;
+      const x = mx + fc * 62, y = Math.max(py + 10, py + ph - lp * 22);
+      const col = (fc >= 1.0 && lp >= 2.0) ? c[0] : ((fc <= -1.0 && lp >= 2.0) ? c[3] : "#CBD5E1");
+      plot += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${col === '#CBD5E1' ? 2.5 : 3.4}" fill="${col}" opacity="0.85"/>`;
+    }
+    plot += `<text x="${mx + 180}" y="${py + 36}" font-size="11" font-weight="700" fill="#0F172A">TP53 · MYC ↑</text>`;
+    plot += `<text x="${mx - 220}" y="${py + 44}" font-size="11" font-weight="700" fill="#0F172A">↓ BRCA1 · CD274</text>`;
+  } else {
+    title = cn ? "Nature 183mm 全宽三子图 (a)(b)(c) 顶刊组合版式" : "Nature 183 mm Multi-Panel (a)(b)(c) Master Layout";
+    const subW = (pw - 32) / 3;
+    ["a  Benchmark", "b  Convergence", "c  Correlation"].forEach((lbl, idx) => {
+      const sx = px + idx * (subW + 16);
+      plot += `<rect x="${sx}" y="${py + 12}" width="${subW}" height="${ph - 24}" fill="#fff" stroke="#CBD5E1" rx="6"/>`;
+      plot += `<text x="${sx + 10}" y="${py + 30}" font-size="12.5" font-weight="800" fill="#0F172A">${lbl}</text>`;
+      if (idx === 0) {
+        [58, 76, 92, 118].forEach((bh, k) => {
+          plot += `<rect x="${sx + 20 + k * 36}" y="${py + ph - 26 - bh}" width="24" height="${bh}" fill="${c[k % c.length]}" rx="2"/>`;
+        });
+      } else if (idx === 1) {
+        plot += `<polyline points="${sx + 18},${py + 195} ${sx + 55},${py + 135} ${sx + 100},${py + 92} ${sx + 160},${py + 68}" fill="none" stroke="${c[0]}" stroke-width="2.4"/>`;
+        plot += `<polyline points="${sx + 18},${py + 200} ${sx + 55},${py + 160} ${sx + 100},${py + 130} ${sx + 160},${py + 110}" fill="none" stroke="${c[1]}" stroke-width="2" stroke-dasharray="4 3"/>`;
+      } else {
+        for (let r = 0; r < 4; r++) for (let k = 0; k < 4; k++) {
+          plot += `<rect x="${sx + 24 + k * 32}" y="${py + 58 + r * 34}" width="28" height="30" fill="${(r + k) % 2 === 0 ? c[0] : c[3]}" fill-opacity="${(0.25 + ((r === k ? 0.65 : 0.25))).toFixed(2)}" rx="3"/>`;
+        }
+      }
+    });
+  }
+
+  const svg = `<svg id="svgPreview" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" font-family="${fontFam}">
+    ${body}${plot}${ch !== "multipanel" && ch !== "heatmap" && ch !== "cm" ? axes : ""}
+    <text x="${w / 2}" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F172A">${title}</text>
+    ${xlabel ? `<text x="${px + pw / 2}" y="${h - 12}" text-anchor="middle" font-size="12.5" fill="#1E293B">${xlabel}</text>` : ""}
+    ${ylabel ? `<text x="20" y="${py + ph / 2}" text-anchor="middle" font-size="12.5" fill="#1E293B" transform="rotate(-90 20 ${py + ph / 2})">${ylabel}</text>` : ""}
+  </svg>`;
+  document.getElementById("svgContainer").innerHTML = svg;
+
+  // Update swatches & meta
+  document.getElementById("swatchRow").innerHTML = c.map(hex =>
+    `<div class="swatch" style="background:${hex}" data-hex="${hex}" onclick="navigator.clipboard.writeText('${hex}');showToast('Copied ${hex}')"></div>`
+  ).join("");
+  const wText = document.getElementById("colWidth").selectedOptions[0].text;
+  document.getElementById("metaJournal").innerHTML = `<b>${j.full}</b> · ${wText} · 600 DPI Vector`;
+  document.getElementById("metaFont").textContent = fMode === "cjk_thesis" ? "Font: Times New Roman + SimSun (宋体) · unicode_minus=False" : `Font: ${j.font.split(',')[0]} · pdf.fonttype=42`;
+}
+
+function generatePython() {
+  const j = JOURNALS[state.journal];
+  const fMode = document.getElementById("fontMode").value;
+  const colW = document.getElementById("colWidth").value;
+  const figsize = colW === "single" ? "(3.50, 2.65)" : (colW === "mid" ? "(5.00, 3.30)" : "(7.20, 4.20)");
+  const despine = document.getElementById("optDespine").checked;
+  const grid = document.getElementById("optGrid").checked;
+  const vec = document.getElementById("optVector").checked;
+  const cn = document.getElementById("optCnLabels").checked;
+
+  const fontSetup = fMode === "cjk_thesis"
+    ? `# Per-glyph mixed font: Times New Roman (ASCII/digits) + SimSun/STSong (Chinese)
+plt.rcParams["font.family"] = ["Times New Roman", "SimSun", "STSong", "DejaVu Serif"]
+plt.rcParams["mathtext.fontset"] = "stix"`
+    : (fMode === "serif"
+      ? `plt.rcParams["font.family"] = ["Times New Roman", "DejaVu Serif"]
+plt.rcParams["mathtext.fontset"] = "stix"`
+      : `plt.rcParams["font.family"] = ["Arial", "Helvetica", "Microsoft YaHei", "DejaVu Sans"]`);
+
+  const saveBlock = vec
+    ? `fig.savefig("figure_pub.png", dpi=600, bbox_inches="tight")
+fig.savefig("figure_pub.pdf", dpi=600, bbox_inches="tight")  # Editable TrueType vector
+fig.savefig("figure_pub.svg", dpi=600, bbox_inches="tight")  # Illustrator / Inkscape ready`
+    : `fig.savefig("figure_pub.png", dpi=600, bbox_inches="tight")`;
+
+  const bodies = {
+    bar: `methods = ["Baseline", "ResNet-50", "ViT-B/16", "ConvNeXt", "Ours"]
+in_dist = np.array([74.2, 79.6, 83.1, 84.8, 90.4])
+ood     = np.array([61.5, 67.2, 69.5, 73.1, 82.6])
+err1, err2 = [2.4, 2.1, 1.9, 1.7, 1.3], [3.1, 2.8, 2.5, 2.2, 1.8]
+x, w = np.arange(len(methods)), 0.36
+
+fig, ax = plt.subplots(figsize=${figsize})
+ax.bar(x - w/2, in_dist, w, yerr=err1, capsize=2.5, color=PALETTE[0], edgecolor="#1F2937", lw=0.7, label="In-Distribution")
+ax.bar(x + w/2, ood,     w, yerr=err2, capsize=2.5, color=PALETTE[1], edgecolor="#1F2937", lw=0.7, label="Noisy-OOD")
+ax.plot([3 - w/2, 3 - w/2, 4 - w/2, 4 - w/2], [93.2, 94.6, 94.6, 93.2], color="#111", lw=0.9)
+ax.text(3.5 - w/2, 95.0, "*** p < 0.001", ha="center", va="bottom", fontsize=7.8, fontweight="bold")
+ax.set_xticks(x); ax.set_xticklabels(methods)
+ax.set_ylim(50, 102)
+ax.set_ylabel("${cn ? '识别准确率 Accuracy (%)' : 'Top-1 Accuracy (%)'}")
+ax.set_title("${cn ? '多工况基准对比 (均值 ± 标准差)' : 'Cross-Regime Benchmark Performance (Mean ± SD)'}")
+ax.legend(frameon=False, loc="upper left")`,
+    ablation: `rng = np.random.default_rng(42)
+epochs = np.arange(0, 101, 2)
+fig, ax = plt.subplots(figsize=${figsize})
+for i, (name, asym, k) in enumerate([("Full Model (Ours)", 92.5, 0.052), ("w/o Contrastive", 87.4, 0.044), ("Vanilla Baseline", 81.2, 0.036)]):
+    runs = np.array([34 + (asym - 34) * (1 - np.exp(-k * epochs)) + rng.normal(0, 1.4, len(epochs)) for _ in range(7)])
+    mean, ci = runs.mean(0), 1.96 * runs.std(0, ddof=1) / np.sqrt(7)
+    ax.plot(epochs, mean, color=PALETTE[i], lw=1.9, label=name)
+    ax.fill_between(epochs, mean - ci, mean + ci, color=PALETTE[i], alpha=0.16, lw=0)
+ax.set_xlabel("${cn ? '训练轮次 Epoch' : 'Training Epoch'}")
+ax.set_ylabel("${cn ? '验证准确率 (%)' : 'Validation Accuracy (%)'}")
+ax.set_title("${cn ? '消融实验收敛曲线 (Mean ± 95% CI)' : 'Ablation Convergence Curves (Mean ± 95% CI)'}")
+ax.legend(loc="lower right", frameon=False)`,
+    heatmap: `labels = ["CRP", "IL-6", "TNFa", "LDH", "Albumin", "Lymph"]
+mat = np.array([[1,.86,.74,.58,-.72,-.54],[.86,1,.71,.52,-.68,-.48],[.74,.71,1,.44,-.59,-.42],[.58,.52,.44,1,-.45,-.31],[-.72,-.68,-.59,-.45,1,.64],[-.54,-.48,-.42,-.31,.64,1]])
+fig, ax = plt.subplots(figsize=${figsize})
+im = ax.imshow(mat, cmap="RdBu_r", vmin=-1, vmax=1)
+for i in range(len(labels)):
+    for k in range(len(labels)):
+        ax.text(k, i, f"{mat[i, k]:.2f}", ha="center", va="center", fontsize=7.5, color="white" if abs(mat[i, k]) > 0.55 else "#111")
+ax.set_xticks(range(len(labels))); ax.set_yticks(range(len(labels)))
+ax.set_xticklabels(labels, rotation=30, ha="right"); ax.set_yticklabels(labels)
+fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="Pearson r")
+ax.set_title("${cn ? '生物标志物相关性热力图' : 'Biomarker Correlation Matrix'}")`,
+    violin: `import seaborn as sns
+rng = np.random.default_rng(7)
+groups = np.repeat(["Control", "Model A", "Model B", "Ours"], 25)
+vals = np.concatenate([rng.normal(66, 4.2, 25), rng.normal(74, 3.8, 25), rng.normal(81, 3.2, 25), rng.normal(90, 2.4, 25)])
+fig, ax = plt.subplots(figsize=${figsize})
+sns.violinplot(x=groups, y=vals, hue=groups, palette=PALETTE[:4], inner="box", legend=False, alpha=0.65, ax=ax)
+sns.stripplot(x=groups, y=vals, color="#111827", size=2.8, alpha=0.55, jitter=0.14, ax=ax)
+ax.set_ylabel("${cn ? '基准得分 (%)' : 'Benchmark Score (%)'}")
+ax.set_title("${cn ? '小提琴 + 原始散点分布图' : 'Violin + Strip Distribution Across Seeds'}")`,
+    roc: `fpr = np.linspace(0, 1, 120)
+fig, ax = plt.subplots(figsize=${figsize})
+for i, (lbl, p, score) in enumerate([("SciFormer (Ours)", 0.14, 0.962), ("XGBoost", 0.28, 0.914), ("Random Forest", 0.45, 0.865)]):
+    ax.plot(fpr, fpr ** p, color=PALETTE[i], lw=2.0 if i == 0 else 1.5, label=f"{lbl} (AUC={score:.3f})")
+ax.plot([0, 1], [0, 1], "--", color="#94A3B8", lw=1.0)
+ax.set_xlabel("${cn ? '假阳性率 FPR' : 'False Positive Rate (1 - Specificity)'}")
+ax.set_ylabel("${cn ? '真阳性率 TPR' : 'True Positive Rate (Sensitivity)'}")
+ax.set_title("${cn ? '多模型 ROC 诊断曲线' : 'Multi-Model ROC Curve Benchmark'}")
+ax.legend(loc="lower right", frameon=False)`,
+    cm: `classes = ["Normal", "Benign", "In-Situ", "Invasive"]
+cm = np.array([[142, 6, 2, 1], [5, 118, 7, 2], [2, 7, 112, 7], [0, 2, 6, 126]])
+pct = cm / cm.sum(axis=1, keepdims=True) * 100
+fig, ax = plt.subplots(figsize=${figsize})
+im = ax.imshow(pct, cmap="Blues", vmin=0, vmax=100)
+for i in range(4):
+    for k in range(4):
+        ax.text(k, i, f"{pct[i,k]:.1f}%\\n(n={cm[i,k]})", ha="center", va="center", fontsize=7.2, color="white" if pct[i,k] > 55 else "#111")
+ax.set_xticks(range(4)); ax.set_yticks(range(4)); ax.set_xticklabels(classes); ax.set_yticklabels(classes)
+ax.set_xlabel("${cn ? '预测类别' : 'Predicted Class'}"); ax.set_ylabel("${cn ? '真实类别' : 'Ground-Truth Class'}")
+fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="Recall (%)")
+ax.set_title("${cn ? '行归一化双标注混淆矩阵' : 'Normalized Confusion Matrix'}")`,
+    volcano: `rng = np.random.default_rng(21)
+fc = rng.normal(0, 1.5, 900)
+nlp = np.abs(fc) * rng.uniform(0.9, 2.0, 900) + rng.exponential(0.6, 900)
+up, dn = (fc >= 1.0) & (nlp >= 1.3), (fc <= -1.0) & (nlp >= 1.3)
+fig, ax = plt.subplots(figsize=${figsize})
+ax.scatter(fc[~(up|dn)], nlp[~(up|dn)], s=9, color="#CBD5E1", alpha=0.6, lw=0, label="NS")
+ax.scatter(fc[dn], nlp[dn], s=14, color=PALETTE[3], alpha=0.85, lw=0, label=f"Down (n={dn.sum()})")
+ax.scatter(fc[up], nlp[up], s=14, color=PALETTE[0], alpha=0.85, lw=0, label=f"Up (n={up.sum()})")
+ax.axvline(1.0, ls="--", color="#475569", lw=0.8); ax.axvline(-1.0, ls="--", color="#475569", lw=0.8); ax.axhline(1.3, ls="--", color="#475569", lw=0.8)
+ax.set_xlabel("log2 Fold Change"); ax.set_ylabel("-log10(Adjusted p-value)")
+ax.set_title("${cn ? 'RNA-seq 差异表达火山图' : 'Differential Expression Volcano Plot'}")
+ax.legend(frameon=False)`,
+    multipanel: `fig, axes = plt.subplots(1, 3, figsize=(7.20, 2.45))
+x = np.arange(4)
+axes[0].bar(x, [74, 80, 85, 91], color=PALETTE[:4], edgecolor="#111", lw=0.6)
+axes[0].set_title("Benchmark"); axes[0].text(-0.18, 1.08, "a", transform=axes[0].transAxes, fontweight="bold", fontsize=11)
+ep = np.linspace(0, 100, 40)
+axes[1].plot(ep, 35 + 57*(1-np.exp(-0.05*ep)), color=PALETTE[0], lw=1.8, label="Ours")
+axes[1].plot(ep, 35 + 48*(1-np.exp(-0.04*ep)), color=PALETTE[1], lw=1.6, ls="--", label="Base")
+axes[1].legend(frameon=False, fontsize=7); axes[1].set_title("Convergence"); axes[1].text(-0.18, 1.08, "b", transform=axes[1].transAxes, fontweight="bold", fontsize=11)
+axes[2].imshow(np.array([[1,.8,-.6],[.8,1,-.4],[-.6,-.4,1]]), cmap="RdBu_r", vmin=-1, vmax=1)
+axes[2].set_title("Correlation"); axes[2].text(-0.18, 1.08, "c", transform=axes[2].transAxes, fontweight="bold", fontsize=11)`
+  };
+
+  return `"""
+Generated by SciPlot Studio (https://dreamt-deer-waking-fish.github.io/sciplot-studio/)
+Journal Style: ${j.full} | 600 DPI Vector Ready
+Need 45 full templates + 10 editable architecture diagrams? See SciPlot Studio Pro!
+"""
+import numpy as np
+import matplotlib.pyplot as plt
+
+PALETTE = ${JSON.stringify(j.colors)}
+${fontSetup}
+plt.rcParams.update({
+    "axes.unicode_minus": False,
+    "pdf.fonttype": 42,
+    "ps.fonttype": 42,
+    "svg.fonttype": "none",
+    "axes.spines.top": ${!despine ? "True" : "False"},
+    "axes.spines.right": ${!despine ? "True" : "False"},
+    "axes.grid": ${grid ? "True" : "False"},
+    "grid.color": "#E2E8F0",
+    "grid.linestyle": "--",
+    "grid.linewidth": 0.6,
+    "font.size": 8.5,
+    "axes.titlesize": 9.5,
+    "axes.labelsize": 8.5,
+})
+
+${bodies[state.chart]}
+
+fig.tight_layout()
+${saveBlock}
+print("Saved publication figure cleanly!")
+`;
+}
+
+function generateMplstyle() {
+  const j = JOURNALS[state.journal];
+  const despine = document.getElementById("optDespine").checked;
+  const grid = document.getElementById("optGrid").checked;
+  const hexNoHash = j.colors.map(h => `'${h.replace("#", "")}'`).join(", ");
+  return `# SciPlot Studio — ${j.full} .mplstyle
+# Save as ${state.journal}.mplstyle and use via: plt.style.use("${state.journal}.mplstyle")
+figure.dpi: 300
+savefig.dpi: 600
+savefig.bbox: tight
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+axes.unicode_minus: False
+axes.spines.top: ${!despine ? "True" : "False"}
+axes.spines.right: ${!despine ? "True" : "False"}
+axes.grid: ${grid ? "True" : "False"}
+grid.color: E2E8F0
+grid.linestyle: --
+grid.linewidth: 0.6
+axes.prop_cycle: cycler('color', [${hexNoHash}])
+font.size: 8.5
+axes.titlesize: 9.5
+axes.titleweight: bold
+axes.labelsize: 8.5
+legend.frameon: False
+lines.linewidth: 1.7
+`;
+}
+
+function renderCode() {
+  document.getElementById("codeOutput").textContent = state.tab === "py" ? generatePython() : generateMplstyle();
+}
+
+function renderAll() {
+  renderSVG();
+  renderCode();
+}
+
+function copyCode() {
+  const txt = document.getElementById("codeOutput").textContent;
+  navigator.clipboard.writeText(txt).then(() => showToast(state.lang === "zh" ? "已复制到剪贴板！" : "Copied to clipboard!"));
+}
+
+function downloadCode() {
+  const txt = document.getElementById("codeOutput").textContent;
+  const fname = state.tab === "py" ? `sciplot_${state.journal}_${state.chart}.py` : `${state.journal}.mplstyle`;
+  const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = fname;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  showToast(`Downloaded ${fname}`);
+}
+
+buildSelectors();
+renderAll();
+</script>
+</body>
+</html>
