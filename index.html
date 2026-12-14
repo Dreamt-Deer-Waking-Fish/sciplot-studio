@@ -134,7 +134,7 @@
   .canvas-meta b { color: #0F172A; }
   #svgPreview { width: 100%; height: auto; display: block; max-height: 390px; }
 
-  .code-panel { background: #0D1322; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .code-panel { background: #0D1322; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; position: relative; }
   .code-header {
     display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
     padding: 10px 14px; background: #162033; border-bottom: 1px solid var(--border);
@@ -152,8 +152,37 @@
   }
   .mini-btn:hover { border-color: var(--accent); color: #fff; }
   pre {
-    padding: 16px; overflow-x: auto; max-height: 360px; font-family: Consolas, "JetBrains Mono", monospace;
+    padding: 16px; overflow-x: auto; max-height: 380px; font-family: Consolas, "JetBrains Mono", monospace;
     font-size: 12.2px; line-height: 1.55; color: #E2E8F0;
+  }
+  .chip-pro {
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    border-color: rgba(251, 191, 36, 0.35);
+  }
+  .chip-pro.active { border-color: #FBBF24; background: rgba(245, 158, 11, 0.2); }
+  .pro-tag-sm {
+    font-size: 10px; font-weight: 800; padding: 1px 6px; border-radius: 999px;
+    background: rgba(245, 158, 11, 0.22); color: #FDE047; border: 1px solid rgba(251, 191, 36, 0.5); flex-shrink: 0;
+  }
+  .pro-blur-wrap { position: relative; margin-top: 4px; }
+  .pro-blur-code {
+    filter: blur(4.2px); -webkit-filter: blur(4.2px); user-select: none; pointer-events: none; opacity: 0.72;
+  }
+  .pro-unlock-overlay {
+    position: absolute; inset: 8px 12px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; background: rgba(11, 17, 32, 0.86); border: 1.5px solid rgba(251, 191, 36, 0.65);
+    border-radius: 12px; padding: 16px; gap: 10px; backdrop-filter: blur(2px);
+  }
+  .pro-unlock-overlay h4 { font-size: 15px; font-weight: 800; color: #FDE047; margin: 0; }
+  .pro-unlock-overlay p { font-size: 12.5px; color: #CBD5E1; margin: 0; max-width: 520px; }
+  .pro-unlock-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .redraw-spotlight {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(220, 38, 38, 0.14));
+    border: 1.5px solid rgba(251, 191, 36, 0.58); border-radius: 14px; padding: 16px 20px;
+    margin: 22px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+  }
+  .pro-png-preview {
+    width: 100%; max-height: 390px; object-fit: contain; display: block; border-radius: 8px; cursor: zoom-in;
   }
 
   /* Showcase & Comparison */
@@ -221,7 +250,7 @@
       <a href="#userscript" data-i18n="nav_script">油猴学术助手</a>
       <a href="https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio" target="_blank" rel="noopener">GitHub</a>
       <button class="lang-btn" id="langToggle" onclick="toggleLang()">EN / 中文</button>
-      <a class="btn-cta-sm" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="nav_buy">获取 45 套 Pro</a>
+      <a class="btn-cta-sm" data-xsf-slug="novadev-2026-all-access-pass" href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" data-i18n="nav_buy">🔥 ¥9.90 拿 6合1 全家桶</a>
     </div>
   </div>
 </nav>
@@ -234,9 +263,17 @@
       内置 6 大顶刊规范（Nature / Science / Cell / IEEE / NeurIPS / Lancet），一键生成无报错 Matplotlib / Seaborn 源码，根治 Windows/Mac 中英文「宋体 SimSun + Times New Roman」混排乱码、负号方块与 Illustrator 矢量字体炸裂。
     </p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#workbench" data-i18n="hero_btn1">⚡ 立即在线生成代码（8 类免费）</a>
-      <a class="btn btn-gold" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="hero_btn2">📦 45 套工业级 Pro 全集 (¥29.90)</a>
-      <a class="btn btn-outline" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="hero_btn3">🎨 24h 论文配图加急精修 (¥99)</a>
+      <a class="btn btn-primary" href="#workbench" data-i18n="hero_btn1">⚡ 立即在线生成代码（8 免费 + 8 Pro 实拍预览）</a>
+      <a class="btn btn-gold" data-xsf-slug="sciplot-redraw-service-v1" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="hero_btn3">🎨 24h 顶刊配图加急精修 ¥99（先验图后付）</a>
+      <a class="btn btn-outline" data-xsf-slug="novadev-2026-all-access-pass" href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" data-i18n="hero_btn2">🔥 ¥9.90 限时 6合1 全家桶（含全套 45 个 Pro 源码）</a>
+    </div>
+    <div class="redraw-spotlight">
+      <div style="max-width:800px;">
+        <div style="font-size:12px;font-weight:800;color:#FDE047;letter-spacing:0.4px;" data-i18n="sp_badge">🔥 本店点击率 #1 · 截稿/返修救星 · 零风险先看 600 DPI 预览图再付款</div>
+        <div style="font-size:15.5px;font-weight:800;color:#fff;margin:3px 0;" data-i18n="sp_title">24h 顶刊科研配图加急精修服务（¥99 / ~$14.80）：重绘 2 张 600 DPI 矢量图 + Python 源码 + 免费获赠全套 45 个 Pro 模板！</div>
+        <div style="font-size:13px;color:#CBD5E1;" data-i18n="sp_sub">发送脱敏 CSV 或草图至 <code>novadev.works@tutamail.com</code> → 12–24h 出带水印高清预览 → 满意后再微信/支付宝/Stripe 扫码付款。</div>
+      </div>
+      <a class="btn btn-gold" data-xsf-slug="sciplot-redraw-service-v1" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="sp_btn">立即预约 ¥99 精修 →</a>
     </div>
     <div class="hero-stats">
       <span>✅ <b>6</b> <span data-i18n="st_j">顶刊 .mplstyle 规范</span></span>
@@ -263,8 +300,8 @@
           </div>
 
           <div class="ctrl-group">
-            <span class="ctrl-label" data-i18n="lbl_chart">2. 核心图型 / Free Chart Type (8)</span>
-            <div class="chart-list" id="chartList"></div>
+            <span class="ctrl-label" data-i18n="lbl_chart">2. 图型选择 / Free (8) + Top Pro Previews (8)</span>
+            <div class="chart-list" id="chartList" style="max-height:360px;overflow-y:auto;padding-right:4px;"></div>
           </div>
 
           <div class="ctrl-group">
@@ -317,6 +354,21 @@
               </div>
             </div>
             <pre><code id="codeOutput"></code></pre>
+            <div id="proCodePreviewWrap" style="display:none;padding:14px 16px 18px;font-family:Consolas,'JetBrains Mono',monospace;font-size:12.2px;line-height:1.55;color:#E2E8F0;">
+              <pre id="proCodeHead" style="padding:0;margin:0;max-height:none;overflow-x:auto;"></pre>
+              <div class="pro-blur-wrap">
+                <pre id="proCodeBlur" class="pro-blur-code" style="padding:8px 0 0;margin:0;max-height:240px;overflow:hidden;"></pre>
+                <div class="pro-unlock-overlay">
+                  <h4 id="proOverlayTitle">🔒 完整可运行 600 DPI 顶刊 Python 源码（共 80+ 行）</h4>
+                  <p id="proOverlaySub">无需注册登录 · 微信/支付宝扫码 3 秒自动下载 ZIP（国际买家直达 Stripe Card）：一次性带走全部 45 套实跑顶刊源码 + 6 套 .mplstyle + 10 套矢量架构图！</p>
+                  <div class="pro-unlock-btns">
+                    <a class="btn btn-gold" style="padding:8px 14px;font-size:12.5px;" data-xsf-slug="novadev-2026-all-access-pass" href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" data-i18n="ov_btn1">🔥 ¥9.90 拿 6合1 全家桶（含全套45个Pro）→</a>
+                    <a class="btn btn-primary" style="padding:8px 14px;font-size:12.5px;" data-xsf-slug="sciplot-studio-pro-v1" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="ov_btn2">📦 ¥29.90 单购 SciPlot Pro</a>
+                    <a class="btn btn-outline" style="padding:8px 14px;font-size:12.5px;" data-xsf-slug="sciplot-redraw-service-v1" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="ov_btn3">🎨 ¥99 24h 精修（赠全套Pro）</a>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -357,8 +409,17 @@
   <!-- Pricing & Conversion -->
   <section id="pricing" style="background:#0F172A; border-top:1px solid #1E293B; border-bottom:1px solid #1E293B;">
     <div class="wrap">
-      <h2 class="sec-title" data-i18n="pr_title">选择适合你的版本（免费开源 · 工业模板全集 · 24h 专属精修）</h2>
-      <p class="sec-sub" data-i18n="pr_sub">支持国内微信支付 / 支付宝，国际买家点击商品页右上角 EN 支持 Stripe 银行卡免注册游客秒付。</p>
+      <h2 class="sec-title" data-i18n="pr_title">选择适合你的版本（¥9.90 限时全家桶 · 45套 Pro 全集 · 24h 专属精修）</h2>
+      <p class="sec-sub" data-i18n="pr_sub">无需注册登录，微信支付 / 支付宝扫码 3 秒自动弹出下载链接；国际买家切换右上角 EN 直达 Stripe 国际卡游客秒付。</p>
+
+      <div style="margin-bottom:20px;padding:18px 22px;border-radius:16px;background:linear-gradient(135deg,rgba(220,38,38,0.22),rgba(245,158,11,0.18));border:2px solid #FBBF24;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
+        <div style="max-width:780px;">
+          <div style="font-size:12px;font-weight:800;color:#FDE047;" data-i18n="b_tag">⚡ 2026 年终早鸟限量 50 份 · 原价 ¥144 立省 93%</div>
+          <div style="font-size:19px;font-weight:900;color:#fff;margin:3px 0;" data-i18n="b_title">2026 年终效率全家桶 · 6 合 1 永久买断（仅 ¥9.90 / ~$1.50 USD）</div>
+          <div style="font-size:13.5px;color:#E2E8F0;" data-i18n="b_desc">包含完整 <b>SciPlot Studio Pro（45 套顶刊 Python 源码 + 10 套矢量架构图）</b> + 账单体检官 2026 Pro + 发票合合 Pro v2 + Obsidian/Git 年度复盘 + RuleForge AI 安全套件，无需登录扫码 3 秒秒下！</div>
+        </div>
+        <a class="btn btn-gold" data-xsf-slug="novadev-2026-all-access-pass" href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" data-i18n="b_btn">🔥 ¥9.90 拿下 6 合 1 全家桶 →</a>
+      </div>
 
       <div class="pricing-grid">
         <!-- Free -->
@@ -393,16 +454,16 @@
             </ul>
           </div>
           <div>
-            <a class="btn btn-primary" style="width:100%; justify-content:center;" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="p2_btn">立即获取 Pro 全集（小星火秒发）→</a>
+            <a class="btn btn-primary" style="width:100%; justify-content:center;" data-xsf-slug="sciplot-studio-pro-v1" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/" target="_blank" rel="noopener" data-i18n="p2_btn">立即获取 Pro 全集（免登录秒发）→</a>
             <div class="stripe-note">
-              🌍 <b>International Buyers:</b> Click <code>EN</code> (top-right) on the checkout page to pay via <b>Stripe Credit/Debit Card</b> (guest checkout, no account required).
+              🌍 <b>International Buyers:</b> <a href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/?lang=en" target="_blank" rel="noopener" style="color:#FDE047;font-weight:700;">Direct English Stripe Card / Apple Pay Checkout (~$4.50 USD) →</a>
             </div>
           </div>
         </div>
 
         <!-- Redraw Service -->
         <div class="price-card vip">
-          <span class="pill-tag" data-i18n="p3_tag">⚡ 截稿救星 · 先验图后付款</span>
+          <span class="pill-tag" data-i18n="p3_tag">🔥 热度 #1 · 先验图后付款</span>
           <div>
             <h3 data-i18n="p3_name">24h 顶刊科研配图加急精修</h3>
             <div class="price-num">¥99.00 <small>≈ $14.80 USD</small></div>
@@ -415,9 +476,9 @@
             </ul>
           </div>
           <div>
-            <a class="btn btn-gold" style="width:100%; justify-content:center;" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="p3_btn">预约 24h 精修服务（含全套 Pro）→</a>
+            <a class="btn btn-gold" style="width:100%; justify-content:center;" data-xsf-slug="sciplot-redraw-service-v1" href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/" target="_blank" rel="noopener" data-i18n="p3_btn">预约 24h 精修服务（含全套 Pro）→</a>
             <div class="stripe-note">
-              ✉️ Preview-first email: <code>novadev.works@tutamail.com</code> · International buyers: click <code>EN</code> (top-right) at checkout for <b>Stripe Card</b>.
+              ✉️ Preview-first email: <code>novadev.works@tutamail.com</code> · <a href="https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/?lang=en" target="_blank" rel="noopener" style="color:#FDE047;font-weight:700;">Direct Stripe Card Checkout (~$14.80 USD) →</a>
             </div>
           </div>
         </div>
@@ -466,14 +527,38 @@ const JOURNALS = {
 };
 
 const CHARTS = [
-  { id: "bar", cn: "01. 分组误差柱状图 + 显著性星号", en: "01. Grouped Bar + Sig Brackets" },
-  { id: "ablation", cn: "02. 消融实验折线 + 95% 置信带", en: "02. Ablation Line + 95% CI Band" },
-  { id: "heatmap", cn: "03. 相关性热力图矩阵", en: "03. Correlation Heatmap Matrix" },
-  { id: "violin", cn: "04. 小提琴 + 散点分布图", en: "04. Violin + Jitter Distribution" },
-  { id: "roc", cn: "05. 多模型 ROC 曲线 + AUC", en: "05. Multi-Model ROC + AUC" },
-  { id: "cm", cn: "06. 双标注归一化混淆矩阵", en: "06. Normalized Confusion Matrix" },
-  { id: "volcano", cn: "07. RNA-seq 差异表达火山图", en: "07. RNA-Seq Volcano Plot" },
-  { id: "multipanel", cn: "08. Nature 多子图 (a)(b)(c) 拼版", en: "08. Multi-Panel (a)(b)(c) Layout" }
+  { id: "bar", cn: "01. 分组误差柱状图 + 显著性星号", en: "01. Grouped Bar + Sig Brackets", pro: false },
+  { id: "ablation", cn: "02. 消融实验折线 + 95% 置信带", en: "02. Ablation Line + 95% CI Band", pro: false },
+  { id: "heatmap", cn: "03. 相关性热力图矩阵", en: "03. Correlation Heatmap Matrix", pro: false },
+  { id: "violin", cn: "04. 小提琴 + 散点分布图", en: "04. Violin + Jitter Distribution", pro: false },
+  { id: "roc", cn: "05. 多模型 ROC 曲线 + AUC", en: "05. Multi-Model ROC + AUC", pro: false },
+  { id: "cm", cn: "06. 双标注归一化混淆矩阵", en: "06. Normalized Confusion Matrix", pro: false },
+  { id: "volcano", cn: "07. RNA-seq 差异表达火山图", en: "07. RNA-Seq Volcano Plot", pro: false },
+  { id: "multipanel", cn: "08. Nature 多子图 (a)(b)(c) 拼版", en: "08. Multi-Panel (a)(b)(c) Layout", pro: false },
+  { id: "pro_raincloud", cn: "09. Raincloud 云雨分布图", en: "09. Raincloud Plot (KDE+Box)", pro: true, png: "assets/pro_previews/02_raincloud_plot.png", lines: 80, journal: "Cell Press (Pro #02)",
+    head: `"""\nPublication Raincloud Plot (Half-Violin KDE + Boxplot + Raw Jitter)\nJournal Style: Cell | SciPlot Studio Pro (Template #02)\nUsage: python templates/02_raincloud_plot.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom scipy import stats\nfrom utils.sciplot_fonts import apply_journal_style, save_pub_figure, add_sig_bracket\n\ndef build_figure() -> plt.Figure:\n    colors = apply_journal_style("cell")\n    df = pd.read_csv(data_dir / "ablation_benchmark.csv")\n    fig, ax = plt.subplots(figsize=(5.2, 3.3))\n    for idx, m in enumerate(methods):\n        kde = stats.gaussian_kde(vals); ax.fill_betweenx(ys, idx, idx + density, color=colors[idx], alpha=0.55)` },
+  { id: "pro_km", cn: "10. Kaplan-Meier 生存曲线+风险表", en: "10. Kaplan-Meier + Risk Table", pro: true, png: "assets/pro_previews/22_kaplan_meier_survival_risktable.png", lines: 112, journal: "The Lancet (Pro #22)",
+    head: `"""\nKaplan-Meier Survival Curves with Greenwood 95% CI & Number-at-Risk Table\nJournal Style: Lancet | SciPlot Studio Pro (Template #22)\nUsage: python templates/22_kaplan_meier_survival_risktable.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nfrom utils.sciplot_fonts import apply_journal_style, save_pub_figure\n\ndef kaplan_meier(times: np.ndarray, events: np.ndarray):\n    """Exact Kaplan-Meier estimator + Greenwood 95% CI in pure NumPy."""\n    order = np.argsort(times); t, e = times[order], events[order]\n    for ut in np.unique(t[e == 1]):\n        at_risk = np.sum(t >= ut); died = np.sum((t == ut) & (e == 1))\n        s *= (1.0 - died / at_risk); var_sum += died / (at_risk * (at_risk - died))` },
+  { id: "pro_forest", cn: "11. 临床亚组/Meta 森林图", en: "11. Clinical Forest Plot", pro: true, png: "assets/pro_previews/24_forest_plot_meta_analysis.png", lines: 77, journal: "The Lancet (Pro #24)",
+    head: `"""\nClinical Subgroup & Meta-Analysis Odds-Ratio Forest Plot\nJournal Style: Lancet | SciPlot Studio Pro (Template #24)\nUsage: python templates/24_forest_plot_meta_analysis.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport matplotlib.pyplot as plt\nfrom utils.sciplot_fonts import apply_journal_style, save_pub_figure\n\ndef build_figure() -> plt.Figure:\n    colors = apply_journal_style("lancet")\n    studies = [("Chen et al. (2022)", 0.62, 0.44, 0.88, 15.2), ("Pooled (Random-Effects)", 0.69, 0.59, 0.80, 100.0)]\n    fig, ax = plt.subplots(figsize=(5.5, 3.3))\n    ax.axvline(1.0, ls="--", color="#64748B", lw=0.9); ax.set_xscale("log")` },
+  { id: "pro_sankey", cn: "12. 贝塞尔桑基流向图 Sankey", en: "12. Sankey Alluvial Flow", pro: true, png: "assets/pro_previews/32_sankey_alluvial_flow.png", lines: 98, journal: "Nature (Pro #32)",
+    head: `"""\nMulti-Stage Alluvial / Sankey Cohort Flow with Cubic Bézier Ribbons\nJournal Style: Nature | SciPlot Studio Pro (Template #32)\nUsage: python templates/32_sankey_alluvial_flow.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import matplotlib.patches as patches\nfrom matplotlib.path import Path as MplPath\n\ndef draw_ribbon(ax, x0, x1, y0_bot, y0_top, y1_bot, y1_top, color, alpha=0.45):\n    xm = 0.5 * (x0 + x1)\n    verts = [(x0, y0_bot), (xm, y0_bot), (xm, y1_bot), (x1, y1_bot), (x1, y1_top), (xm, y1_top), (xm, y0_top), (x0, y0_top)]\n    ax.add_patch(patches.PathPatch(MplPath(verts, codes), facecolor=color, alpha=alpha))` },
+  { id: "pro_shap", cn: "13. SHAP 特征归因蜂群图", en: "13. SHAP Feature Beeswarm", pro: true, png: "assets/pro_previews/18_shap_feature_beeswarm.png", lines: 67, journal: "Nature (Pro #18)",
+    head: `"""\nPublication SHAP-Style Feature Attribution Beeswarm Plot\nJournal Style: Nature | SciPlot Studio Pro (Template #18)\nUsage: python templates/18_shap_feature_beeswarm.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport matplotlib.pyplot as plt\nfrom utils.sciplot_fonts import apply_journal_style, save_pub_figure\n\ndef build_figure() -> plt.Figure:\n    apply_journal_style("nature")\n    features = ["Baseline CRP", "Age (years)", "Lymphocyte Ratio", "Albumin Level", "LDH", "Tumor Burden"][::-1]\n    cmap = plt.colormaps["coolwarm"]\n    for idx, feat in enumerate(features): ax.scatter(shap, idx + jitter, c=fval, cmap=cmap, s=16)` },
+  { id: "pro_upset", cn: "14. UpSet 多集合交集矩阵图", en: "14. UpSet Set Intersection", pro: true, png: "assets/pro_previews/27_upset_style_set_intersection.png", lines: 89, journal: "Cell Press (Pro #27)",
+    head: `"""\nPublication UpSet Multi-Set Intersection Matrix Plot (Pure Matplotlib)\nJournal Style: Cell | SciPlot Studio Pro (Template #27)\nUsage: python templates/27_upset_style_set_intersection.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport matplotlib.pyplot as plt\nfrom utils.sciplot_fonts import apply_journal_style, save_pub_figure\n\ndef build_figure() -> plt.Figure:\n    colors = apply_journal_style("cell")\n    sets = ["RNA-seq", "ATAC-seq", "Proteomics", "ChIP-seq"]\n    combos = [((0, 1, 2, 3), 148), ((0, 1, 2), 112), ((0, 1), 94), ((0, 2), 76)]\n    fig = plt.figure(figsize=(5.4, 3.6)); gs = fig.add_gridspec(2, 2, height_ratios=[1.8, 1.0])` },
+  { id: "pro_nature4", cn: "15. Nature 183mm 四联主图", en: "15. Nature 4-Panel Master", pro: true, png: "assets/pro_previews/45_nature_four_panel_master.png", lines: 102, journal: "Nature (Pro #45)",
+    head: `"""\nNature 183mm Full-Width 4-Panel (a)(b)(c)(d) Publication Master Layout\nJournal Style: Nature | SciPlot Studio Pro (Template #45)\nUsage: python templates/45_nature_four_panel_master.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nfrom utils.sciplot_fonts import apply_journal_style, configure_mixed_cjk_fonts, save_pub_figure, add_panel_label\n\ndef build_figure() -> plt.Figure:\n    colors = apply_journal_style("nature")\n    fig = plt.figure(figsize=(7.20, 4.95))\n    gs = fig.add_gridspec(2, 2, wspace=0.30, hspace=0.38)\n    add_panel_label(ax_a, "a"); add_panel_label(ax_b, "b"); add_panel_label(ax_c, "c"); add_panel_label(ax_d, "d")` },
+  { id: "pro_clustermap", cn: "16. 层次聚类树状热图", en: "16. Clustered Heatmap + Dendro", pro: true, png: "assets/pro_previews/23_clustered_heatmap_dendrogram.png", lines: 79, journal: "Cell Press (Pro #23)",
+    head: `"""\nHierarchically Clustered Expression Heatmap with Row & Column Dendrograms\nJournal Style: Cell | SciPlot Studio Pro (Template #23)\nUsage: python templates/23_clustered_heatmap_dendrogram.py [--out output.png] [--dpi 600] [--vector]\n"""\nimport argparse\nimport os\nimport sys\nfrom pathlib import Path\n\nif os.environ.get("SCIPLOT_HEADLESS", "1") == "1":\n    import matplotlib\n    matplotlib.use("Agg")\n\nsys.path.insert(0, str(Path(__file__).resolve().parent.parent))`,
+    blur: `import numpy as np\nimport matplotlib.pyplot as plt\nfrom scipy.cluster import hierarchy\nfrom utils.sciplot_fonts import apply_journal_style, save_pub_figure\n\ndef build_figure() -> plt.Figure:\n    apply_journal_style("cell")\n    row_link = hierarchy.linkage(base, method="ward")\n    col_link = hierarchy.linkage(base.T, method="ward")\n    ordered = base[hierarchy.leaves_list(row_link)][:, hierarchy.leaves_list(col_link)]` }
 ];
 
 const I18N = {
@@ -504,18 +589,29 @@ const I18N = {
     p3_tag: "⚡ 截稿救星 · 先验图后付款", p3_name: "24h 顶刊科研配图加急精修", p3_f1: "2 张专属论文数据图/架构图 12–24h 极速 600 DPI 重绘", p3_f2: "零风险流程：先发 CSV/草图至邮箱 → 看高清带水印预览图 → 满意再付款", p3_f3: "交付无水印 PDF(fonttype=42) / SVG / TIFF + 可复现 Python 源码", p3_f4: "免费获赠价值 ¥29.90 的全套 45 个 Pro 模板库！", p3_f5: "含 2 轮免费审稿意见/配色细节微调", p3_btn: "预约 24h 精修服务（含全套 Pro）→",
     us_title: "配套免费插件：Scholar & arXiv 科研文献与表格一键助手",
     us_desc: "纯开源无混淆 Tampermonkey / Violentmonkey 脚本：在 arXiv / Google Scholar 页面一键生成规范 GB/T 7714 中文国标引用 & BibTeX，并一键将网页论文实验指标表格导出为干净 CSV 直接送入 SciPlot 绘图！",
-    us_btn1: "⚡ 一键安装 .user.js", us_btn2: "查看全部源码"
+    us_btn1: "⚡ 一键安装 .user.js", us_btn2: "查看全部源码",
+    sp_badge: "🔥 本店点击率 #1 · 截稿/返修救星 · 零风险先看 600 DPI 预览图再付款",
+    sp_title: "24h 顶刊科研配图加急精修服务（¥99 / ~$14.80）：重绘 2 张 600 DPI 矢量图 + Python 源码 + 免费获赠全套 45 个 Pro 模板！",
+    sp_sub: "发送脱敏 CSV 或草图至 novadev.works@tutamail.com → 12–24h 出带水印高清预览 → 满意后再微信/支付宝/Stripe 扫码付款。",
+    sp_btn: "立即预约 ¥99 精修 →",
+    b_tag: "⚡ 2026 年终早鸟限量 50 份 · 原价 ¥144 立省 93%",
+    b_title: "2026 年终效率全家桶 · 6 合 1 永久买断（仅 ¥9.90 / ~$1.50 USD）",
+    b_desc: "包含完整 SciPlot Studio Pro（45 套顶刊 Python 源码 + 10 套矢量架构图）+ 账单体检官 2026 Pro + 发票合合 Pro v2 + Obsidian/Git 年度复盘 + RuleForge AI 安全套件，无需登录扫码 3 秒秒下！",
+    b_btn: "🔥 ¥9.90 拿下 6 合 1 全家桶 →",
+    ov_btn1: "🔥 ¥9.90 拿 6合1 全家桶（含全套45个Pro）→",
+    ov_btn2: "📦 ¥29.90 单购 SciPlot Pro",
+    ov_btn3: "🎨 ¥99 24h 精修（赠全套Pro）"
   },
   en: {
-    nav_studio: "Live Generator", nav_gallery: "45-Chart Gallery", nav_pricing: "Pro Pack & Redraw", nav_script: "Userscript", nav_buy: "Get 45 Pro Templates",
+    nav_studio: "Live Generator", nav_gallery: "45-Chart Gallery", nav_pricing: "Pro Pack & Redraw", nav_script: "Userscript", nav_buy: "🔥 $1.50 6-in-1 Pass",
     hero_badge: "100% Free Interactive Tool · Zero Data Upload · 600 DPI Editable Vector PDF/SVG",
     hero_h1: "Stop Submitting Default Matplotlib Plots! <span>Top-Journal</span> Palette, Font & Code Studio",
     hero_lead: "Built-in presets for Nature, Science, Cell, IEEE, NeurIPS, and The Lancet. Generate clean, syntax-verified Matplotlib/Seaborn code with solved CJK SimSun + Times New Roman mixed typography, minus-sign fixes, and Illustrator-ready 600 DPI vector export.",
-    hero_btn1: "⚡ Open Live Generator (8 Free Charts)", hero_btn2: "📦 45-Template Pro Pack (¥29.90 / ~$4.50)", hero_btn3: "🎨 24h Urgent Figure Redraw (¥99 / ~$14.80)",
+    hero_btn1: "⚡ Open Live Workbench (8 Free + 8 Pro Previews)", hero_btn2: "🔥 $1.50 6-in-1 All-Access Pass (Includes All 45 Pro)", hero_btn3: "🎨 24h Urgent Figure Redraw ($14.80 · Preview First)",
     st_j: "Journal .mplstyle Presets", st_t: "Verified Runnable Python Scripts", st_v: "Editable TrueType PDF / SVG", st_ai: "Nature/IEEE AI-Policy Compliant",
-    wb_title: "Interactive Publication Workbench (8 Free Core Charts)",
+    wb_title: "Interactive Publication Workbench (8 Free + 8 Top Pro Previews)",
     wb_sub: "Switch journal palettes, typography, column width, and chart types — preview live and copy/download ready-to-run Python or .mplstyle.",
-    lbl_journal: "1. Journal Style Preset", lbl_chart: "2. Free Chart Type (8)", lbl_font: "3. Typography & CJK Mixed Font",
+    lbl_journal: "1. Journal Style Preset", lbl_chart: "2. Chart Type: Free (8) + Pro Previews (8)", lbl_font: "3. Typography & CJK Mixed Font",
     lbl_width: "4. Physical Column Width", lbl_opts: "5. Publication Options",
     opt_despine: "Remove Top & Right Spines", opt_grid: "Subtle Horizontal Gridlines", opt_vec: "Export 600 DPI Vector PDF + SVG", opt_cn: "Preview Bilingual Chinese Axis Labels",
     btn_copy: "📋 Copy Code", btn_dl: "⬇ Download File",
@@ -526,14 +622,25 @@ const I18N = {
     cs_cap: "Covers: Stats (Bar+Sig, Raincloud, Violin, Lollipop, Dumbbell, Slope, Ridgeline) · AI/ML (Ablation CI, ROC, PR, Pareto, Radar, Attention, SHAP, Calibration, Scaling) · Bio/Clinical (Volcano, Kaplan-Meier + Risk Table, Clustered Heatmap, Forest, Bland-Altman, GWAS, UpSet, 4PL) · Flows/Eng (Sankey, Chord, Taylor, Bode, 3D Surface, DiD, Ternary, CJK Mixed Font, 4-Panel Nature Master).",
     dg_title: "Bonus: 10 Editable Non-Empirical Architecture & System Diagram Packs (SVG + 300 DPI PNG)",
     dg_sub: "Strictly conceptual schematics for Method Figures & Graphical Abstracts (edit directly in PowerPoint / Illustrator / Draw.io). 100% compliant with Nature/Science/IEEE AI figure policies.",
-    pr_title: "Choose Your Tier (Free Open Source · 45-Template Pro Pack · 24h Redraw Service)",
-    pr_sub: "Instant delivery via Xiaostarfire Global (WeChat Pay, Alipay, or Stripe Credit/Debit Card via top-right EN toggle — no account needed).",
+    pr_title: "Choose Your Tier ($1.50 All-Access Pass · 45-Template Pro · 24h Redraw Service)",
+    pr_sub: "Instant delivery via Stripe Credit/Debit Card & Apple Pay (direct ?lang=en guest checkout, no account required) or WeChat/Alipay.",
     p1_name: "Free Open-Source Starter", p1_f1: "Interactive 6-journal palette & 8-chart Python code generator", p1_f2: "6 runnable starter Python scripts + 3 .mplstyle sheets on GitHub", p1_f3: "SimSun + Times New Roman per-glyph mixed font snippet", p1_f4: "Free Scholar & arXiv BibTeX/GB7714 + CSV userscript", p1_btn: "Open GitHub Repository →",
-    p2_tag: "🔥 Best Value · One-Time Purchase", p2_name: "SciPlot Studio Pro Pack", p2_f1: "45 verified runnable publication Python templates (45/45 passing)", p2_f2: "All 6 .mplstyle files (Nature, Science, Cell, IEEE, NeurIPS, Lancet)", p2_f3: "Cross-platform CJK/Times font helper & 600 DPI PDF/SVG saver", p2_f4: "9 synthetic CSVs + 45 rendered PNGs + zero-CDN offline gallery viewer", p2_f5: "Bonus 10 editable vector architecture diagram packs (SVG + PNG)", p2_btn: "Get 45-Template Pro Pack →",
-    p3_tag: "⚡ Deadline Rescue · Preview First", p3_name: "24h Urgent Figure Redraw Service", p3_f1: "2 custom data plots or architecture figures redrawn at 600 DPI in 12–24h", p3_f2: "Zero-risk workflow: email CSV/sketch → inspect watermarked preview → pay on approval", p3_f3: "Deliverables: editable PDF (fonttype=42), SVG, TIFF + reproducible Python code", p3_f4: "Includes the entire 45-template Pro Pack (¥29.90 value) FREE!", p3_f5: "2 free revision rounds for reviewer comments & color tweaks", p3_btn: "Order 24h Redraw Service →",
+    p2_tag: "🔥 Best Value · One-Time Purchase", p2_name: "SciPlot Studio Pro Pack", p2_f1: "45 verified runnable publication Python templates (45/45 passing)", p2_f2: "All 6 .mplstyle files (Nature, Science, Cell, IEEE, NeurIPS, Lancet)", p2_f3: "Cross-platform CJK/Times font helper & 600 DPI PDF/SVG saver", p2_f4: "9 synthetic CSVs + 45 rendered PNGs + zero-CDN offline gallery viewer", p2_f5: "Bonus 10 editable vector architecture diagram packs (SVG + PNG)", p2_btn: "Get 45-Template Pro Pack (Stripe) →",
+    p3_tag: "🔥 #1 Most Clicked · Preview First", p3_name: "24h Urgent Figure Redraw Service", p3_f1: "2 custom data plots or architecture figures redrawn at 600 DPI in 12–24h", p3_f2: "Zero-risk workflow: email CSV/sketch → inspect watermarked preview → pay on approval", p3_f3: "Deliverables: editable PDF (fonttype=42), SVG, TIFF + reproducible Python code", p3_f4: "Includes the entire 45-template Pro Pack (¥29.90 value) FREE!", p3_f5: "2 free revision rounds for reviewer comments & color tweaks", p3_btn: "Order 24h Redraw Service (Stripe) →",
     us_title: "Free Companion Userscript: Scholar & arXiv Academic Helper",
     us_desc: "100% free, un-obfuscated Tampermonkey/Violentmonkey userscript: 1-click BibTeX & GB/T 7714 citation formatter + 1-click HTML paper table CSV exporter on arXiv and Google Scholar.",
-    us_btn1: "⚡ 1-Click Install .user.js", us_btn2: "Inspect Source Code"
+    us_btn1: "⚡ 1-Click Install .user.js", us_btn2: "Inspect Source Code",
+    sp_badge: "🔥 #1 Most Clicked Service · Zero-Risk Preview Before Payment",
+    sp_title: "24h Urgent Journal Figure Redraw ($14.80 / ¥99): 2 Custom 600 DPI Vector Figures + Python Code + ALL 45 Pro Templates FREE!",
+    sp_sub: "Email anonymized CSV or sketch to novadev.works@tutamail.com → inspect 600 DPI watermarked preview in 12–24h → pay via Stripe Card only when thrilled.",
+    sp_btn: "Book 24h Redraw ($14.80) →",
+    b_tag: "⚡ Limited 50-Seat Early Bird · Save 93% (Normally $21)",
+    b_title: "2026 6-in-1 All-Access Pass — Only ¥9.90 (~$1.50 USD, One-Time)",
+    b_desc: "Includes ALL 45 SciPlot Studio Pro Python templates + 10 vector diagrams PLUS 5 more offline Pro tools (BillWrapped, InvoiceMerge v2, Vault/Dev Wrapped, RuleForge AI Kit). Instant Stripe guest download!",
+    b_btn: "🔥 Get 6-in-1 Pass ($1.50) →",
+    ov_btn1: "🔥 $1.50 6-in-1 Pass (Includes All 45 Pro) →",
+    ov_btn2: "📦 $4.50 SciPlot Pro Only",
+    ov_btn3: "🎨 $14.80 24h Redraw (Free Pro)"
   }
 };
 
@@ -552,12 +659,21 @@ function openLightbox(src) {
   document.getElementById("lightbox").style.display = "flex";
 }
 
+function syncXsfLinks() {
+  const suffix = state.lang === "en" ? "?lang=en" : "";
+  document.querySelectorAll("[data-xsf-slug]").forEach(el => {
+    const slug = el.getAttribute("data-xsf-slug");
+    el.setAttribute("href", `https://xiaostarfire.com/creators/novadev-studio/products/${slug}/${suffix}`);
+  });
+}
+
 function toggleLang() {
   state.lang = state.lang === "zh" ? "en" : "zh";
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const k = el.getAttribute("data-i18n");
     if (I18N[state.lang][k]) el.innerHTML = I18N[state.lang][k];
   });
+  syncXsfLinks();
   buildSelectors();
   renderAll();
 }
@@ -572,7 +688,9 @@ function buildSelectors() {
 
   const cl = document.getElementById("chartList");
   cl.innerHTML = CHARTS.map(c =>
-    `<button class="chip ${state.chart === c.id ? 'active' : ''}" onclick="setChart('${c.id}')">${state.lang === 'zh' ? c.cn : c.en}</button>`
+    `<button class="chip ${c.pro ? 'chip-pro' : ''} ${state.chart === c.id ? 'active' : ''}" onclick="setChart('${c.id}')">
+      <span>${state.lang === 'zh' ? c.cn : c.en}</span>${c.pro ? '<span class="pro-tag-sm">PRO</span>' : ''}
+    </button>`
   ).join("");
 }
 
@@ -607,6 +725,23 @@ function renderSVG() {
   const grid = document.getElementById("optGrid").checked;
   const cn = document.getElementById("optCnLabels").checked;
   const fontFam = fMode === "sans" ? "Arial, Helvetica, Microsoft YaHei, sans-serif" : "'Times New Roman', SimSun, STSong, serif";
+
+  const activeChart = CHARTS.find(x => x.id === state.chart);
+  if (activeChart && activeChart.pro) {
+    document.getElementById("svgContainer").innerHTML = `
+      <div style="text-align:center;">
+        <img class="pro-png-preview" src="${activeChart.png}" alt="${activeChart.en}" onclick="openLightbox('${activeChart.png}')" />
+        <div style="margin-top:8px;font-size:12px;color:#475569;font-weight:600;">
+          ${state.lang === "zh" ? "✨ 本机实跑真实 600 DPI 渲染成图（点击放大）· 完整 " + activeChart.lines + " 行源码见下方 Pro 解锁" : "✨ Real rendered 600 DPI output (click to zoom) · Full " + activeChart.lines + "-line Python source below"}
+        </div>
+      </div>`;
+    document.getElementById("swatchRow").innerHTML = c.map(hex =>
+      `<div class="swatch" style="background:${hex}" data-hex="${hex}" onclick="navigator.clipboard.writeText('${hex}');showToast('Copied ${hex}')"></div>`
+    ).join("");
+    document.getElementById("metaJournal").innerHTML = `<b>${activeChart.journal}</b> · 600 DPI Real Rendered PNG`;
+    document.getElementById("metaFont").textContent = "Pro Verified Template · Editable PDF/SVG";
+    return;
+  }
 
   const w = 680, h = 360, px = 72, py = 46, pw = 568, ph = 250;
   let body = `<rect width="${w}" height="${h}" fill="#FFFFFF"/>`;
@@ -1001,6 +1136,24 @@ lines.linewidth: 1.7
 }
 
 function renderCode() {
+  const activeChart = CHARTS.find(x => x.id === state.chart);
+  const preEl = document.getElementById("codeOutput").parentElement;
+  const proWrap = document.getElementById("proCodePreviewWrap");
+  if (activeChart && activeChart.pro && state.tab === "py") {
+    preEl.style.display = "none";
+    proWrap.style.display = "block";
+    document.getElementById("proCodeHead").textContent = activeChart.head;
+    document.getElementById("proCodeBlur").textContent = activeChart.blur;
+    document.getElementById("proOverlayTitle").textContent = state.lang === "zh"
+      ? `🔒 解锁「${activeChart.cn}」完整 ${activeChart.lines} 行源码 + 全部 45 套顶刊模板`
+      : `🔒 Unlock full ${activeChart.lines}-line script for ${activeChart.en} + all 45 templates`;
+    document.getElementById("proOverlaySub").textContent = state.lang === "zh"
+      ? "无需注册登录 · 微信/支付宝扫码 3 秒自动弹出 ZIP 下载！¥9.90 限时 6 合 1 全家桶即含全套 45 个 Pro 模板 + 10 套矢量架构图。"
+      : "Direct Stripe Card / Apple Pay guest checkout (no account required). Get ALL 45 SciPlot Pro templates + 5 more tools for ~$1.50 (¥9.90)!";
+    return;
+  }
+  preEl.style.display = "block";
+  proWrap.style.display = "none";
   document.getElementById("codeOutput").textContent = state.tab === "py" ? generatePython() : generateMplstyle();
 }
 
@@ -1010,11 +1163,23 @@ function renderAll() {
 }
 
 function copyCode() {
+  const activeChart = CHARTS.find(x => x.id === state.chart);
+  if (activeChart && activeChart.pro && state.tab === "py") {
+    showToast(state.lang === "zh" ? "该 Pro 模板需解锁（¥9.90 全家桶即含全套 45 个源码）！" : "Pro template — unlock all 45 scripts from ¥9.90 (~$1.50)!");
+    document.getElementById("pricing").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
   const txt = document.getElementById("codeOutput").textContent;
   navigator.clipboard.writeText(txt).then(() => showToast(state.lang === "zh" ? "已复制到剪贴板！" : "Copied to clipboard!"));
 }
 
 function downloadCode() {
+  const activeChart = CHARTS.find(x => x.id === state.chart);
+  if (activeChart && activeChart.pro && state.tab === "py") {
+    showToast(state.lang === "zh" ? "请点击下方 ¥9.90 全家桶或 ¥29.90 Pro 包解锁完整源码！" : "Unlock all 45 verified Pro scripts from ¥9.90 (~$1.50)!");
+    document.getElementById("pricing").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
   const txt = document.getElementById("codeOutput").textContent;
   const fname = state.tab === "py" ? `sciplot_${state.journal}_${state.chart}.py` : `${state.journal}.mplstyle`;
   const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
@@ -1026,6 +1191,7 @@ function downloadCode() {
   showToast(`Downloaded ${fname}`);
 }
 
+syncXsfLinks();
 buildSelectors();
 renderAll();
 </script>

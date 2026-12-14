@@ -61,10 +61,11 @@ Need the full publication arsenal across **AI/ML, Bioinformatics, Clinical Biost
 | Edition | What You Get | Price | Link |
 | :--- | :--- | :---: | :--- |
 | **Free Open Source** | Online 8-chart Studio + 6 starter `.py` scripts + Scholar/arXiv userscript | **Free (MIT)** | [Live Web App](https://dreamt-deer-waking-fish.github.io/sciplot-studio/) |
-| **SciPlot Studio Pro v1.0** | **45 runnable `.py` templates** + **6 `.mplstyle`** + CJK/Times font engine + 9 CSVs + 45 rendered PNGs + zero-CDN offline gallery + **10 editable vector architecture diagram packs** | **¥29.90** *(~$4.50 USD)* | [**Get Pro Pack →**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/) |
-| **24h Urgent Figure Redraw** | **2 custom data plots / architecture diagrams** redrawn at 600 DPI in 12–24h (preview watermarked PNG first, pay on approval!) + reproducible Python source + **ALL 45 Pro templates FREE** | **¥99.00** *(~$14.80 USD)* | [**Order 24h Redraw →**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/) |
+| **🔥 2026 6-in-1 All-Access Pass (Limited Early Bird)** | **Includes ALL 45 SciPlot Pro templates + 10 vector diagrams** PLUS 5 more offline Pro tools (BillWrapped, InvoiceMerge v2, Vault/Dev Wrapped, RuleForge AI Kit) | **¥9.90** *(~$1.50 USD · Save 93%)* | [**Get 6-in-1 Pass (Stripe) →**](https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/?lang=en) |
+| **SciPlot Studio Pro v1.0** | **45 runnable `.py` templates** + **6 `.mplstyle`** + CJK/Times font engine + 9 CSVs + 45 rendered PNGs + zero-CDN offline gallery + **10 editable vector architecture diagram packs** | **¥29.90** *(~$4.50 USD)* | [**Get Pro Pack (Stripe) →**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/?lang=en) |
+| **🎨 24h Urgent Figure Redraw (#1 Most Popular)** | **2 custom data plots / architecture diagrams** redrawn at 600 DPI in 12–24h (preview watermarked PNG first, pay on approval!) + reproducible Python source + **ALL 45 Pro templates FREE** | **¥99.00** *(~$14.80 USD)* | [**Order 24h Redraw (Stripe) →**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/?lang=en) |
 
-> **International Buyers**: Click **`EN`** (top-right corner) on the Xiaostarfire checkout page to pay via **Stripe Credit/Debit Card** (guest checkout, no account required).  
+> **International Buyers**: All links above open directly in **English (`?lang=en`)** with **Stripe Credit/Debit Card & Apple Pay guest checkout (no account required)**.  
 > **Preview-First Redraw Inquiries**: Email anonymized CSV or rough sketch to **`novadev.works@tutamail.com`**.
 
 ## Academic Integrity Notice

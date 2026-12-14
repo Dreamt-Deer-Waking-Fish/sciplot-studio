@@ -51,11 +51,13 @@ python free_templates/templates/44_chinese_english_mixed_font_showcase.py --dpi 
 
 ---
 
-## 获取 Pro 全集与 24h 加急精修服务
+## 获取 Pro 全集、¥9.90 六合一全家桶与 24h 加急精修服务
 
-- **SciPlot Studio Pro 工业全集（¥29.90 / ~$4.50 USD）**：45 套独立可跑源码 + 6 套 `.mplstyle` + 跨平台中英混排工具 + 9 份样例 CSV + 45 张实拍成图与零 CDN 离线画廊 + 10 套矢量架构图素材  
-  👉 [**小星火立即获取（微信 / 支付宝 / Stripe 秒发）**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/)
-- **24h 顶刊科研配图加急精修服务（¥99.00 / ~$14.80 USD）**：零风险「先发脱敏 CSV/草图至 `novadev.works@tutamail.com` → 12–24h 看 600 DPI 水印预览图 → 满意再付款」；交付 2 张专属精修图矢量终稿 + 可复现 Python 源码 + **免费获赠全套 45 个 Pro 模板库**！  
+- 🔥 **【限时早鸟最划算】2026 年终效率全家桶 6 合 1（¥9.90 / ~$1.50 USD，限量 50 份，原价 ¥144）**：一次性包含 **全套 45 个 SciPlot Pro 源码 + 10 套架构图** + 账单体检官 Pro + 发票合合 v2 + Vault/Dev Wrapped + RuleForge AI 套件，**免登录微信/支付宝扫码 3 秒自动下载**！  
+  👉 [**小星火 ¥9.90 立即拿下 6 合 1 全家桶**](https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/)
+- 🎨 **【本店热度 #1】24h 顶刊科研配图加急精修服务（¥99.00 / ~$14.80 USD）**：零风险「先发脱敏 CSV/草图至 `novadev.works@tutamail.com` → 12–24h 看 600 DPI 水印预览图 → 满意再付款」；交付 2 张专属精修图矢量终稿 + 可复现 Python 源码 + **免费获赠全套 45 个 Pro 模板库**！  
   👉 [**小星火预约 24h 加急精修**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/)
+- 📦 **SciPlot Studio Pro 独立全集（¥29.90 / ~$4.50 USD）**：45 套独立可跑源码 + 6 套 `.mplstyle` + 跨平台中英混排工具 + 9 份样例 CSV + 45 张实拍成图与零 CDN 离线画廊 + 10 套矢量架构图素材  
+  👉 [**小星火获取独立 Pro 全集**](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/)
 
-> **海外用户支付提示**：打开小星火商品页后，点击页面右上角 **`EN`** 切换英文区即可免注册使用 **Stripe 国际信用卡/借记卡** 游客秒付。
+> **海外用户直达链接（Direct Stripe Card / Apple Pay Guest Checkout）**：[All-Access Pass (?lang=en)](https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/?lang=en) · [SciPlot Pro (?lang=en)](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-studio-pro-v1/?lang=en) · [24h Redraw (?lang=en)](https://xiaostarfire.com/creators/novadev-studio/products/sciplot-redraw-service-v1/?lang=en)
